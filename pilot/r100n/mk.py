@@ -8,7 +8,8 @@ order=[i for _,_,i in sorted(((j+.5)/len(v),k,i) for k,v in L.items() for j,i in
 def ok(v,i):
     try: return isinstance(json.load(open(N+f"r{v}/{i}.R.json"))["items"],list)
     except Exception: return False
-LIST=[v+i[1:] for n,i in enumerate(order) for v in ("bh" if n%2 else "hb") if not ok(v,i)]
+SKIP={"N2502-0459"}  # 안전장치가 막은 문서: 다시 시도하지 않고 두 방식 모두에서 뺀다
+LIST=[v+i[1:] for n,i in enumerate(order) for v in ("bh" if n%2 else "hb") if i not in SKIP and not ok(v,i)]
 open(N+"wf.js","w").write("""export const meta = {
   name: 'r-handoff-new100',
   description: '처음 보는 100건에 지금 방식·인계표 방식을 각각 실행(남은 %d회, 한도에 걸리면 바로 멈춤)',
