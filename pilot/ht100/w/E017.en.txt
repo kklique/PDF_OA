@@ -1,0 +1,126 @@
+WORK VEHICLE
+
+TECHNICAL FIELD
+
+The present invention relates to a work vehicle having a plurality of traveling devices, each of which is supported to a vehicle body through an articulated link mechanism so that it can be raised and lowered independently of the others.
+
+BACKGROUND ART
+
+Work vehicles used in farm fields, orchards, forestry sites and civil engineering sites often travel over ground that is uneven, inclined or interrupted by ridges, furrows and steps. If the wheels of such a vehicle are attached to the vehicle body at a fixed height, the body tilts together with the ground, the load is unevenly distributed among the wheels, and some wheels may leave the ground and lose traction. For this reason, work vehicles have been proposed in which each wheel is mounted at the end of a bendable leg made of two or more links, and an actuator changes the posture of the leg so that the height of the wheel relative to the body can be adjusted.
+
+In some vehicles of this kind, electric motors with speed reducers are arranged at the joints of the leg. Such an arrangement is compact, but a large reduction ratio is needed to support the weight of the vehicle and its load, the motors must keep generating torque while the vehicle merely holds its posture, and impacts from the ground are transmitted directly to the gear teeth. Hydraulic actuators, by contrast, can produce large forces and can hold a posture by closing oil passages. However, when a hydraulic actuator such as a rotary actuator is built into a joint, the joint becomes large and heavy, and the sealing structure becomes complicated. A simple and strong structure for driving the link closest to the vehicle body is therefore desired, because this link receives the largest moment among the links of the leg.
+
+SUMMARY OF THE INVENTION
+
+Problem to be Solved
+
+An object of the present invention is to provide a work vehicle in which a link of an articulated link mechanism nearest the vehicle body can be operated reliably, with a simple structure, while bearing the large load applied to that link.
+
+Solution
+
+A work vehicle according to the present invention comprises a vehicle body, a plurality of traveling devices driven for traveling, a plurality of articulated link mechanisms, and a plurality of hydraulic cylinders. Each articulated link mechanism has a plurality of links pivotally coupled to each other to provide two or more joints, and the articulated link mechanisms independently support the traveling devices to the vehicle body while allowing each traveling device to be raised and lowered relative to the vehicle body. The hydraulic cylinders are capable of changing the postures of the links. A first link, which is the link closest to the vehicle body, is supported to be pivotable about a body side coupling portion. A first hydraulic cylinder, which is used for operating the first link, pivotally operates the first link as it expands and contracts with work oil supplied from an oil source included in the vehicle body. A cylinder tube side of the first hydraulic cylinder is pivotally coupled to a coupled portion on the side of the vehicle body, and a piston rod side thereof is pivotally coupled to a coupled portion on the side of the first link.
+
+With this configuration, the first link is driven by a linear cylinder spanning the vehicle body and the link. The cylinder acts on the link at a distance from the pivot axis, so a large turning moment is obtained from a cylinder of moderate size, and no actuator has to be housed inside the joint. Because the cylinder tube, which is the larger and heavier part and which usually carries the oil ports, is on the vehicle body side, the mass moving with the leg is reduced and the hoses connected to the tube swing only through a small angle. The piston rod, which is slender, is on the link side, where little space is needed around the coupling.
+
+In the present invention, it is preferable that the coupled portion on the side of the first link is offset from an axis of the body side coupling portion, and that the coupled portion on the side of the vehicle body is disposed above the body side coupling portion. It is also preferable that the articulated link mechanism includes a second link pivotally coupled to a free end of the first link, and a second hydraulic cylinder that changes the posture of the second link relative to the first link. It is further preferable that the body side coupling portion is supported so as to be turnable about a vertical axis relative to the vehicle body, and that the first hydraulic cylinder turns together with the first link about that axis.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a side view of a work vehicle according to an embodiment.
+
+FIG. 2 is a plan view of the work vehicle.
+
+FIG. 3 is a side view showing an articulated link mechanism, a first hydraulic cylinder and a second hydraulic cylinder.
+
+FIG. 4 is a partially sectional rear view showing a turning support structure at a base of the articulated link mechanism.
+
+FIG. 5 is a hydraulic circuit diagram.
+
+FIG. 6 is a block diagram of a control system.
+
+FIG. 7 is a side view showing the work vehicle traveling over a step.
+
+DESCRIPTION OF EMBODIMENTS
+
+An embodiment of the present invention will be described below with reference to the drawings. In the following description, the direction of arrow F in the drawings is taken as the front of the vehicle body, the direction of arrow B as the rear, the direction of arrow L as the left, and the direction of arrow R as the right.
+
+Overall Configuration
+
+As shown in FIGS. 1 and 2, the work vehicle includes a vehicle body 1, four traveling devices 2 and four articulated link mechanisms 4. The traveling devices 2 are wheels disposed at the front left, front right, rear left and rear right of the vehicle body 1. Each traveling device 2 includes a tire and a hydraulic traveling motor 3 housed in or adjacent to the wheel hub, so that each wheel can be driven independently in forward and reverse directions.
+
+The vehicle body 1 includes a main frame 10 assembled from square steel pipes into a rectangular shape in plan view. An engine 11 is mounted on the main frame 10. Hydraulic pumps 12 driven by the engine 11, a work oil tank 13 and a valve unit 14 are also mounted on the main frame 10. The hydraulic pumps 12 and the work oil tank 13 constitute an oil source included in the vehicle body 1. A loading deck or a work implement, such as a spraying device or a harvest container, may be mounted on top of the vehicle body 1.
+
+Articulated Link Mechanism
+
+The four articulated link mechanisms 4 have the same basic structure, and the front and rear mechanisms are arranged symmetrically in the fore and aft direction. One of them, the left front mechanism, will be described with reference to FIG. 3.
+
+The articulated link mechanism 4 includes a first link 21 and a second link 22. A base end of the first link 21 is supported by a support bracket 20 provided at a corner of the vehicle body 1, and is pivotable about a first lateral axis X1. The portion where the base end of the first link 21 is supported by the support bracket 20 constitutes the body side coupling portion. A base end of the second link 22 is pivotally coupled to a free end of the first link 21 so as to be pivotable about a second lateral axis X2. The traveling device 2 is supported at a free end of the second link 22 so as to be rotatable about a third lateral axis X3. The mechanism therefore has a joint at the body side coupling portion and a joint between the first link 21 and the second link 22.
+
+In this embodiment, the first link 21 extends obliquely downward from the body side coupling portion away from the center of the vehicle body 1 in the fore and aft direction, and the second link 22 extends from the free end of the first link 21 obliquely downward in the opposite direction. The leg thus has a bent shape in side view. The first link 21 is formed of a pair of side plates spaced apart in the lateral direction and joined by cross members. This box-like structure resists twisting loads that arise when the wheel strikes an obstacle from the side, and it provides a space between the side plates in which part of a hydraulic cylinder can be accommodated.
+
+First Hydraulic Cylinder
+
+A first hydraulic cylinder 5 is provided to operate the first link 21. The first hydraulic cylinder 5 is a double-acting cylinder having a cylinder tube 5A, a piston slidably fitted in the cylinder tube 5A, and a piston rod 5B connected to the piston and protruding from one end of the cylinder tube 5A.
+
+The end of the cylinder tube 5A opposite the piston rod 5B is coupled by a pin to an upper part of the support bracket 20, which serves as the coupled portion on the side of the vehicle body, so as to be pivotable about a lateral axis Y1. The tip end of the piston rod 5B is coupled by a pin to a coupled portion 21a provided on the first link 21, so as to be pivotable about a lateral axis Y2. The coupled portion 21a is a boss fixed between the side plates at a position spaced from the first axis X1 toward the free end of the first link 21 and projecting upward from a straight line connecting the axes X1 and X2.
+
+The axes X1, Y1 and Y2 form a triangle in side view. Two sides of the triangle, namely the distance from X1 to Y1 and the distance from X1 to Y2, are fixed, and the third side is the length of the first hydraulic cylinder 5. Accordingly, extension of the cylinder increases the angle at the axis X1 and swings the first link 21 downward, so that the traveling device 2 moves away from the vehicle body 1 and the vehicle body 1 is raised. Contraction of the cylinder swings the first link 21 upward and lowers the vehicle body 1. The positions of Y1 and Y2 are chosen so that the triangle does not collapse into a straight line anywhere within the stroke, which ensures that the cylinder can always generate a moment about X1 in a definite direction.
+
+While the vehicle stands on the ground, the reaction force from the ground tends to swing the first link 21 upward and therefore to compress the first hydraulic cylinder 5. In the arrangement described above, the compressive load is received by oil in the head side chamber, whose pressure receiving area is larger than that of the rod side chamber. A given weight can thus be supported at a lower oil pressure than if the load were carried by the rod side chamber, and leakage past the seals is correspondingly reduced.
+
+Second Hydraulic Cylinder
+
+A second hydraulic cylinder 6 is provided between the first link 21 and the second link 22. A cylinder tube of the second hydraulic cylinder 6 is pivotally coupled to the first link 21 near its base end, and a piston rod of the second hydraulic cylinder 6 is pivotally coupled to an arm portion 22a projecting from the base end of the second link 22. Expansion or contraction of the second hydraulic cylinder 6 changes the angle between the first link 21 and the second link 22. By operating the first hydraulic cylinder 5 and the second hydraulic cylinder 6 in combination, the traveling device 2 can be moved up and down along a substantially vertical path with little change in its fore and aft position, or moved fore and aft with little change in its height.
+
+Turning Support Structure
+
+As shown in FIG. 4, the support bracket 20 is supported by the vehicle body 1 so as to be turnable about a vertical axis Z. A support shaft 23 fixed to the main frame 10 is fitted into upper and lower bearings 24 held by the support bracket 20. A turning cylinder 25 is coupled between the main frame 10 and the support bracket 20. When the turning cylinder 25 expands or contracts, the whole leg, including the first link 21, the second link 22, the traveling device 2 and the first hydraulic cylinder 5, turns about the axis Z. Steering is performed in this manner.
+
+Since both ends of the first hydraulic cylinder 5 are coupled to members that turn together, turning of the leg does not change the length of the cylinder and does not apply a twisting load to it. The hoses leading from the valve unit 14 to the cylinders are routed close to the axis Z, so that their deformation during turning is small.
+
+Hydraulic Circuit
+
+As shown in FIG. 5, work oil drawn from the work oil tank 13 by the hydraulic pump 12 is supplied through the valve unit 14 to the first hydraulic cylinders 5, the second hydraulic cylinders 6, the turning cylinders 25 and the traveling motors 3. The valve unit 14 includes electromagnetic proportional control valves 15, one for each actuator, so that the direction and flow rate of oil for each actuator can be set individually. Pilot operated check valves 16 are provided in the oil passages near the first hydraulic cylinder 5. When the control valve 15 is in its neutral position, the check valves 16 confine the oil in the cylinder, so that the posture of the leg is maintained without consuming pump output, even if the engine 11 is stopped. A relief valve 17 limits the maximum pressure of the circuit.
+
+An accumulator may be connected to the head side chamber of the first hydraulic cylinder 5 through a switching valve. When the switching valve is open, the accumulator absorbs pressure fluctuations caused by irregularities of the ground and gives the leg a suspension function. When a rigid posture is required, for example during work with a boom, the switching valve is closed.
+
+Control System
+
+As shown in FIG. 6, a control device 30 mounted on the vehicle body 1 receives signals from stroke sensors 31 that detect the lengths of the first and second hydraulic cylinders, pressure sensors 32 that detect the oil pressures in the cylinder chambers, and an inclination sensor 33 that detects the pitch and roll of the vehicle body 1. An operator gives commands through a remote controller 34. The control device 30 calculates the position of each traveling device 2 relative to the vehicle body 1 from the cylinder lengths and the known link dimensions, and outputs drive signals to the control valves 15.
+
+In a horizontal control mode, the control device 30 adjusts the four legs individually so that the pitch and roll detected by the inclination sensor 33 approach zero. From the difference in pressure between the head side and rod side chambers of each first hydraulic cylinder 5, the control device 30 also estimates the load borne by each wheel. When the load on one wheel falls below a threshold, the corresponding leg is extended until ground contact is recovered.
+
+Traveling Over a Step
+
+FIG. 7 shows an example of crossing a step such as a field ridge. The vehicle approaches the step, shifts its weight onto the rear wheels and one front wheel, and contracts the first hydraulic cylinder 5 and the second hydraulic cylinder 6 of the other front leg to lift that wheel above the upper surface of the step. The vehicle then advances, places the wheel on the step and repeats the operation for the remaining wheels one at a time. Three wheels remain on the ground throughout, and the vehicle body 1 can be kept nearly horizontal.
+
+Example of Dimensions
+
+As one example, the distance between the axes X1 and X2 and the distance between the axes X2 and X3 are each about 350 mm, the distance from X1 to Y1 is about 120 mm, and the distance from X1 to Y2 is about 150 mm. The first hydraulic cylinder 5 has a bore of 50 mm and a stroke of about 150 mm, and the rated circuit pressure is 14 MPa. The cylinder can then exert a thrust of roughly 27 kN on extension. These values are merely illustrative and may be changed according to the weight of the vehicle and the required range of lifting.
+
+Other Embodiments
+
+The number of traveling devices 2 is not limited to four, and three, six or more may be provided. Each traveling device may be a crawler unit instead of a wheel, and the traveling motor may be electric. The articulated link mechanism 4 may have three or more links. The oil source may include a pump driven by an electric motor powered by a battery. The coupled portion on the side of the vehicle body may be provided directly on the main frame 10 where the leg does not turn. The cylinder tube 5A may be pivotally supported at an intermediate portion thereof by a trunnion, which shortens the installation length. The configurations of the embodiments described above may be combined as long as no contradiction arises.
+
+CLAIMS
+
+1. A work vehicle comprising:
+a vehicle body;
+a plurality of traveling devices driven for traveling;
+a plurality of articulated link mechanisms having a plurality of links pivotally coupled to each other to provide two or more joints and configured to independently support the traveling devices to the vehicle body while allowing lifting and lowering of the traveling devices independently relative to the vehicle body; and
+a plurality of hydraulic cylinders capable of changing respective postures of the plurality of links included in the articulated link mechanisms,
+wherein a first link, located at a position closest to the vehicle body in the plurality of links, is supported to be pivotable about a body side coupling portion,
+wherein a first hydraulic cylinder included in the plurality of hydraulic cylinders and used for operating the first link is configured to pivotally operate the first link in association with an expansion and contraction operation thereof associated with feeding of work oil thereto from an oil source included in the vehicle body, and
+wherein a cylinder tube side of the first hydraulic cylinder is pivotally coupled to a coupled portion on the side of the vehicle body, and a piston rod side of the first hydraulic cylinder is pivotally coupled to a coupled portion on the side of the first link.
+
+2. The work vehicle according to claim 1, wherein the coupled portion on the side of the vehicle body is located above the body side coupling portion, and the coupled portion on the side of the first link is offset from a pivot axis of the body side coupling portion, such that extension of the first hydraulic cylinder swings the first link in a direction of raising the vehicle body.
+
+3. The work vehicle according to claim 1 or 2, wherein each of the articulated link mechanisms includes a second link pivotally coupled to the first link, and the plurality of hydraulic cylinders include a second hydraulic cylinder configured to change a posture of the second link relative to the first link.
+
+4. The work vehicle according to claim 3, wherein a cylinder tube side of the second hydraulic cylinder is pivotally coupled to the first link, and a piston rod side of the second hydraulic cylinder is pivotally coupled to the second link.
+
+5. The work vehicle according to any one of claims 1 to 4, further comprising a support member that supports the body side coupling portion and is turnable about a vertical axis relative to the vehicle body, wherein the coupled portion on the side of the vehicle body is provided on the support member.
+
+6. The work vehicle according to any one of claims 1 to 5, further comprising a check valve configured to confine the work oil in the first hydraulic cylinder to maintain a posture of the first link.
+
+7. The work vehicle according to any one of claims 1 to 6, further comprising a sensor configured to detect an inclination of the vehicle body, and a control device configured to control supply of the work oil to the plurality of hydraulic cylinders based on a detection result of the sensor.

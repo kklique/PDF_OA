@@ -1,0 +1,127 @@
+RASTER IMAGE PROCESSOR ALLOCATION SCHEME
+
+TECHNICAL FIELD
+
+The disclosure relates to the field of printing systems, and in particular to the allocation of Raster Image Processors (RIPs) that convert logical pages of print jobs into bitmap image data.
+
+BACKGROUND
+
+Production printing systems, such as high-speed continuous-forms inkjet printers and cut-sheet production presses, receive print jobs described in a page description language. Examples of such languages include PostScript, Portable Document Format (PDF), Printer Command Language (PCL), and Advanced Function Presentation (AFP). Before a marking engine can print a page, the description of that page has to be interpreted and rendered into a bitmap that indicates, for each color plane, which pels receive marking material. A component that performs this conversion is referred to as a Raster Image Processor (RIP).
+
+Rasterization is computationally expensive, especially for pages that contain transparency, large images, gradients, or complex vector artwork. A print controller therefore commonly runs several RIPs in parallel, for instance as separate processes or threads executing on a multi-core server or on a cluster of servers. A scheduler distributes the logical pages of a job among the RIPs, and the rasterized pages are then reassembled in print order and delivered to the marking engine.
+
+The marking engine of a continuous-forms printer usually cannot stop and restart without wasting media or producing visible defects, so rasterized pages need to be available when the engine is ready for them. A common scheduling approach assigns a fixed number of consecutive logical pages to each RIP in turn. This approach works reasonably well when every RIP is idle at the start of a job. In practice, however, some RIPs are often still busy with pages of an earlier job when a new job is ready to be processed. If the scheduler divides the new job as though every RIP were available, pages wait for busy RIPs while other RIPs sit idle. If the scheduler instead divides the job into large fixed portions among only the idle RIPs, the RIPs that become free later receive little or no work, and the first pages of the job may be delayed behind long page ranges. Operators of print shops accordingly continue to seek scheduling techniques that make better use of RIP capacity.
+
+SUMMARY
+
+Embodiments described herein provide RIP allocation schemes that take a number of factors into account during page scheduling in order to improve the performance of a print controller. When a print job arrives and fewer than all of the RIPs are available, the scheduler begins by assigning comparatively small groups of logical pages to the RIPs that are available. As additional RIPs become available over time, the scheduler iteratively increases the number of logical pages assigned to each available RIP. Small initial groups allow the earliest pages of the job to be rasterized and printed quickly, and they keep the job from being committed prematurely to the reduced set of RIPs. Larger later groups reduce the overhead associated with dispatching work, such as opening the job file, parsing shared resources, and transferring data between processes.
+
+In one embodiment, an apparatus includes a plurality of RIPs that collectively comprise a total number of RIPs configured to process logical pages, and a scheduler. The scheduler is configured to receive a print job, to determine that a number of available RIPs to process logical pages of the print job is less than the total number of RIPs, and to iteratively increase a number of the logical pages in the print job that are assigned to each of the available RIPs as the number of available RIPs increases over time.
+
+Other embodiments include methods performed by a print controller and non-transitory computer-readable media storing instructions that, when executed by one or more processors, cause the processors to perform such methods. Further embodiments, such as the use of page complexity estimates, engine speed, and upper limits on group size, are described below.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Some embodiments of the present disclosure are now described, by way of example only, with reference to the accompanying drawings. The same reference number represents the same element or the same type of element on all drawings.
+
+FIG. 1 is a block diagram of a printing system in an illustrative embodiment.
+
+FIG. 2 is a flowchart illustrating a method of allocating logical pages to RIPs in an illustrative embodiment.
+
+FIG. 3 is a timing diagram illustrating the growth of page group sizes as RIPs become available in an illustrative embodiment.
+
+FIG. 4 is a block diagram of a processing system that executes programmed instructions to implement a print controller in an illustrative embodiment.
+
+DETAILED DESCRIPTION
+
+The figures and the following description illustrate specific exemplary embodiments. Those skilled in the art will be able to devise various arrangements that, although not explicitly described or shown herein, embody the principles of the embodiments and are included within their scope.
+
+Printing System Overview
+
+FIG. 1 is a block diagram of a printing system 100 in an illustrative embodiment. Printing system 100 includes a print server 110, a print controller 120, and a printer 160 having one or more marking engines 162. Print server 110 receives print jobs from client devices, stores them in a job queue, and forwards them to print controller 120.
+
+Print controller 120 includes an interface 122, a scheduler 130, a plurality of RIPs 140-1 through 140-N, and a page buffer 150. Interface 122 receives a print job 170 comprising a number of logical pages 172. A logical page is a page as defined by the print data, independent of how it is later imposed onto a physical sheet or web. Each RIP 140 is a combination of hardware and software, or hardware alone, that interprets and renders logical pages into bitmaps. In one implementation, each RIP 140 is a separate software process bound to one or more processor cores. In another implementation, some RIPs run on different blade servers, and some may include hardware accelerators for compression or color conversion.
+
+The plurality of RIPs 140 collectively comprises a total number N of RIPs. The value of N is fixed by the configuration of print controller 120, although it may be changed by an operator or when hardware is added or removed. At any particular moment, only some of the N RIPs may be available. A RIP is available when it is able to accept logical pages of the print job under consideration. A RIP may be unavailable because it is still rasterizing pages of an earlier job, because it has been reserved for a higher-priority job or for a proofing task, because it is restarting after an error, or because its output memory is full. Each RIP 140 may report its state to scheduler 130 through a status message, or scheduler 130 may maintain a table that records which work has been dispatched to each RIP and which work has been completed.
+
+Page buffer 150 stores the bitmaps produced by the RIPs until marking engine 162 consumes them. A sequencer arranges the bitmaps in print order.
+
+Allocation of Logical Pages
+
+FIG. 2 is a flowchart illustrating a method 200 for allocating logical pages in an illustrative embodiment. The steps of method 200 are described with reference to printing system 100, but method 200 may be performed in other systems. The steps are not all inclusive, may include other steps not shown, and may be performed in an alternative order.
+
+In step 202, scheduler 130 receives a print job. Scheduler 130 may determine the number of logical pages in the job from a job ticket, from the structure of the file (such as the page tree of a PDF file), or from a preliminary scan of the print data. In some cases, such as a streaming AFP job, the total number of pages is not known at the outset, and scheduler 130 allocates pages as they arrive.
+
+In step 204, scheduler 130 determines the number A of available RIPs. In step 206, scheduler 130 compares A with the total number N. If every RIP is available, scheduler 130 may proceed with a default allocation in step 208, for example by giving each RIP a group of a predetermined default size. If A is less than N, scheduler 130 proceeds to step 210 and uses an incremental allocation. If A is zero, scheduler 130 waits until at least one RIP reports that it is available.
+
+In step 210, scheduler 130 selects an initial group size S, which is the number of consecutive logical pages to assign to each available RIP. The initial group size may be a single page or a small number of pages. In one embodiment, scheduler 130 derives the initial size from the fraction of RIPs that are available, for example by computing S as the default group size D multiplied by A and divided by N, rounded down, with a minimum of one page. Thus, the fewer RIPs that are available, the smaller the first groups are.
+
+In step 212, scheduler 130 assigns a group of S logical pages to each available RIP. In step 214, scheduler 130 determines whether unassigned logical pages remain. If none remain, the method ends once the RIPs complete their work. Otherwise, in step 216, scheduler 130 again determines the number of available RIPs. If the number has increased since the prior determination, scheduler 130 increases the group size in step 218. The method then returns to step 212 for the next round of assignments. In this manner, the number of logical pages assigned to each available RIP increases iteratively as the number of available RIPs increases over time.
+
+The group size may be increased according to different rules. Under an additive rule, the size is increased by a fixed step for each RIP that has newly become available. Under a proportional rule, the size is recomputed from the current ratio of A to N. Under a geometric rule, the size is doubled each time the number of available RIPs grows. When all N RIPs have become available, the size may reach the default size D, or a maximum size, and remain there. If the number of available RIPs stays the same between rounds, scheduler 130 may keep the current size. If the number temporarily falls, for instance because a RIP is restarting, scheduler 130 may either keep or reduce the size.
+
+An assignment round need not wait for all available RIPs to finish. Scheduler 130 may dispatch a new group to a RIP as soon as that RIP completes its prior group, and may dispatch a first group to a newly freed RIP as soon as it reports availability. In such an event-driven arrangement, the current group size is updated whenever the set of available RIPs changes, and every subsequent dispatch uses the updated value.
+
+Factors Considered During Scheduling
+
+In further embodiments, scheduler 130 adjusts the group size in view of additional factors. One factor is page complexity. Scheduler 130 may estimate the rasterization time of each logical page from characteristics such as the size of the page data, the number of images and their resolution, the presence of transparency groups, and the number of fonts referenced. A group may then be closed when its estimated processing time reaches a time budget, so that a group of complex pages contains fewer pages than a group of simple pages. In this case, the increase in the number of assigned pages is achieved by increasing the time budget.
+
+A second factor is the consumption rate of the marking engine. Scheduler 130 may track how many rasterized pages are waiting in page buffer 150 and how quickly marking engine 162 is consuming them. When the buffer holds little data, scheduler 130 favors small groups so that the next pages in print order arrive soon. When the buffer holds a comfortable reserve, scheduler 130 may allow the group size to grow more rapidly.
+
+A third factor is the cost of dispatching. Each time a RIP accepts a new group, it may need to open the job, load fonts, and cache reusable objects. Scheduler 130 may measure this setup time and set a minimum group size such that setup time remains a small share of total processing time.
+
+A fourth factor is the number of pages remaining. Near the end of a job, scheduler 130 may limit the group size to the remaining page count divided by the number of available RIPs, rounded up, so that the RIPs finish at approximately the same time. Scheduler 130 may also keep pages that form a sheet, such as the front and back pages of a duplex sheet or the pages imposed side by side on a web, within the same group when that is convenient for downstream assembly.
+
+Example
+
+FIG. 3 is a timing diagram 300 for a controller with eight RIPs and a default group size of sixteen logical pages. A print job of 500 logical pages arrives when six RIPs are still occupied with an earlier job, so only two RIPs are available. Scheduler 130 computes an initial group size of sixteen multiplied by two and divided by eight, which is four pages. The first available RIP receives pages 1 to 4 and the second receives pages 5 to 8.
+
+Shortly afterward, two more RIPs finish the earlier job, giving four available RIPs. Scheduler 130 increases the group size to eight pages. The two newly freed RIPs receive pages 9 to 16 and pages 17 to 24, respectively. When the first two RIPs complete their initial groups, they receive pages 25 to 32 and pages 33 to 40.
+
+Later, two further RIPs become available, for a total of six, and the group size rises to twelve pages. Once all eight RIPs are available, the group size reaches sixteen pages and stays at that value until the remaining page count calls for smaller final groups.
+
+For comparison, suppose the scheduler had divided the entire job into two halves for the two RIPs that were idle at the outset. The six RIPs that became free later would have contributed nothing to the job. Suppose instead that the scheduler had assigned sixteen pages to each of eight RIPs at once, including the busy ones. Early pages could then have been queued behind the unfinished work of the earlier job, delaying the start of printing. The incremental allocation avoids both outcomes: the first pages begin rasterizing immediately on idle RIPs, and RIPs that free up later take on progressively larger shares of the job.
+
+Variations
+
+When several print jobs are pending, scheduler 130 may apply method 200 to each of them. For example, RIPs released by a job that is nearing completion are counted as available for the next job, so that the group size of the next job ramps up while the earlier job drains. Priorities may be assigned so that a rush job is counted first when availability is determined.
+
+Processing System
+
+The elements described herein, including scheduler 130, may be implemented as hardware, software, firmware, or a combination of these. FIG. 4 is a block diagram of a processing system 400 that executes programmed instructions to perform the operations described above. Processing system 400 includes at least one processor 402 coupled to memory elements 404 through a system bus 406, together with input/output devices 408 and network adapter interfaces 410.
+
+Embodiments may take the form of a computer program product accessible from a computer-readable medium that provides program code for use by or in connection with a computer. A computer-readable medium can be any tangible apparatus that contains or stores the program, such as a semiconductor or solid-state memory, magnetic tape, a removable computer diskette, random access memory, read-only memory, a rigid magnetic disk, or an optical disk.
+
+Although specific embodiments have been described herein, the scope is not limited to those embodiments. The scope is defined by the following claims and any equivalents thereof.
+
+CLAIMS
+
+1. An apparatus, comprising: a plurality of Raster Image Processors (RIPs) collectively comprising a total number of RIPs that are configured to process logical pages; and a scheduler configured to receive a print job, to determine that a number of available RIPs of the plurality of RIPs to process logical pages in the print job is less than the total number of RIPs, and to iteratively increase a number of the logical pages in the print job that are assigned to each of the available RIPs as the number of available RIPs increases over time.
+
+2. The apparatus of claim 1, wherein the scheduler is configured to select an initial number of logical pages assigned to each of the available RIPs based on a ratio of the number of available RIPs to the total number of RIPs.
+
+3. The apparatus of claim 1, wherein the scheduler is configured to increase the number of logical pages assigned to each of the available RIPs up to a maximum number when the number of available RIPs equals the total number of RIPs.
+
+4. The apparatus of claim 1, wherein the scheduler is configured to estimate a processing time for each of the logical pages, and to determine the number of logical pages assigned to each of the available RIPs based on the estimated processing time.
+
+5. The apparatus of claim 1, further comprising a page buffer configured to store rasterized pages for a marking engine, wherein the scheduler is configured to adjust a rate of increase based on an amount of data in the page buffer.
+
+6. The apparatus of claim 1, wherein the scheduler is configured to limit the number of logical pages assigned to each of the available RIPs based on a number of unassigned logical pages remaining in the print job.
+
+7. A method, comprising: receiving a print job at a print controller that includes a plurality of Raster Image Processors (RIPs) collectively comprising a total number of RIPs configured to process logical pages; determining that a number of available RIPs of the plurality of RIPs to process logical pages in the print job is less than the total number of RIPs; and iteratively increasing a number of the logical pages in the print job that are assigned to each of the available RIPs as the number of available RIPs increases over time.
+
+8. The method of claim 7, further comprising selecting an initial number of logical pages assigned to each of the available RIPs based on a ratio of the number of available RIPs to the total number of RIPs.
+
+9. The method of claim 7, wherein iteratively increasing comprises adding a fixed number of pages for each RIP that newly becomes available.
+
+10. The method of claim 7, further comprising dispatching a group of logical pages to a RIP upon the RIP reporting that it is available.
+
+11. The method of claim 7, further comprising limiting the number of logical pages assigned to each of the available RIPs based on a number of unassigned logical pages remaining in the print job.
+
+12. A non-transitory computer-readable medium embodying programmed instructions which, when executed by a processor, are operable for performing a method comprising: receiving a print job for a plurality of Raster Image Processors (RIPs) collectively comprising a total number of RIPs configured to process logical pages; determining that a number of available RIPs of the plurality of RIPs to process logical pages in the print job is less than the total number of RIPs; and iteratively increasing a number of the logical pages in the print job that are assigned to each of the available RIPs as the number of available RIPs increases over time.
+
+13. The medium of claim 12, wherein the method further comprises selecting an initial number of logical pages assigned to each of the available RIPs based on a ratio of the number of available RIPs to the total number of RIPs.
+
+14. The medium of claim 12, wherein the method further comprises estimating a processing time for each of the logical pages, and determining the number of logical pages assigned to each of the available RIPs based on the estimated processing time.
+
+15. The medium of claim 12, wherein the method further comprises increasing the number of logical pages assigned to each of the available RIPs up to a maximum number when all of the plurality of RIPs are available.

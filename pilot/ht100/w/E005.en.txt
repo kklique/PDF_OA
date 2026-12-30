@@ -1,0 +1,127 @@
+WIRE CONNECTION METHOD FOR ROTARY ELECTRIC MACHINE, METHOD FOR MANUFACTURING ROTARY ELECTRIC MACHINE, WIRE CONNECTION STRUCTURE FOR ROTARY ELECTRIC MACHINE, AND ROTARY ELECTRIC MACHINE
+
+TECHNICAL FIELD
+
+The present disclosure relates to a wire connection method for a rotary electric machine, a method for manufacturing a rotary electric machine, a wire connection structure for a rotary electric machine, and a rotary electric machine. More particularly, it relates to a stator winding formed of segment-type coil conductors and connected as three-phase parallel circuits in a star connection.
+
+BACKGROUND ART
+
+Rotary electric machines used as traction motors or generators often have a stator winding formed of coil segments. Each coil segment is typically a rectangular-section conductor bent into a substantially U-shaped form, having two straight slot insertion portions and a linking portion that joins them. The slot insertion portions are inserted into slots of a stator core from one axial end. The portions protruding from the other axial end are bent in the circumferential direction, and their distal ends are joined, for example by welding, according to a predetermined pattern. Because the rectangular conductors can be packed closely in the slots, such a winding achieves a high space factor and is advantageous for reducing size and increasing output.
+
+To adapt the winding to a given supply voltage and current, the winding of each phase is frequently divided into a plurality of parallel circuits. Where the number of slots per pole per phase is three, the coil segments of one phase occupy three circumferentially consecutive slots at each pole. It is then natural to form three parallel circuits per phase. However, the three slots of a group are located at mutually different electrical angles. If one parallel circuit is assigned mainly to the leading slot of each group and another mainly to the trailing slot, the voltages induced in the parallel circuits differ in phase, and in some cases in amplitude. The potential difference drives a current that flows around the loop formed by the parallel circuits and does not contribute to torque. This circulating current increases copper loss, raises the temperature of the winding, and lowers the efficiency of the machine.
+
+Circulating current can be reduced by changing the slot position occupied by each parallel circuit as the circuit advances around the stator. Such a change, however, tends to require coil segments of many different shapes, crossover conductors that extend over the coil end, or irregular joining patterns. These measures increase the number of parts, enlarge the coil end, and complicate manufacture. A connection arrangement is therefore desired that balances the parallel circuits while keeping the shapes of the coil segments and the joining work simple.
+
+SUMMARY OF THE INVENTION
+
+An object of the present disclosure is to suppress circulating current in a rotary electric machine in which coil segments of the same phase are inserted into each group of three circumferentially consecutive slots, without substantially complicating the winding.
+
+A wire connection method according to one aspect forms parallel circuits for three phases and connects them in a star connection. First and second slot insertion portions of coil segments are inserted into a plurality of circumferentially arranged slots, and distal ends of the coil segments in the insertion direction are electrically connected according to a predetermined pattern. To form one phase, the coil segments are inserted into a plurality of groups of three consecutive slots, the groups being arranged at equal circumferential intervals. A first coil segment extends from one slot of a certain group to a slot of the adjacent group, the latter being adjacent to the slot that corresponds to the one slot. A second coil segment extends from a slot at one end of another certain group to a slot at the other end of the group adjacent to that group. The same number of coil segments are inserted in each of the three slots of each group.
+
+The first coil segment thus has a straddle width wider than the interval between groups, and shifts the circuit by one slot position within the group. The second coil segment has a straddle width narrower than that interval, and returns the circuit from one end of the group to the other. By combining these segments, each parallel circuit passes through all three slot positions while the winding occupies every slot evenly. The voltages induced in the parallel circuits are thereby equalized, and circulating current is suppressed.
+
+A method for manufacturing a rotary electric machine, a wire connection structure, and a rotary electric machine based on the same arrangement are also provided. Since the change of slot position is built into the linking portions of the coil segments, the distal ends can be joined at a uniform circumferential pitch and no separate crossover conductor is needed for the change.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a schematic perspective view of a stator of a rotary electric machine according to an embodiment.
+
+FIG. 2 is a perspective view of a coil segment before insertion into a stator core.
+
+FIG. 3 is a circuit diagram showing the three-phase star connection, with three parallel circuits in each phase.
+
+FIG. 4 is a developed view of the slots showing the arrangement of the U-phase groups.
+
+FIG. 5 is a connection diagram showing one circumferential turn of a parallel circuit starting from slot U1A.
+
+FIG. 6 is a connection diagram showing the three parallel circuits of the U phase over one turn.
+
+FIG. 7 is a flowchart of a method for manufacturing the rotary electric machine.
+
+DETAILED DESCRIPTION OF EMBODIMENTS
+
+Embodiments are described below with reference to the drawings. The same or corresponding elements are given the same reference signs. The embodiments are illustrative and do not limit the scope of the claims.
+
+Overall configuration
+
+As shown in FIG. 1, a rotary electric machine 1 includes a stator 10 and a rotor, not shown, supported so as to be rotatable relative to the stator 10. In this embodiment the rotor is disposed radially inside the stator 10 and has six magnetic poles. The stator 10 includes an annular stator core 11, formed for example by stacking electromagnetic steel sheets, and a stator winding 20 mounted on the stator core 11.
+
+The stator core 11 has fifty-four slots 12 arranged at equal intervals in the circumferential direction. Each slot 12 extends through the core in the axial direction and accommodates a plurality of conductors aligned in the radial direction. The radial positions are referred to as layers. An insulating member, such as insulating paper, is interposed between the conductors and the inner surface of each slot 12.
+
+With six poles, three phases and fifty-four slots, the number of slots per pole per phase is three. One slot pitch corresponds to an electrical angle of 20 degrees, and one pole pitch of nine slots corresponds to 180 degrees.
+
+Coil segments
+
+As shown in FIG. 2, each coil segment 30 is formed from a rectangular wire having an insulating coating. It has a first slot insertion portion 31, a second slot insertion portion 32, and a linking portion 33 connecting them. The insulating coating is removed from the distal end 34 of each slot insertion portion. The linking portion 33 may have a crank-shaped apex that shifts the conductor radially by about one conductor thickness, so that neighboring linking portions can be nested without interference. The first slot insertion portion 31 is then located in one layer and the second slot insertion portion 32 in the adjacent layer.
+
+The straddle width of a coil segment is the number of slot pitches between the slot receiving the first slot insertion portion 31 and the slot receiving the second slot insertion portion 32. This embodiment uses a wide coil segment 30W with a straddle width of ten slots and a narrow coil segment 30N with a straddle width of seven slots. The two types differ essentially only in the circumferential span of the linking portion 33 and can be formed with the same wire and similar forming tools.
+
+Arrangement of the groups
+
+As shown in FIG. 3, the stator winding 20 comprises U-phase, V-phase and W-phase windings. Each phase winding has three parallel circuits. One end of every parallel circuit of a phase is connected to the terminal of that phase, and the other ends of all the parallel circuits are connected to a neutral point, directly or through a neutral conductor such as a bus bar.
+
+The slots receiving the U phase form six groups U1 to U6, arranged at intervals of nine slots. Each group consists of three consecutive slots A, B and C, in this order in the circumferential direction. Slot y of group Ux is denoted Uxy, so that, for example, U2B is the middle slot of the second group. If slot U1A is taken as the first slot of the stator core, group U1 occupies the first to third slots, group U2 the tenth to twelfth slots, and so on, up to group U6 in the forty-sixth to forty-eighth slots. The V phase and the W phase have the same arrangement and are displaced from the U phase by six slots and twelve slots, respectively, which corresponds to electrical angles of 120 degrees and 240 degrees.
+
+Connection of one turn
+
+FIG. 5 shows one turn around the stator of the parallel circuit starting from slot U1A. The circuit proceeds through the slots U1A, U2B, U3B, U4C, U5C and U6A in this order and is then connected to slot U1A of the next turn.
+
+The connection from U1A to U2B is made by the linking portion of a wide coil segment 30W. Here U1A is one slot of a certain group, and U2B is the slot of the adjacent group that neighbors U2A, the slot corresponding to U1A. The connection from U2B to U3B is made by joining distal ends, at a pitch of nine slots. The connection from U3B to U4C is made by another wide coil segment 30W, and the connection from U4C to U5C is again a joint at a pitch of nine slots. The connection from U5C to U6A is made by a narrow coil segment 30N, which extends from the slot at one end of group U5 to the slot at the other end of group U6. Finally, the connection from U6A to U1A of the next turn is a joint at a pitch of nine slots.
+
+The successive pitches are therefore ten, nine, ten, nine, seven and nine slots. Their sum is fifty-four, so the circuit returns to its starting slot position after exactly one revolution. Over this turn the circuit passes through slot position A twice (U1A and U6A), position B twice (U2B and U3B), and position C twice (U4C and U5C).
+
+The three parallel circuits
+
+FIG. 6 shows the three parallel circuits of the U phase. The second circuit starts from slot U1B and proceeds through U1B, U2C, U3C, U4A, U5A and U6B before returning to U1B. It uses a wide coil segment from U1B to U2C, a narrow coil segment from U3C to U4A, and a wide coil segment from U5A to U6B. The third circuit starts from slot U1C and proceeds through U1C, U2A, U3A, U4B, U5B and U6C before returning to U1C. It uses a narrow coil segment from U1C to U2A and wide coil segments from U3A to U4B and from U5B to U6C.
+
+Thus, between each of the group pairs U1 and U2, U3 and U4, and U5 and U6, there are two wide coil segments, extending from slot A to slot B and from slot B to slot C, and one narrow coil segment, extending from slot C to slot A. Each of the eighteen U-phase slots receives one conductor from these three circuits in one turn. Moreover, every distal end connection, including the transition to the next turn, has the same pitch of nine slots. The circumferential bending of the protruding portions and the joining operation can therefore be performed uniformly around the core.
+
+Electrical balance
+
+Taking the electrical angle of slot position B as a reference, and accounting for the reversal of winding direction between adjacent poles, positions A and C are displaced by minus 20 degrees and plus 20 degrees. Because each parallel circuit contains two conductors at each of the three positions in one turn, the vector sum of its induced voltages has the same magnitude and the same phase as that of each of the other two circuits. In principle, therefore, no fundamental-frequency potential difference arises among them. The same holds for harmonic components, since each circuit samples the three slot positions in equal proportion.
+
+By way of comparison, consider an arrangement in which every connection has a pitch of nine slots. One circuit then occupies only position A, a second only position B, and a third only position C. Their induced voltages differ in phase by 20 or 40 degrees, and a circulating current flows through the closed loops formed between the terminal and the neutral point. The arrangement of the embodiment removes this cause of circulating current.
+
+Multiple turns and layers
+
+When each slot accommodates more conductors, the above turn is repeated at further radial positions, and the joint from U6A leads to slot U1A in the layer assigned to the next turn. For example, the linking portion of a coil segment may extend between an odd-numbered layer and the adjacent even-numbered layer, and the joints may be made between distal ends that are radially adjacent after bending. Layer positions not filled by one series of turns are filled by a further series following the same circumferential sequence with the radial positions interchanged. Since each turn is balanced in itself, a circuit formed by connecting several turns in series is also balanced. Lead portions for the terminal and the neutral point may be provided by special segments each having a single slot insertion portion.
+
+Method for manufacturing
+
+As shown in FIG. 7, the manufacturing method includes a preparing step, an inserting step, a bending step, a joining step and an insulating step. In the preparing step, the stator core 11 with insulating members and the coil segments of both straddle widths are prepared. In the inserting step, which includes the first step of the wire connection method, the coil segments are inserted from one axial end of the stator core 11 so that the slots are occupied in the above arrangement for each phase. The coil segments may be assembled in advance into an annular basket and inserted together. In the bending step, the portions protruding from the other axial end are bent circumferentially so that the distal ends to be connected are brought next to each other. In the joining step, those distal ends are joined by laser welding, arc welding or the like, and the parallel circuits are connected to the phase terminals and the neutral point. In the insulating step, the joints are covered with an insulating resin. The stator 10 is then assembled with the rotor and a housing to complete the rotary electric machine 1.
+
+Modifications
+
+The number of poles is not limited to six. For an even number of poles with three slots per pole per phase, narrow and wide coil segments may be arranged so that each parallel circuit occupies the three slot positions equally, either within one turn or over a plurality of turns. The number of slots changes accordingly, for example to seventy-two for eight poles. The rotor may be disposed outside the stator, and the rotary electric machine may be a motor, a generator or a motor-generator. The coil segments may be made of copper, a copper alloy, aluminum or another conductive material. The order in which the three phases are inserted, and the direction in which the circuit advances around the stator, may also be changed.
+
+CLAIMS
+
+1. A wire connection method for an electrical rotating machine, the method being a method of forming parallel circuits for three phases and connecting the parallel circuits for the three phases by a star connection, by inserting first and second slot insertion portions of each of coil segments into a plurality of circumferentially arranged slots and electrically connecting distal ends of the coil segments in their insertion direction according to a predetermined pattern, each of the coil segments comprising the first and second slot insertion portions that are a pair of slot insertion portions and a linking portion connecting the first and second slot insertion portions, the method comprising a first step of inserting the coil segments to form one phase among the three phases into a plurality of groups of circumferentially consecutive three slots among the plurality of slots, the groups being circumferentially arranged at equal intervals, so that a first slot insertion portion of a first coil segment is inserted into one slot of a certain group, and a second slot insertion portion of the first coil segment is inserted into a slot of a group adjacent to the certain group, the slot being adjacent to a slot corresponding to the one slot, and that a first slot insertion portion of a second coil segment is inserted into one slot at an end of another certain group, and a second slot insertion portion of the second coil segment is inserted into a slot at another end of a group adjacent to said another certain group, and that same number of coil segments are inserted in each of the three slots of each group.
+
+2. The wire connection method according to claim 1, wherein the first coil segment has a straddle width larger by one slot pitch than the interval between adjacent groups, and the second coil segment has a straddle width smaller by two slot pitches than the interval between adjacent groups.
+
+3. The wire connection method according to claim 1 or 2, further comprising a second step of connecting distal ends of the coil segments such that each connection made at the distal ends spans a number of slot pitches equal to the interval between adjacent groups.
+
+4. The wire connection method according to any one of claims 1 to 3, wherein three parallel circuits are formed for each phase.
+
+5. The wire connection method according to claim 4, wherein each of the parallel circuits passes through the three slot positions of the groups an equal number of times.
+
+6. The wire connection method according to any one of claims 1 to 5, wherein six groups are provided for each phase, and fifty-four slots are provided.
+
+7. The wire connection method according to claim 6, wherein, where the three slots of each group are slots A, B and C in circumferential order, the six groups are groups U1 to U6, and slot y of group Ux is slot Uxy, one of the parallel circuits is wired in the order of slots U1A, U2B, U3B, U4C, U5C and U6A and is then connected to slot U1A of a next turn.
+
+8. The wire connection method according to claim 7, wherein the first coil segment is used for the connection from slot U1A to slot U2B and for the connection from slot U3B to slot U4C, and the second coil segment is used for the connection from slot U5C to slot U6A.
+
+9. A method for manufacturing an electrical rotating machine, comprising: forming a stator winding on a stator core by the wire connection method according to any one of claims 1 to 8; and assembling the stator core having the stator winding with a rotor.
+
+10. A wire connection structure for an electrical rotating machine, comprising coil segments each having first and second slot insertion portions and a linking portion connecting them, the slot insertion portions being disposed in a plurality of circumferentially arranged slots and distal ends of the coil segments being electrically connected to form parallel circuits for three phases connected by a star connection, wherein the coil segments of one phase are disposed in a plurality of groups of circumferentially consecutive three slots arranged at equal intervals, the coil segments include a first coil segment extending from one slot of a certain group to a slot of an adjacent group that is adjacent to a slot corresponding to the one slot, and a second coil segment extending from a slot at one end of another certain group to a slot at another end of a group adjacent thereto, and a same number of coil segments are disposed in each of the three slots of each group.
+
+11. The wire connection structure according to claim 10, wherein the first coil segment has a straddle width larger than the interval between adjacent groups and the second coil segment has a straddle width smaller than the interval between adjacent groups.
+
+12. The wire connection structure according to claim 10 or 11, wherein connections between the distal ends have a uniform circumferential pitch.
+
+13. The wire connection structure according to any one of claims 10 to 12, wherein each phase has three parallel circuits, and each parallel circuit occupies the three slot positions of the groups in equal numbers.
+
+14. An electrical rotating machine comprising: a stator including a stator core having the plurality of slots and the wire connection structure according to any one of claims 10 to 13; and a rotor rotatable relative to the stator.
+
+15. The electrical rotating machine according to claim 14, wherein the rotor has six poles and the stator core has fifty-four slots.

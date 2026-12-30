@@ -1,0 +1,89 @@
+CHARGING ARRANGEMENT FOR AN ELECTRICAL VEHICLE AND RESPECTIVE METHOD
+
+TECHNICAL FIELD
+
+The invention relates to a charging arrangement for an electrical vehicle, comprising the electrical vehicle and a charger component, and to a respective method for charging the electrical vehicle. In particular, the invention relates to conductive charging through the underbody of the vehicle, where a connector on the vehicle is brought into contact with a counterpart connector arranged on the ground.
+
+BACKGROUND ART
+
+Electrical vehicles are usually charged by means of a cable which a user plugs manually into a socket on the side, front or rear of the vehicle. The cable has to be handled for every charging operation and may be heavy when high charging power is to be transferred. It may be dirty or wet, occupies space in the parking area and can form a tripping hazard. In addition, users may forget to connect the vehicle, so that the battery is not sufficiently charged when the vehicle is needed again.
+
+Inductive charging systems avoid the cable by transferring energy between a primary coil in the ground and a secondary coil in the vehicle. Such systems require comparatively large and expensive components, have losses depending on the air gap and the lateral offset between the coils, and may need measures for detecting foreign objects and limiting stray fields.
+
+Conductive automatic charging systems are also known, in which a robot arm or a lifting device moves a plug towards a socket of the vehicle. Such systems generally rely on sensors, actuators and control software for locating the socket. They are therefore complex, costly and susceptible to failure, in particular in outdoor environments where dirt, snow or ice may be present. Other solutions use a rigidly mounted plate on the ground which is contacted by a pin assembly lowered from the vehicle. These require precise parking, and contact surfaces lying openly on the plate can be contaminated or touched by persons or animals.
+
+SUMMARY OF THE INVENTION
+
+It is an object of the invention to provide a charging arrangement and a respective method which allow a reliable electrical connection to be established between an electrical vehicle and a charger component without manual handling of a cable, which tolerate inaccuracies in the position and orientation of the parked vehicle, and which have a simple and robust construction.
+
+The object is solved by a charging arrangement according to claim 1 and by the respective method. The electrical vehicle comprises a first charging connector arranged underneath the vehicle. The first charging connector comprises at least two vehicle contacts which are spaced apart from each other, extend in the longitudinal direction of the vehicle and extend from the vehicle towards ground. The charger component comprises at least one spring attached to ground and a second charging connector attached to the at least one spring. The spring force allows a vertical, horizontal and rotational movement of the second charging connector. The second charging connector comprises at least two charging contacts corresponding to the vehicle contacts and at least three intermediate elements, each charging contact being arranged recessed between two adjacent intermediate elements. The charging contacts and/or the intermediate elements extend in a longitudinal direction such that the electrical connection is established by inserting the first charging connector onto the second charging connector.
+
+Because the second charging connector is carried by the at least one spring, it can follow the first charging connector. A lateral offset or a slight angle between the longitudinal axis of the vehicle and that of the charger component is compensated passively, without motors or position sensors on the ground side. The spring force at the same time presses the charging contacts against the vehicle contacts. The recessed arrangement protects the charging contacts against accidental touching and mechanical damage, while the intermediate elements serve as guides for the vehicle contacts. Because contacts and intermediate elements extend longitudinally, the connection can be made while the vehicle is driven over the charger component, and a certain tolerance in the stopping position is obtained.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+Fig. 1 shows a schematic side view of an electrical vehicle positioned above a charger component.
+
+Fig. 2 shows a schematic cross-sectional view of the first charging connector and the second charging connector before connection.
+
+Fig. 3 shows the connectors of Fig. 2 in the connected state.
+
+Fig. 4 shows a top view of the second charging connector.
+
+Fig. 5 shows a perspective view of the charger component with several springs.
+
+DETAILED DESCRIPTION
+
+Fig. 1 shows a charging arrangement comprising an electrical vehicle 2 and a charger component 3. The electrical vehicle 2 may be a passenger car, a van, a bus, a truck or an industrial vehicle such as an automated guided vehicle, driven at least partly by electrical energy stored in a battery. The charger component 3 is installed on ground 6, for example on the floor of a garage, in a parking space or at a loading bay.
+
+The vehicle 2 comprises a first charging connector 1 arranged underneath the vehicle, for example at the underbody between the front axle and the rear axle, or in front of the front axle. The first charging connector 1 is electrically connected to the battery via an on-board charger or, in the case of direct current charging, via protective switching elements. It can be fixed permanently to the underbody or be mounted on a lowering device which retracts it while the vehicle is driving, so that ground clearance is maintained.
+
+As shown in Fig. 2, the first charging connector 1 comprises at least two vehicle contacts 16 which are spaced apart from each other. Each vehicle contact 16 has the form of a blade or rail which extends in the longitudinal direction of the vehicle 2 and projects downwards towards ground 6. The vehicle contacts 16 may be made of copper or a copper alloy and may be plated, for example with silver, to reduce contact resistance and corrosion. They are held by an insulating carrier. The free lower edges and the front and rear ends of the blades can be rounded or chamfered to facilitate insertion.
+
+The charger component 3 comprises at least one spring 7 attached to ground 6, either directly or by means of a base plate anchored to the floor. The second charging connector 4 is attached to the upper end of the at least one spring 7. The spring 7 may be a helical compression spring, a conical spring, a leaf spring arrangement or an elastomeric spring element. A single spring of sufficiently large diameter permits the second charging connector 4 to move up and down, to shift sideways and forwards or backwards, and to tilt and twist. Alternatively, as shown in Fig. 5, several springs 7, for example four springs arranged near the corners of the second charging connector 4, carry the connector. Their stiffness is chosen such that the connector is held in a defined rest position when unloaded and yields under the forces exerted by the first charging connector 1. A flexible bellows may surround the springs 7 to keep out dirt and water, and the supply cable is routed through the bellows with sufficient slack to follow all movements.
+
+The second charging connector 4 comprises at least two charging contacts 8 corresponding to the at least two vehicle contacts 16, and at least three intermediate elements 9. The intermediate elements 9 are ridges of electrically insulating material, such as a glass-fibre reinforced polymer, extending parallel to one another. Between each pair of adjacent intermediate elements 9 a channel is formed, and a charging contact 8 is arranged at the bottom or on the side walls of the channel, below the upper surfaces of the intermediate elements 9. With two charging contacts 8, three intermediate elements 9 thus define two channels. Additional channels and contacts may be provided for further phases, a neutral conductor, a protective earth conductor or communication lines, the number of intermediate elements 9 being increased accordingly.
+
+The upper portions of the intermediate elements 9 may have a tapered, roof-like cross section. A blade of the first charging connector 1 which arrives with a lateral offset then meets an inclined surface and pushes the second charging connector 4 sideways against the spring force until the blade slides into its channel. As shown in Fig. 4, the ends of the intermediate elements 9 facing the approaching vehicle are preferably pointed or bevelled, and the channels may widen towards this end in a funnel shape. A yaw angle of the vehicle is compensated by a rotation of the second charging connector 4 about a substantially vertical axis, and differences in height, for instance due to vehicle load or tyre pressure, are compensated by compression of the springs 7.
+
+In the connected state shown in Fig. 3, each vehicle contact 16 is received in one of the channels and touches the corresponding charging contact 8. The charging contacts 8 may comprise resilient lamellae or pairs of opposed spring fingers which clamp the blade. Relative longitudinal movement between blade and lamellae during insertion wipes the contact surfaces and removes oxide films, water or thin ice.
+
+Voltage is preferably applied to the charging contacts 8 only after a control unit has confirmed proper connection, for example by means of an auxiliary pilot contact or by communication between vehicle and charger component. The contacts are de-energised before the vehicle leaves or when the connection is interrupted. Drain openings at the bottom of the channels may be provided for water, and a heating element may be integrated into the second charging connector 4 to prevent freezing.
+
+EXAMPLES
+
+In one example, a passenger car carries a first charging connector with two blades having a length of 150 mm, a height of 25 mm and a centre distance of 60 mm, mounted on a retractable holder. The charger component has three intermediate elements and two channels on four helical springs, which allow a lateral and vertical displacement of about 30 mm and a rotation of a few degrees. The driver drives forwards over the charger component; the holder lowers the blades slightly ahead of the second charging connector, and the blades enter the funnel-shaped channel openings.
+
+In a further example for a commercial vehicle, five channels are provided for three phase conductors, a neutral conductor and a protective earth conductor. The earth blade protrudes further than the others, so that the protective connection is made first and separated last.
+
+A method of charging therefore comprises positioning the vehicle above the charger component, moving the first charging connector onto the second charging connector, letting the second charging connector align itself by deflection of the at least one spring, checking the connection, and supplying electrical energy. The embodiments described can be combined with one another, and modifications are possible within the scope of the claims.
+
+CLAIMS
+
+1. Charging arrangement for an electrical vehicle (2), comprising the electrical vehicle (2) and a charger component (3), whereby the electrical vehicle (2) comprises a first charging connector (1) arranged underneath the electrical vehicle (2) for receiving electrical energy to charge the electrical vehicle (2), whereby the first charging connector (1) comprises at least two vehicle contacts (16) which are spaced apart from each other and extend both in longitudinal direction of the electrical vehicle (2) and from the electrical vehicle (2) towards ground (6), and the charger component (3) comprises at least one spring (7) attached to ground (6) and a second charging connector (4) for providing electrical energy to the electrical vehicle (2), whereby the second charging connector (4) is attached to the at least one spring (7), the spring force allowing a vertical, horizontal and rotational movement of the second charging connector (4), the second charging connector (4) comprises at least two charging contacts (8) corresponding to the at least two vehicle contacts (16) and at least three intermediate elements (9), each charging contact arranged recessed between two adjacent intermediate elements (9), the at least two charging contacts (8) and/or the at least three intermediate elements (9) extend in a longitudinal direction such that, by inserting and/or connecting the first charging connector (1) onto and/or with the second charging connector (4), electrical connection is established between the first charging connector (1) and the second charging connector (4).
+
+2. Charging arrangement according to claim 1, wherein the at least one spring (7) is a helical spring, a conical spring, a leaf spring or an elastomeric spring element.
+
+3. Charging arrangement according to claim 1 or 2, wherein the second charging connector (4) is carried by a plurality of springs (7) spaced apart from one another.
+
+4. Charging arrangement according to any one of the preceding claims, wherein the vehicle contacts (16) are blade-shaped contacts projecting downwards from an insulating carrier.
+
+5. Charging arrangement according to any one of the preceding claims, wherein the intermediate elements (9) are made of electrically insulating material and form parallel channels in which the charging contacts (8) are arranged.
+
+6. Charging arrangement according to any one of the preceding claims, wherein upper portions of the intermediate elements (9) are tapered so as to guide the vehicle contacts (16) towards the charging contacts (8).
+
+7. Charging arrangement according to any one of the preceding claims, wherein ends of the intermediate elements (9) are bevelled or pointed such that openings between adjacent intermediate elements (9) widen in a funnel shape.
+
+8. Charging arrangement according to any one of the preceding claims, wherein the charging contacts (8) comprise resilient lamellae or spring fingers for contacting the vehicle contacts (16).
+
+9. Charging arrangement according to any one of the preceding claims, wherein the first charging connector (1) is mounted on a lowering device for moving the first charging connector (1) towards ground (6) and retracting it.
+
+10. Charging arrangement according to any one of the preceding claims, wherein a flexible bellows surrounds the at least one spring (7).
+
+11. Charging arrangement according to any one of the preceding claims, further comprising a control unit configured to energise the charging contacts (8) only after proper connection between the first charging connector (1) and the second charging connector (4) has been detected.
+
+12. Charging arrangement according to any one of the preceding claims, wherein the second charging connector (4) comprises a heating element and/or drain openings.
+
+13. Method for charging an electrical vehicle (2) using a charging arrangement according to any one of the preceding claims, comprising inserting the first charging connector (1) onto the second charging connector (4), whereby the second charging connector (4) moves against the spring force of the at least one spring (7) to align with the first charging connector (1), and supplying electrical energy from the charger component (3) to the electrical vehicle (2).
+
+14. Method according to claim 13, wherein the first charging connector (1) is inserted onto the second charging connector (4) by driving the electrical vehicle (2) in its longitudinal direction over the charger component (3).

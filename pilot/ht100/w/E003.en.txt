@@ -1,0 +1,148 @@
+METHOD FOR MANUFACTURING ARMATURE, AND DEVICE FOR MANUFACTURING ARMATURE
+
+TECHNICAL FIELD
+
+The present disclosure relates to a method for manufacturing an armature and to a device for manufacturing an armature. More particularly, it relates to the manufacture of an armature in which segment conductors inserted into slots of an armature core from both axial sides are joined together inside the slots.
+
+BACKGROUND ART
+
+To raise the space factor of the conductor in each slot of a rotating electrical machine, it is known to form the coil from segment conductors made of rectangular wire. In one known arrangement, each segment conductor is formed in advance into a substantially U-shape, inserted into the slots from one axial side of the core, and then twisted and welded at the ends protruding from the other side. In another arrangement, the coil is divided in the axial direction. First segment conductors are inserted into the slots from one axial side, second segment conductors are inserted from the other axial side, and the leg parts of the two are overlapped inside the slots and joined there.
+
+When the leg parts are joined inside the slots, they are generally pressed against one another while being heated, for example to sinter a joining material containing metal particles that is interposed between the joint surfaces. A pressing member, such as a single common pressing plate, is brought into contact with the coil ends of the segment conductors and moved in the axial direction, or in the radial direction, so that the overlapped leg parts receive a joining pressure.
+
+The segment conductors, however, have dimensional tolerances arising from cutting and bending of the wire. The positions at which the individual segment conductors are held in the slots also vary. Consequently, when a plurality of segment conductors are pressed by one common member, the member first contacts the segment conductor that protrudes the most. That conductor receives an excessive load, while a conductor that is slightly recessed receives an insufficient load or none at all.
+
+SUMMARY OF THE INVENTION
+
+Problem to be Solved
+
+An object of the present disclosure is to provide a method and a device for manufacturing an armature in which an appropriate pressing force can be applied to each of a plurality of segment conductors during joining, even when the dimensions or positions of the segment conductors vary.
+
+Means for Solving the Problem
+
+A method for manufacturing an armature according to a first aspect is a method for manufacturing an armature including an armature core provided with a plurality of slots extending in a central axis line direction, and a coil part including a plurality of segment conductors having leg parts extending in the central axis line direction, the plurality of leg parts being joined together. The method includes a step of disposing, in the slots, both first leg parts of first segment conductors disposed on one side of the armature core in the central axis line direction and second leg parts of second segment conductors disposed on the other side, and a joining step of joining together the first segment conductors and the second segment conductors disposed in the slots. The joining step includes a step of independently pressing pressing-target segment conductors by a plurality of pressing jigs disposed for each of the pressing-target segment conductors, such that the pressing jigs are movable relative to each other. At least either one of the first segment conductors and the second segment conductors serves as the pressing-target segment conductors.
+
+A device for manufacturing an armature according to a second aspect includes a holding part configured to hold the armature core in which the first leg parts and the second leg parts are disposed in the slots, a plurality of pressing jigs disposed for each of the pressing-target segment conductors and movable relative to each other, and a drive part configured to cause the pressing jigs to independently press the pressing-target segment conductors.
+
+Advantageous Effects
+
+According to the present disclosure, variation in the pressing force among the joints can be suppressed. As a result, unbonded portions and local overloading are reduced, and the electrical and mechanical quality of the coil part is stabilized.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a plan view of a stator viewed in the central axis line direction.
+FIG. 2 is an exploded perspective view showing a stator core, first segment conductors and second segment conductors.
+FIG. 3 is a sectional view showing first leg parts and second leg parts overlapped in a slot.
+FIG. 4 is a schematic sectional view of a manufacturing device according to a first embodiment.
+FIG. 5 is an enlarged view showing pressing jigs in contact with coil end portions of segment conductors.
+FIG. 6 is a flowchart of a method for manufacturing the armature.
+FIG. 7 is a schematic view of pressing jigs according to a second embodiment.
+FIG. 8 is a schematic view of pressing jigs according to a third embodiment.
+
+DETAILED DESCRIPTION
+
+Embodiments are described below with reference to the drawings. In the following description, the "central axis line direction", or "axial direction", means the direction of the rotation axis of the rotating electrical machine. The "radial direction" and the "circumferential direction" are defined with respect to that axis. "One side" in the axial direction is referred to as the A1 side and the "other side" as the A2 side.
+
+First Embodiment
+
+Structure of the Armature
+
+As shown in FIG. 1, a stator 100, which is an example of an armature, includes a stator core 10 as an armature core and a coil part 20. The stator core 10 is formed, for example, by stacking a plurality of electromagnetic steel sheets in the axial direction, and has an annular shape centered on a central axis C. A plurality of slots 11 extending in the axial direction are arranged in the circumferential direction. Each slot 11 penetrates the stator core 10 from an end face on the A1 side to an end face on the A2 side.
+
+The coil part 20 includes a plurality of segment conductors 30. Each segment conductor 30 is a rectangular conductor made of copper, a copper alloy, aluminum or the like, and is covered with an insulating coating except at its joint portions. As shown in FIG. 2, the segment conductors 30 include first segment conductors 31 disposed on the A1 side of the stator core 10 and second segment conductors 32 disposed on the A2 side.
+
+Each first segment conductor 31 has two first leg parts 31a extending in the axial direction and a first coil end portion 31b connecting them. Each second segment conductor 32 similarly has two second leg parts 32a and a second coil end portion 32b. The first coil end portions 31b and the second coil end portions 32b lie outside the slots 11.
+
+The first leg part 31a and the second leg part 32a have joint surfaces 33 facing each other. As shown in FIG. 3, for example, each tip is formed with a step so that the two leg parts overlap in the radial direction over a predetermined axial length. A joining material 40 is disposed between the joint surfaces 33. The joining material 40 is, for example, a paste or a sheet containing fine silver or copper particles that sinters under heat and pressure.
+
+In each slot 11, a plurality of pairs of leg parts are aligned in the radial direction, for example six or eight layers. An insulating sheet 12 is disposed between the inner surface of the slot 11 and the leg parts.
+
+Manufacturing Device
+
+As shown in FIG. 4, a manufacturing device 200 includes a holding part 50, a pressing unit 60, a drive part 70, a heating part 80 and a control part 90.
+
+The holding part 50 supports the stator core 10 with its central axis oriented vertically. In this embodiment, the A2 side faces downward. A support table 51 receives the second coil end portions 32b and fixes the axial positions of the second segment conductors 32. The first segment conductors 31, inserted from above, serve as the pressing-target segment conductors.
+
+The pressing unit 60 includes a plurality of pressing jigs 61 and a jig holder 62. At least one pressing jig 61 is provided for each first segment conductor 31. The jigs are arranged in an annular pattern corresponding to the arrangement of the first coil end portions 31b. Each pressing jig 61 has a contact portion 61a that abuts on the upper surface of the first coil end portion 31b and a shaft portion 61b that is supported by the jig holder 62 so as to be slidable in the axial direction. Because each shaft portion 61b slides separately in its own guide bore 62a, each pressing jig 61 is movable relative to the other pressing jigs 61.
+
+The contact portion 61a preferably has a recess or an inclined surface following the outer shape of the corresponding first coil end portion 31b. When the coil end portion has a crank-shaped or mountain-shaped apex, a groove that receives the apex suppresses lateral slipping of the conductor during pressing.
+
+As shown in FIG. 5, an elastic member 63, such as a compression coil spring, is disposed between each pressing jig 61 and a common pressure plate 71 of the drive part 70. The elastic member 63 has a preload set in accordance with the joining pressure. The pressure plate 71 is moved in the axial direction by an actuator 72, such as a servo press or a hydraulic cylinder. As the pressure plate 71 descends, the jig that first contacts its conductor stops at that position and its elastic member is compressed, while the remaining jigs continue to descend until they contact their own conductors. The force applied to each conductor is determined by the amount of compression of the corresponding elastic member. By using elastic members having a small spring constant and a predetermined preload, the difference in force caused by a height difference between conductors can be kept small.
+
+The heating part 80 heats the joint portions. It may be, for example, an induction heating coil disposed radially inside and outside the stator core 10, a furnace in which the holding part 50 and the pressing unit 60 are accommodated together, or an energizing circuit that passes a current through the segment conductors so that the joint portions generate heat.
+
+The control part 90 includes a processor and a memory and controls the actuator 72 and the heating part 80.
+
+Manufacturing Method
+
+The manufacturing method is described with reference to FIG. 6.
+
+In step S1, the stator core 10, the first segment conductors 31 and the second segment conductors 32 are prepared. The joining material 40 is applied to the joint surfaces of at least one of the two groups.
+
+In step S2, the second segment conductors 32 are arranged in an annular shape on the support table 51, and their second leg parts 32a are inserted into the slots 11 from the A2 side.
+
+In step S3, the first leg parts 31a of the first segment conductors 31 are inserted into the slots 11 from the A1 side. After steps S2 and S3, both the first leg parts 31a and the second leg parts 32a are disposed in the slots 11, with the corresponding joint surfaces facing each other across the joining material 40. The order of steps S2 and S3 may be reversed.
+
+In step S4, the pressing unit 60 is positioned above the stator core 10 and each pressing jig 61 is aligned with its segment conductor. The actuator 72 lowers the pressure plate 71, and the pressing jigs 61 independently press the respective first segment conductors 31. In this embodiment the joint surfaces overlap in a direction having an axial component, for example on inclined or stepped surfaces, so that the axial force produces a contact pressure at each joint surface. Lowering is completed when the pressure plate 71 reaches a predetermined position at which every elastic member 63 has been compressed beyond its initial length.
+
+In step S5, the heating part 80 heats the joint portions while the pressing is maintained. For a silver sintering material, the joint may for instance be held at 200 to 300 degrees Celsius under a pressure of 1 to 20 MPa for one to ten minutes. During sintering, the thickness of the joining material 40 decreases. Each pressing jig 61 follows the decrease at its own location under the urging force of its elastic member 63, so that pressure is not lost at any joint.
+
+In step S6, the joint portions are cooled, the pressure plate 71 is raised and the stator 100 is removed.
+
+Operation and Effects
+
+Suppose that the upper ends of the first coil end portions 31b vary in height by up to 0.5 mm. With a single rigid plate, only the highest conductors would be contacted until they yield or the joining material under them is squeezed out. With the independently movable pressing jigs 61, each conductor is contacted. When each elastic member 63 has a spring constant of 10 N/mm and is preloaded to 100 N, a height difference of 0.5 mm changes the force by only 5 N, which is about 5 percent of the set value. These values are illustrative and are selected according to the joint area and the joining material.
+
+Second Embodiment
+
+In a second embodiment shown in FIG. 7, a fluid pressure is used in place of the elastic members 63. Each pressing jig 61 is formed as a piston slidably received in a cylinder chamber 64 provided in the jig holder 62. The cylinder chambers 64 communicate with a common fluid passage 65 to which a fluid such as air or a heat-resistant oil is supplied from a pressure source. Because the pressure in the passage is the same for all chambers, pistons having the same pressure-receiving area apply the same force to their conductors irrespective of their strokes.
+
+Third Embodiment
+
+In a third embodiment shown in FIG. 8, both the first segment conductors 31 and the second segment conductors 32 serve as pressing-target segment conductors. An upper pressing unit 60U and a lower pressing unit 60L, each having independently movable pressing jigs 61, are disposed on the A1 side and the A2 side. The stator core 10 is held at its outer periphery. The two units are driven toward each other, preferably at the same time, so that the joint portions remain near their designed axial positions in the slots 11.
+
+Modifications
+
+The pressing direction is not limited to the axial direction. When the joint surfaces 33 face each other in the radial direction, pressing jigs may be inserted from the radially inner side and independently press the coil end portions radially outward against an annular backing member.
+
+One pressing jig may be provided for each segment conductor, or for each leg part. A group of segment conductors whose relative heights are fixed by a common insulating member may be treated as one pressing target and pressed by one jig. Each pressing jig may also be driven by its own actuator and provided with a load sensor, so that the control part 90 adjusts the force individually and stops an individual jig when an abnormal load or stroke is detected.
+
+The armature is not limited to a stator and may be a rotor having a winding. The embodiments and modifications described above can be combined as long as no technical contradiction arises. The scope of the invention is defined by the claims and includes all changes within the meaning and range of equivalents of the claims.
+
+CLAIMS
+
+1. A method for manufacturing an armature including an armature core provided with a plurality of slots extending in a central axis line direction; and a coil part including a plurality of segment conductors having leg parts extending in the central axis line direction, the plurality of leg parts being joined together, the method comprising:
+a step of disposing, in the plurality of slots, both of first leg parts of first segment conductors disposed on one side in a central axis line direction of the armature core among the plurality of segment conductors and second leg parts of second segment conductors disposed on an other side in a central axis line direction of the armature core; and
+a joining step of joining together the first segment conductors and the second segment conductors disposed in the plurality of slots,
+wherein the joining step includes a step of independently pressing pressing-target segment conductors by a plurality of pressing jigs disposed for each of the pressing-target segment conductors, such that the plurality of pressing jigs are movable relative to each other, at least either one of the first segment conductors and the second segment conductors disposed in the plurality of slots serving as the pressing-target segment conductors.
+
+2. The method according to claim 1, wherein each of the pressing jigs presses a coil end portion of a corresponding one of the pressing-target segment conductors, the coil end portion being located outside the slots.
+
+3. The method according to claim 1 or 2, wherein the step of independently pressing includes pressing each of the pressing-target segment conductors in the central axis line direction.
+
+4. The method according to any one of claims 1 to 3, wherein each of the pressing jigs is urged by an individual elastic member, and the elastic members are compressed by movement of a common pressure plate.
+
+5. The method according to any one of claims 1 to 3, wherein the pressing jigs are driven by a fluid pressure supplied from a common fluid passage.
+
+6. The method according to any one of claims 1 to 5, wherein the joining step includes heating joint portions between the first leg parts and the second leg parts while the pressing by the plurality of pressing jigs is maintained.
+
+7. The method according to claim 6, wherein a joining material containing metal particles is disposed between each of the first leg parts and a corresponding one of the second leg parts, and the joining material is sintered in the joining step.
+
+8. The method according to claim 7, wherein each of the pressing jigs moves independently so as to follow a decrease in thickness of the joining material during sintering.
+
+9. The method according to any one of claims 1 to 8, wherein both of the first segment conductors and the second segment conductors serve as the pressing-target segment conductors, and are pressed from the one side and the other side, respectively.
+
+10. A device for manufacturing an armature including an armature core provided with a plurality of slots extending in a central axis line direction, and a coil part including first segment conductors disposed on one side of the armature core in the central axis line direction and second segment conductors disposed on an other side, the device comprising:
+a holding part configured to hold the armature core in a state in which first leg parts of the first segment conductors and second leg parts of the second segment conductors are disposed in the slots;
+a plurality of pressing jigs disposed for each of pressing-target segment conductors, the pressing-target segment conductors being at least either one of the first segment conductors and the second segment conductors, and the pressing jigs being movable relative to each other; and
+a drive part configured to cause the plurality of pressing jigs to independently press the pressing-target segment conductors so as to join the first segment conductors and the second segment conductors.
+
+11. The device according to claim 10, further comprising a jig holder that supports each of the pressing jigs so as to be individually slidable in the central axis line direction.
+
+12. The device according to claim 11, wherein the drive part includes a pressure plate movable in the central axis line direction and a plurality of elastic members each disposed between the pressure plate and a corresponding one of the pressing jigs.
+
+13. The device according to claim 11, wherein the jig holder includes a plurality of cylinder chambers that respectively receive the pressing jigs and communicate with a common fluid passage.
+
+14. The device according to any one of claims 10 to 13, wherein each of the pressing jigs has a contact portion shaped to follow an outer shape of a coil end portion of a corresponding one of the pressing-target segment conductors.
+
+15. The device according to any one of claims 10 to 14, further comprising a heating part configured to heat joint portions between the first leg parts and the second leg parts while the pressing-target segment conductors are pressed.

@@ -1,0 +1,157 @@
+FADR OVEREXPRESSING BACTERIAL CELLS FOR IMPROVED PRODUCTION OF FATTY ACIDS AND DERIVATIVES THEREOF
+
+TECHNICAL FIELD
+
+The present disclosure relates to metabolic engineering of microbial host cells. More particularly, it relates to recombinant host cells, polynucleotides, polypeptides, and methods in which the level of the transcription factor FadR is increased in order to improve the production of fatty acids and fatty acid derivatives, such as acyl-ACP, acyl-CoA, fatty aldehydes, fatty alcohols, hydrocarbons, alkanes, alkenes, terminal olefins, internal olefins, ketones, and esters including wax esters.
+
+BACKGROUND ART
+
+Fatty acids and their derivatives are valuable industrial compounds. They serve as feedstocks for surfactants, lubricants, solvents, cosmetics, plastics, and fuels. Historically these compounds have been obtained from plant oils, animal fats, or petroleum. Each source has drawbacks, including competition with food supply, land use, price volatility, and environmental burden. Microbial production from renewable carbohydrate carbon sources offers an attractive alternative, because a host cell can be engineered to convert sugar directly into a desired product.
+
+In bacteria such as Escherichia coli, fatty acid metabolism is controlled by a network of regulators. One of the best characterized regulators is FadR, a GntR-family transcription factor. FadR acts as a repressor of the fad regulon, a set of genes that encode enzymes of fatty acid degradation, including fadD, fadE, fadA, fadB, and related genes. FadR also acts as an activator of certain genes involved in unsaturated fatty acid biosynthesis, including fabA and fabB. The activity of FadR is modulated by long chain acyl-CoA molecules, which bind to FadR and release it from its DNA operator sites. When acyl-CoA is abundant, the fad genes are derepressed and the cell degrades fatty acids; when acyl-CoA is scarce, FadR binds DNA, represses degradation, and supports synthesis.
+
+Prior efforts to improve microbial production of fatty acids and derivatives have focused largely on deleting degradation genes, overexpressing thioesterases, and altering the expression of individual biosynthetic enzymes. Although such strategies have produced measurable gains, titers, yields, and productivities remain below what is needed for commercial processes. In addition, deletion of degradation genes can leave the cell unable to regulate the balance between synthesis and degradation. There remains a need for improved host cells and methods that increase the flux of carbon from carbohydrates toward fatty acids and their derivatives by using regulatory control rather than by modifying one enzyme at a time.
+
+SUMMARY OF THE INVENTION
+
+The inventors have discovered that increasing the level of FadR expression in a bacterial host cell increases the production of fatty acids and fatty acid derivatives. The increase is observed when the cell is cultured with a carbohydrate carbon source, and it is observed across a range of derivative products.
+
+In one aspect, the disclosure provides a recombinant host cell genetically engineered to express an altered level of a FadR polypeptide as compared with the level of expression of the FadR polypeptide in a corresponding wild-type host cell. The altered level is an increased level. The recombinant host cell produces a fatty acid or a derivative thereof at a higher titer, yield, or productivity than the corresponding wild-type host cell when cultured in the presence of a carbohydrate carbon source. The fatty acid or derivative may be a fatty acid, an acyl-ACP, an acyl-CoA, a fatty aldehyde, a short chain alcohol, a long chain alcohol, a fatty alcohol, a hydrocarbon, or an ester.
+
+In another aspect, the recombinant host cell contains a recombinant polynucleotide encoding the FadR polypeptide, operably linked to a promoter that increases expression. The polynucleotide may be integrated into the chromosome or carried on a plasmid.
+
+In another aspect, the host cell further expresses one or more heterologous enzymes of a fatty acid derivative pathway, such as a thioesterase, an acyl-CoA synthetase, a carboxylic acid reductase, an aldehyde reductase, an acyl-CoA reductase, an alcohol dehydrogenase, an ester synthase, a decarbonylase, a decarboxylase, or an olefin-forming enzyme.
+
+In another aspect, the disclosure provides a method of producing a fatty acid or derivative, comprising culturing the recombinant host cell in a medium containing a carbohydrate carbon source and recovering the product.
+
+In yet another aspect, the disclosure provides a polynucleotide, a vector, and a cell culture that comprise the elements described above, as well as a composition comprising a fatty acid derivative made by the method.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a schematic diagram of the fatty acid biosynthetic pathway and the fatty acid degradation pathway in a bacterial cell, showing the regulatory role of FadR.
+
+FIG. 2 is a schematic diagram of exemplary pathways from acyl-ACP to fatty acid derivatives.
+
+FIG. 3 is a plasmid map of an exemplary expression vector carrying a fadR gene under control of an inducible promoter.
+
+FIG. 4 is a bar graph showing the total fatty species titer produced by a control strain and by strains overexpressing fadR.
+
+FIG. 5 is a graph showing the yield of fatty alcohol over time in fermentation of a control strain and a fadR overexpressing strain.
+
+DETAILED DESCRIPTION
+
+Definitions
+
+As used herein, the singular forms "a," "an," and "the" include plural referents unless the context clearly indicates otherwise. The term "about" means within plus or minus ten percent of the stated value.
+
+A "recombinant host cell" is a cell that has been genetically modified by introduction of a polynucleotide, by modification of an endogenous genetic element, or both, so that it differs from a corresponding wild-type cell. A "corresponding wild-type host cell" is a cell of the same species and strain that lacks the modification being tested, and it is cultured under the same conditions. The corresponding wild-type host cell may itself carry other modifications, such as a heterologous pathway, provided it lacks the altered FadR expression.
+
+A "FadR polypeptide" is a polypeptide having the activity of the transcription factor FadR, namely the ability to bind a fad operator sequence and thereby regulate the transcription of genes of fatty acid metabolism. The term includes the native FadR of Escherichia coli and homologs and variants thereof. A FadR polypeptide may have at least about 70%, 80%, 85%, 90%, 95%, 97%, 98%, or 99% sequence identity to the E. coli FadR amino acid sequence and retain FadR activity.
+
+An "altered level of expression" refers to a level of the polypeptide, or of the mRNA encoding it, that differs from that of the corresponding wild-type cell. In the present disclosure the alteration is an increase. Expression may be increased by, for example, two-fold, three-fold, five-fold, ten-fold, or more.
+
+A "fatty acid derivative" is a product made in part from the fatty acid biosynthetic pathway of the host cell. Fatty acid derivatives include fatty acids, acyl-ACP, acyl-CoA, fatty aldehydes, short chain and long chain alcohols, fatty alcohols, hydrocarbons, alkanes, alkenes, terminal olefins, internal olefins, ketones, and esters such as fatty esters and wax esters.
+
+"Titer" is the amount of product produced per volume of culture. "Yield" is the amount of product produced per amount of carbon source consumed. "Productivity" is the amount of product produced per volume of culture per unit time.
+
+Host cells
+
+The host cell is preferably a bacterial cell. Suitable bacterial host cells include Escherichia coli, Bacillus subtilis, Corynebacterium glutamicum, Pseudomonas putida, Streptomyces species, Synechococcus and other cyanobacteria, and Clostridium species. In preferred embodiments the host cell is Escherichia coli, for which a wide range of genetic tools is available. Strains such as K-12 derivatives, B strains, and W strains may be used.
+
+The host cell may be one that has been modified to improve production by other means. In some embodiments, the host cell has an attenuated or deleted fadE gene, which encodes an acyl-CoA dehydrogenase, or an attenuated fadD gene, which encodes an acyl-CoA synthetase. In other embodiments, the host cell has been engineered to overexpress an acetyl-CoA carboxylase, a malonyl-CoA:ACP transacylase, or a beta-ketoacyl-ACP synthase. The overexpression of FadR can be combined with any of these modifications, and gains are often additive.
+
+FadR polypeptides and polynucleotides
+
+The fadR gene of E. coli encodes a polypeptide of about 239 amino acids. The polypeptide has an amino-terminal DNA-binding domain of the winged helix type and a carboxy-terminal domain that binds acyl-CoA. Homologs are found in many gamma-proteobacteria, including Salmonella, Vibrio, Haemophilus, and Pseudomonas species. Any of these homologs may be used, as may variants having conservative amino acid substitutions, truncations, or fusions, so long as the variant retains the ability to bind the fad operator.
+
+Polynucleotides encoding a FadR polypeptide may be codon optimized for the chosen host cell. A polynucleotide may be obtained by amplification from genomic DNA, by gene synthesis, or by mutagenesis of a known sequence. Nucleic acid sequences may be modified without changing the encoded sequence by use of synonymous codons.
+
+Increasing FadR expression
+
+The level of FadR may be increased in several ways. In one embodiment, a polynucleotide encoding FadR is placed on a plasmid under the control of a promoter. Constitutive promoters, such as those of the lac, tac, trc, T5, T7, araBAD, and synthetic Anderson-type families, may be used. The promoter may be inducible, for example by isopropyl beta-D-thiogalactopyranoside (IPTG), arabinose, or temperature, so that expression can be timed relative to growth phase. The plasmid may have a low, medium, or high copy number origin. Examples of origins include pBR322, pMB1, p15A, pSC101, and ColE1 derivatives. A selectable marker, such as an antibiotic resistance gene, may be included.
+
+In another embodiment, an additional copy of fadR is integrated into the host chromosome by homologous recombination, transposition, or recombineering, at a neutral locus. Integration offers stable expression without the need for selection.
+
+In another embodiment, the native promoter of the chromosomal fadR gene is replaced with a stronger promoter, or the ribosome binding site is replaced with a stronger one, so that the endogenous gene is overexpressed. In still another embodiment, mutations are introduced that stabilize the FadR mRNA or the polypeptide. Expression may also be increased by altering regulatory elements that normally limit fadR transcription, or by use of a CRISPR activation system.
+
+The increase in FadR can be confirmed by quantitative reverse transcription PCR, by Western blot using an antibody to FadR or to an epitope tag, by mass spectrometry, or by a reporter assay in which a fad promoter drives a fluorescent protein.
+
+Pathways for fatty acid derivatives
+
+In bacteria, fatty acid biosynthesis begins with acetyl-CoA, which is converted by acetyl-CoA carboxylase to malonyl-CoA. The malonyl group is transferred to acyl carrier protein, and the fatty acid synthase system elongates the chain in cycles of condensation, reduction, dehydration, and reduction to give acyl-ACP. Acyl-ACP is the starting point for many derivatives.
+
+A thioesterase cleaves acyl-ACP to a free fatty acid. The thioesterase may be, for example, the E. coli TesA, a leaderless TesA, or a plant thioesterase with defined chain length specificity, such as that from Umbellularia californica or Cuphea species. A free fatty acid may be activated to acyl-CoA by an acyl-CoA synthetase, such as FadD. Acyl-CoA may be reduced to a fatty aldehyde by an acyl-CoA reductase, and a fatty aldehyde may be reduced to a fatty alcohol by an aldehyde reductase or alcohol dehydrogenase. Alternatively a carboxylic acid reductase can convert a free fatty acid directly to a fatty aldehyde. A fatty acyl-ACP or acyl-CoA reductase can produce the fatty alcohol in a single step. A fatty aldehyde may be converted to an alkane or alkene by an aldehyde decarbonylase. An ester synthase combines an acyl-CoA with an alcohol to yield a fatty ester, or with a fatty alcohol to yield a wax ester. A terminal olefin may be made by decarboxylation of a free fatty acid by an enzyme such as OleT, or by a polyketide synthase-type enzyme. Internal olefins and ketones can be made by the action of OleA, OleC, and OleD, or OleB, enzymes that condense two acyl groups. Each of these enzymes may be heterologous to the host and may be expressed from a plasmid or from the chromosome.
+
+Because FadR represses the degradation genes, its overexpression is thought to reduce loss of acyl-CoA and free fatty acid by beta-oxidation. Because FadR also activates fabA and fabB, its overexpression is thought to increase flux through the biosynthetic pathway. Without being bound by theory, the combined effect is believed to increase the pool of acyl-ACP and acyl-CoA available for conversion to the desired product. The benefit has been observed to extend to products made through different enzymes, which supports the view that the improvement arises from supply of precursor rather than from any single downstream enzyme.
+
+Culture conditions
+
+The recombinant host cell is cultured in a medium containing a carbohydrate carbon source. The carbohydrate may be a monosaccharide such as glucose, fructose, xylose, or arabinose, a disaccharide such as sucrose or lactose, or a polysaccharide or hydrolysate derived from biomass such as corn starch, sugarcane, cellulose, or hemicellulose. Glycerol and other renewable carbon sources may be used in combination. The medium typically contains nitrogen, phosphate, sulfur, magnesium, and trace elements.
+
+Culturing may be carried out in shake flasks, in microtiter plates, or in fermentors of laboratory, pilot, or commercial scale, in batch, fed-batch, or continuous mode. A typical temperature is 30 to 37 degrees Celsius, and a typical pH is 6.5 to 7.5. Dissolved oxygen is maintained by agitation and aeration. When an inducible promoter is used, an inducer is added at a suitable cell density, for example an optical density at 600 nm of about 0.5 to 20.
+
+The product may be recovered from the culture broth or the cell mass. Hydrophobic products may separate spontaneously as a layer, or may be extracted with an organic solvent such as ethyl acetate or hexane. Products may be purified by distillation, chromatography, crystallization, or by combinations of these methods.
+
+Improvement in production
+
+In embodiments, the recombinant host cell produces the fatty acid or derivative at a titer that is at least about 10%, 20%, 30%, 50%, 75%, 100%, or more higher than that of the corresponding wild-type host cell. In embodiments, the yield is at least about 10%, 20%, or 30% higher, and the productivity is at least about 10%, 20%, or 30% higher. The comparison is made under the same culture conditions and over the same period.
+
+EXAMPLES
+
+The following examples are illustrative and do not limit the scope of the claims.
+
+Example 1: Construction of fadR expression plasmids
+
+The fadR gene was amplified by polymerase chain reaction from E. coli MG1655 genomic DNA using primers that added a ribosome binding site and appropriate restriction sites. The product was digested and ligated into a medium copy number plasmid downstream of a trc promoter and upstream of a transcription terminator, to give a fadR expression plasmid. The ligation was transformed into E. coli competent cells, and clones were selected on agar containing carbenicillin. The plasmid insert was verified by DNA sequencing. An empty vector control plasmid lacking the fadR gene was prepared in parallel.
+
+Example 2: Production of fatty acids
+
+A host E. coli strain with a deletion of fadE and carrying a plasmid expressing a leaderless thioesterase was transformed with either the fadR expression plasmid or the empty vector. Single colonies were grown overnight in a rich medium with antibiotic, diluted into a defined medium containing glucose as the carbohydrate carbon source, and grown at 32 degrees Celsius with shaking. IPTG was added at mid-exponential phase. After 24 hours, whole culture samples were acidified, extracted with ethyl acetate, derivatized, and analyzed by gas chromatography with flame ionization detection. The strain carrying the fadR plasmid produced a markedly higher titer of free fatty acid than the strain with the empty vector, and a higher yield on glucose.
+
+Example 3: Production of fatty alcohols
+
+A host strain expressing a thioesterase, an acyl-CoA synthetase, and an acyl-CoA reductase was transformed with the fadR expression plasmid or with the empty vector. Cultures were grown in 96-well deep well plates and in shake flasks with glucose. Fatty alcohols were extracted from the culture with ethyl acetate and quantified by gas chromatography. The fadR overexpressing strain produced a higher titer of fatty alcohol, as shown in FIG. 4, and the fatty alcohol yield on glucose was higher, as shown in FIG. 5. Similar improvements were observed with strains producing fatty aldehydes, alkanes, and fatty esters.
+
+Example 4: Production of other derivatives
+
+Strains producing terminal olefins by expression of a fatty acid decarboxylase, internal olefins by expression of OleA, OleC and OleD, and wax esters by expression of an ester synthase were each transformed with the fadR plasmid or the empty vector. In each case the strain with increased FadR produced the product at a higher titer than the corresponding strain with the empty vector when cultured with glucose.
+
+Example 5: Chromosomal integration
+
+An expression cassette comprising fadR under control of a constitutive promoter was integrated into a neutral site of the chromosome of a production strain by lambda Red recombineering. Production by the integrated strain was compared with that of the parent in fed-batch fermentation with a glucose feed in a laboratory fermentor. The integrated strain showed an increase in titer, yield, and productivity of the fatty acid derivative and was stable over multiple generations without antibiotic selection.
+
+Further embodiments
+
+The disclosure is not limited to the embodiments described. Features described in connection with one embodiment may be combined with those of another. FadR expression may be tuned to avoid excessive burden on the cell. The invention may be practiced with host cells other than E. coli by use of the corresponding fadR homolog. The scope of protection is as defined by the claims.
+
+CLAIMS
+
+1. A recombinant host cell genetically engineered to express an altered level of a FadR polypeptide as compared to the level of expression of the FadR polypeptide in a corresponding wild-type host cell; wherein the altered level of expression of the FadR polypeptide in the recombinant host cell is increased as compared to the level of expression of the FadR polypeptide in the corresponding wild-type host cell; wherein the recombinant host cell produces a fatty acid or derivative thereof at a higher titer, yield, or productivity than the corresponding wild type host cell when cultured in the presence of a carbohydrate carbon source; wherein the fatty acid or derivative thereof is a fatty acid, an acyl-ACP, an acyl-CoA, a fatty aldehyde, a short chain alcohol, a long chain alcohol, a fatty alcohol, a hydrocarbon, or an ester.
+
+2. The recombinant host cell of claim 1, wherein the host cell is a bacterial cell.
+
+3. The recombinant host cell of claim 2, wherein the bacterial cell is an Escherichia coli cell.
+
+4. The recombinant host cell of claim 1, wherein the host cell comprises a recombinant polynucleotide encoding the FadR polypeptide operably linked to a promoter.
+
+5. The recombinant host cell of claim 4, wherein the recombinant polynucleotide is carried on a plasmid.
+
+6. The recombinant host cell of claim 4, wherein the recombinant polynucleotide is integrated into the chromosome of the host cell.
+
+7. The recombinant host cell of claim 1, wherein the increased expression results from replacement of a native promoter or ribosome binding site of an endogenous fadR gene with a stronger promoter or ribosome binding site.
+
+8. The recombinant host cell of claim 1, wherein the FadR polypeptide has at least 90% sequence identity to an Escherichia coli FadR polypeptide.
+
+9. The recombinant host cell of claim 1, wherein the host cell further has an attenuated or deleted fadE gene.
+
+10. The recombinant host cell of claim 1, wherein the host cell further expresses a heterologous thioesterase.
+
+11. The recombinant host cell of claim 1, wherein the host cell further expresses a heterologous enzyme selected from an acyl-CoA reductase, a carboxylic acid reductase, an aldehyde reductase, an alcohol dehydrogenase, an ester synthase, an aldehyde decarbonylase, and a fatty acid decarboxylase.
+
+12. The recombinant host cell of claim 1, wherein the fatty acid or derivative thereof is a fatty alcohol.
+
+13. The recombinant host cell of claim 1, wherein the titer of the fatty acid or derivative thereof is at least 20% higher than that of the corresponding wild-type host cell.
+
+14. The recombinant host cell of claim 1, wherein the carbohydrate carbon source is glucose, sucrose, xylose, or a biomass hydrolysate.
+
+15. A method of producing a fatty acid or derivative thereof, comprising culturing the recombinant host cell of claim 1 in a medium comprising a carbohydrate carbon source and recovering the fatty acid or derivative thereof.

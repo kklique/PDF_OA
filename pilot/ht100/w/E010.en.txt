@@ -1,0 +1,138 @@
+SEPARATION MEMBRANE
+
+TECHNICAL FIELD
+
+The present disclosure relates to a separation membrane.
+
+BACKGROUND ART
+
+Membrane separation is used in water softening, wastewater treatment, recovery of valuable substances, and purification steps in food and pharmaceutical production. Among the membranes used for these purposes, composite membranes in which a thin separation functional layer is formed on a porous support are widely employed. In particular, a polyamide layer obtained by interfacial polymerization of piperazine or a piperazine derivative with a polyfunctional acid halide provides a comparatively high water permeability at a low operating pressure, and is therefore often used for nanofiltration.
+
+A piperazine-based polyamide layer usually carries a negative charge in neutral water, because unreacted acid halide groups are hydrolyzed into carboxyl groups. Such a layer rejects divalent anions such as sulfate ions well, but its ability to reject divalent cations such as magnesium ions and calcium ions tends to be low. In addition, organic matter and other foulants in the feed liquid may adhere to the surface of the layer and reduce the permeation flux.
+
+It has been proposed to cover the surface of the separation functional layer with a polymer in order to adjust the surface charge and the hydrophilicity. However, a coating can act as an additional resistance to permeation, and a coating held only weakly on the layer may be washed away during operation. There remains room for improvement in the separation performance of membranes of this kind.
+
+SUMMARY OF INVENTION
+
+Technical Problem
+
+An object of the present disclosure is to provide a separation membrane having a piperazine-based polyamide separation functional layer and having improved separation performance, in particular an improved ability to reject cations while retaining practical water permeability.
+
+Solution to Problem
+
+The present disclosure provides a separation membrane including:
+a separation functional layer composed of a polyamide containing, as a monomer unit, at least one selected from the group consisting of piperazine and a piperazine derivative; and
+a coating covering the separation functional layer and containing a polymer having a repeating unit represented by the following formula (1):
+
+-[CH2-CH(CH2-)-CH(CH2-)-CH2]- with the two pendant methylene groups both bonded to N+(R1)(R2)   (1)
+
+In the formula (1), N+ is a nitrogen atom constituting a quaternary ammonium cation, and R1 and R2 are each independently a substituent containing a carbon atom bonded to the nitrogen atom. The repeating unit thus contains a five-membered pyrrolidinium ring incorporated in the main chain of the polymer.
+
+Advantageous Effects of Invention
+
+According to the present disclosure, the quaternary ammonium cations of the coating impart positive charges to the surface side of the membrane. Cations in the feed liquid are repelled by these charges, while the negatively charged polyamide underneath continues to act on anions. As a result, a membrane having a favorable rejection of multivalent ions of both signs can be obtained. Furthermore, because the cationic polymer is attracted electrostatically to the carboxylate groups of the polyamide, the coating is held stably on the separation functional layer.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a cross-sectional view schematically showing a separation membrane according to an embodiment of the present disclosure.
+FIG. 2 is a partially developed perspective view schematically showing a spiral membrane element including the separation membrane.
+
+DESCRIPTION OF EMBODIMENTS
+
+Embodiments of the present disclosure are described below with reference to the drawings. The present disclosure is not limited to these embodiments.
+
+Structure of the separation membrane
+
+As shown in FIG. 1, a separation membrane 10 of the present embodiment includes a porous support 20, a separation functional layer 30, and a coating 40, which are stacked in this order. A feed liquid is brought into contact with the side of the coating 40, and a permeate passes through the coating 40, the separation functional layer 30, and the porous support 20.
+
+Porous support
+
+The porous support 20 mechanically supports the separation functional layer 30 and has substantially no ability to separate ions. The porous support 20 includes, for example, a base material such as a nonwoven fabric and a microporous layer formed on the base material. The nonwoven fabric may be made of polyester, polypropylene, or the like. The microporous layer may be made of polysulfone, polyethersulfone, polyvinylidene fluoride, polyacrylonitrile, or polyimide. Polysulfone is preferred in view of its chemical stability and ease of forming a uniform pore structure. The thickness of the base material is, for example, 50 to 200 micrometers, and the thickness of the microporous layer is, for example, 10 to 100 micrometers. The average pore diameter at the surface of the microporous layer is, for example, 1 to 100 nm.
+
+Separation functional layer
+
+The separation functional layer 30 is composed of a polyamide containing, as a monomer unit, at least one selected from the group consisting of piperazine and a piperazine derivative. The piperazine derivative is a compound in which at least one hydrogen atom bonded to a carbon atom of the piperazine ring is replaced by a substituent and which retains reactive nitrogen atoms. Examples include 2-methylpiperazine, 2,5-dimethylpiperazine, 2,6-dimethylpiperazine, and 2-ethylpiperazine. Piperazine itself is preferred because it gives a thin, uniform layer with a high permeability.
+
+The polyamide further contains a unit derived from a polyfunctional acid halide. Examples of the acid halide include trimesoyl chloride, isophthaloyl chloride, terephthaloyl chloride, and biphenyldicarbonyl dichloride. Trimesoyl chloride is preferred because it forms a crosslinked structure. The polyamide may contain a small amount of another amine, such as m-phenylenediamine or triethylenetetramine, as long as piperazine or the derivative remains a principal amine component. The thickness of the separation functional layer 30 is, for example, 10 to 300 nm.
+
+Coating
+
+The coating 40 covers the separation functional layer 30. The coating 40 may cover the whole surface of the separation functional layer 30 or only a part of it. From the viewpoint of rejection, it preferably covers substantially the whole surface.
+
+The coating 40 contains a polymer having the repeating unit represented by the formula (1). R1 and R2 are each independently a substituent containing a carbon atom bonded to the nitrogen atom. Examples of R1 and R2 include an alkyl group, a hydroxyalkyl group, an aralkyl group, and an aryl group. The number of carbon atoms of each substituent is, for example, 1 to 18, and preferably 1 to 6. R1 and R2 may be bonded to each other to form a ring with the nitrogen atom. When R1 and R2 are both methyl groups, the polymer has a high charge density and is readily dissolved in water. Introducing a longer alkyl group or a benzyl group into R1 or R2 makes the coating more hydrophobic and can reduce its swelling.
+
+The polymer is typically accompanied by a counter anion. Examples of the counter anion include a chloride ion, a bromide ion, an iodide ion, a nitrate ion, a hydrogen sulfate ion, and a bis(trifluoromethanesulfonyl)imide ion. A chloride ion is preferred in view of availability and water solubility.
+
+A representative example of the polymer is poly(diallyldimethylammonium chloride), which is obtained by cyclopolymerization of diallyldimethylammonium chloride. The polymer may be a homopolymer or a copolymer. In the case of a copolymer, it may include a unit derived from acrylamide, sulfur dioxide, diallylamine, or the like. The content of the repeating unit of the formula (1) in the polymer is, for example, 50 mol% or more, preferably 80 mol% or more.
+
+The weight average molecular weight of the polymer is, for example, 10,000 to 1,000,000, and preferably 100,000 to 500,000. A polymer having too low a molecular weight can enter fine voids of the polyamide and is easily eluted, whereas a polymer having too high a molecular weight gives a viscous solution that is difficult to apply uniformly.
+
+The coating amount of the polymer is, for example, 1 to 500 mg per square meter, and preferably 5 to 200 mg per square meter. When the amount is too small, the surface charge is not sufficiently changed. When it is too large, the permeation flux is lowered. The thickness of the coating 40 is, for example, 1 to 100 nm. The coating 40 may contain other components, such as a surfactant or a hydrophilic polymer such as polyvinyl alcohol, as long as the effect of the cationic polymer is not impaired.
+
+The presence of the coating 40 can be confirmed by X-ray photoelectron spectroscopy, in which a component assigned to quaternary nitrogen appears at a binding energy higher than that of amide nitrogen. It can also be confirmed by time-of-flight secondary ion mass spectrometry or by measuring a change in the zeta potential of the membrane surface.
+
+Method of producing the separation membrane
+
+The separation membrane 10 can be produced by forming the separation functional layer 30 on the porous support 20 and then forming the coating 40.
+
+In the first step, the porous support 20 is brought into contact with an aqueous solution containing piperazine or the piperazine derivative. The concentration of the amine is, for example, 0.1 to 5 mass%. The aqueous solution may contain an acid acceptor such as sodium hydroxide or sodium carbonate, and a surfactant such as sodium dodecyl sulfate. Excess solution is removed from the surface of the support.
+
+In the second step, the support impregnated with the aqueous solution is brought into contact with an organic solution containing the polyfunctional acid halide. The solvent is, for example, hexane, heptane, or an isoparaffin, and the concentration of the acid halide is, for example, 0.01 to 1 mass%. The amine and the acid halide react at the interface to form a polyamide layer. The membrane is then heated, for example, at 50 to 120 degrees C for 30 seconds to 10 minutes, and washed with water.
+
+In the third step, a solution of the polymer is brought into contact with the surface of the separation functional layer 30. The solvent is preferably water or a mixture of water and a lower alcohol. The polymer concentration is, for example, 0.001 to 5 mass%. An inorganic salt such as sodium chloride may be added to adjust the conformation of the polymer chains and thereby the amount adsorbed. The contact may be carried out by dipping, spraying, roll coating, or filtration of the solution through the membrane under pressure. The contact time is, for example, 1 second to 30 minutes. The membrane may then be rinsed to remove weakly held polymer, and may be dried. The third step may also be applied to an already assembled membrane element by passing the polymer solution through the element.
+
+Membrane element
+
+The separation membrane 10 may be used as a flat sheet, a hollow fiber, or a tube. As shown in FIG. 2, a spiral membrane element 50 may be formed by stacking the separation membrane 10 with a feed-side spacer 51 and a permeate-side spacer 52 and winding the stack around a perforated central tube 53. The feed liquid flows along the feed-side spacer 51, and the permeate is collected in the central tube 53.
+
+Performance and use
+
+The separation membrane 10 is suitable for softening hard water, removing sulfate or heavy metal ions, concentrating lithium by separating it from magnesium, and desalting solutions of dyes or saccharides. The rejection R of a solute is calculated as R (%) = (1 - Cp/Cf) x 100, where Cf is the solute concentration of the feed liquid and Cp is that of the permeate. In some embodiments, the rejection of magnesium chloride measured at 25 degrees C with a 2000 mg/L aqueous solution is higher than that of the same membrane without the coating 40.
+
+EXAMPLES
+
+The following examples illustrate one way of carrying out the present disclosure. They are presented as working procedures, and measured values are to be obtained by performing the described evaluation.
+
+Example 1
+
+A porous support having a polysulfone microporous layer on a polyester nonwoven fabric is immersed in an aqueous solution containing 1.0 mass% of piperazine and 0.5 mass% of sodium carbonate for 2 minutes. After excess solution is removed with a rubber roller, a hexane solution containing 0.15 mass% of trimesoyl chloride is poured onto the surface and left for 30 seconds. The membrane is heated at 80 degrees C for 3 minutes and washed with water. The resulting separation functional layer is then contacted for 1 minute with an aqueous solution containing 0.1 mass% of poly(diallyldimethylammonium chloride) and 0.5 mol/L of sodium chloride, and rinsed with pure water to obtain a separation membrane.
+
+Example 2
+
+A separation membrane is produced in the same manner as in Example 1, except that 2-methylpiperazine is used instead of piperazine.
+
+Comparative Example 1
+
+A membrane is produced in the same manner as in Example 1, except that no polymer solution is applied.
+
+Evaluation
+
+Each membrane is set in a cross-flow cell. An aqueous solution of magnesium chloride, magnesium sulfate, sodium sulfate, or sodium chloride at 2000 mg/L is supplied at 25 degrees C, pH 6.5, and an operating pressure of 0.5 MPa. After the operation is continued for 1 hour, the permeate is collected. The permeation flux is determined from the permeated volume per unit area and time, and the rejection is determined from the electrical conductivities of the feed and permeate. Comparison of Examples 1 and 2 with Comparative Example 1 shows the contribution of the coating to cation rejection. Repeating the measurement after 100 hours of operation allows the durability of the coating to be assessed.
+
+REFERENCE SIGNS LIST
+
+10 separation membrane; 20 porous support; 30 separation functional layer; 40 coating; 50 spiral membrane element; 51 feed-side spacer; 52 permeate-side spacer; 53 central tube
+
+CLAIMS
+
+1. A separation membrane (10) comprising:
+a separation functional layer (30) composed of a polyamide containing, as a monomer unit, at least one selected from the group consisting of piperazine and a piperazine derivative; and
+a coating (40) covering the separation functional layer (30) and containing a polymer having a repeating unit represented by the following formula (1):
+-[CH2-CH(CH2-)-CH(CH2-)-CH2]- with the two pendant methylene groups both bonded to N+(R1)(R2)   (1)
+wherein N+ is a nitrogen atom constituting a quaternary ammonium cation, and R1 and R2 are each independently a substituent containing a carbon atom bonded to the nitrogen atom.
+
+2. The separation membrane according to claim 1, wherein R1 and R2 are each independently an alkyl group having 1 to 6 carbon atoms.
+
+3. The separation membrane according to claim 2, wherein R1 and R2 are methyl groups.
+
+4. The separation membrane according to any one of claims 1 to 3, wherein the polymer is poly(diallyldimethylammonium chloride).
+
+5. The separation membrane according to any one of claims 1 to 4, wherein the polymer has a weight average molecular weight of 10,000 to 1,000,000.
+
+6. The separation membrane according to any one of claims 1 to 5, wherein a coating amount of the polymer is 1 to 500 mg per square meter.
+
+7. The separation membrane according to any one of claims 1 to 6, wherein the polyamide contains piperazine and trimesoyl chloride as monomer units.
+
+8. The separation membrane according to any one of claims 1 to 7, further comprising a porous support (20) supporting the separation functional layer (30).
+
+9. A spiral membrane element (50) comprising the separation membrane according to any one of claims 1 to 8.

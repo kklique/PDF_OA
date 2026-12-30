@@ -1,0 +1,146 @@
+AUTOMATIC DIAGNOSTIC MODE
+
+TECHNICAL FIELD
+
+The present disclosure relates to fault diagnosis in computing systems, and more particularly to identifying a potential cause of a boot problem of a system by isolating subsystems of the system in coordination with a baseboard management controller.
+
+BACKGROUND ART
+
+A computing system such as a server is assembled from many subsystems. These may include one or more processors, banks of memory modules, storage controllers, network adapters, accelerator cards, expansion slots, universal serial bus ports, and various embedded devices. When the system is powered on, platform firmware initializes these subsystems in a defined sequence before handing control to an operating system loader. A defect in any one of them, whether in its hardware, in its option read-only memory, or in its configuration, can cause the boot to stall or to restart repeatedly.
+
+Diagnosing such a failure can be difficult. A system that does not finish booting cannot run operating system diagnostic tools, and the firmware may hang before it has recorded any meaningful error. A technician is therefore often left to remove or disable components one at a time, power the system on, and observe whether it boots. This procedure is slow, requires physical access to the machine, and depends heavily on the skill of the person performing it. In a data center containing thousands of servers, it can lead to long periods of downtime and to the replacement of parts that were not actually defective.
+
+Many servers include a baseboard management controller, which is a service processor that operates independently of the host processors and remains powered while the host is off. The baseboard management controller can power the host on and off, read sensors, keep an event log, and provide a remote management interface. It commonly also provides a watchdog timer that resets the host if the host does not service the timer in time. A reset by itself, however, does not reveal which subsystem prevented the boot from completing, and a system that is reset without any change in its configuration is likely to fail again in the same way.
+
+SUMMARY OF THE INVENTION
+
+In view of the above, an object of the present disclosure is to identify a potential cause of a boot problem of a system automatically, with little or no manual intervention.
+
+According to one aspect, a system comprises a plurality of subsystems, a baseboard management controller, and platform firmware that executes on a processing resource and implements an automatic diagnostic mode when a boot problem of the system is detected. In the automatic diagnostic mode, the plurality of subsystems are iterated through. At each iteration, at least one subsystem is isolated in coordination with the baseboard management controller, a system boot is carried out with that subsystem isolated, and the system boot is monitored against a watchdog timer of the baseboard management controller. If the system boot completes without the watchdog timer expiring, the isolated subsystem is marked as a potential cause of the boot problem. If the watchdog timer expires, the iterating continues through the plurality of subsystems.
+
+According to another aspect, a method of diagnosing a boot problem is performed by the platform firmware and the baseboard management controller. According to a further aspect, a non-transitory machine-readable storage medium stores instructions that cause a processing resource and a management controller to perform such a method.
+
+Because the watchdog timer resides in the baseboard management controller, the outcome of each trial boot can be determined even when the host processor is completely hung. Because the progress of the diagnosis can be held outside the volatile state of the host, the diagnosis can continue across any number of resets. The result identifies a specific subsystem, which allows a service action to be targeted and may allow the system to return to service in a degraded configuration while a replacement part is obtained.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a block diagram of an example system that implements an automatic diagnostic mode.
+
+FIG. 2 is a flow diagram of an example method of identifying a potential cause of a boot problem.
+
+FIG. 3 is a sequence diagram showing example interactions among platform firmware, a baseboard management controller, and a subsystem during iterations of the automatic diagnostic mode.
+
+FIG. 4 shows an example diagnostic record maintained across iterations.
+
+DETAILED DESCRIPTION
+
+Example implementations are described below with reference to the drawings. The examples are illustrative, and features described for one example may be combined with features of another unless the context indicates otherwise.
+
+System Overview
+
+Referring to FIG. 1, a system 100 includes a processing resource 110, a memory 120, a non-volatile firmware storage 130, a baseboard management controller (BMC) 140, and a plurality of subsystems 150. The system 100 may be, for example, a rack server, a blade server, a storage appliance, a network switch, or a workstation. The processing resource 110 may include one or more central processing units, processor cores, microcontrollers, or other hardware capable of executing instructions.
+
+The firmware storage 130 stores platform firmware 132. The platform firmware 132 may be a basic input/output system or firmware conforming to the Unified Extensible Firmware Interface (UEFI) specification. It is executed by the processing resource 110 upon power-on or reset, and it initializes the hardware of the system 100 before transferring control to a boot loader.
+
+The BMC 140 has its own processor and memory and is powered from a standby power rail, so that it keeps operating while the host portion of the system 100 is reset or powered off. The BMC 140 communicates with the platform firmware 132 over a host interface, such as an Intelligent Platform Management Interface (IPMI) channel, a Redfish host interface, a low pin count or enhanced serial peripheral interface bus, or a shared mailbox. The BMC 140 includes a watchdog timer 142 and a non-volatile store 144. It may further control power and reset signals, power gates, and presence or enable lines of some of the subsystems 150.
+
+The subsystems 150 are portions of the system 100 that can be individually excluded from a boot. Examples include a Peripheral Component Interconnect Express (PCIe) slot and the card in it, a PCIe root port, a memory channel or a dual in-line memory module (DIMM), a secondary processor socket, a processor core group, a storage controller, a drive bay, a network interface, a universal serial bus controller, and a firmware driver or option read-only memory associated with a device.
+
+Detecting a Boot Problem
+
+The automatic diagnostic mode is entered when a boot problem is detected. In one example, the BMC 140 arms the watchdog timer 142 at the start of every ordinary boot, and the platform firmware 132 or the operating system disarms it once the boot reaches a defined checkpoint. If the timer expires, the BMC 140 increments a failure counter. When the counter reaches a threshold, for example three consecutive failures, the BMC 140 sets a diagnostic flag in the non-volatile store 144 and resets the host. The platform firmware 132 reads the flag early in the next boot and enters the automatic diagnostic mode.
+
+Other triggers may be used. The platform firmware 132 may detect a repeated restart at the same progress code, or a fatal error reported during the previous boot. An administrator may also request the mode through the management interface of the BMC 140 after observing that the system does not reach the operating system. A count threshold avoids starting a lengthy diagnosis because of a single transient fault such as a momentary power disturbance.
+
+Isolating a Subsystem
+
+At each iteration, at least one subsystem 150 is isolated. Isolating means placing the subsystem in a state in which it does not take part in the boot to any material extent. The manner of isolation depends on the kind of subsystem. The platform firmware 132 may leave a PCIe root port disabled so that no link is trained and no devices behind it are enumerated. It may omit a memory channel from memory training, hold a secondary processor offline, or skip loading a particular driver or option read-only memory. The BMC 140 may remove power from a slot or drive bay, or hold a device in reset by driving a control line or by writing to a programmable logic device.
+
+Coordination between the platform firmware 132 and the BMC 140 can take several forms. In one example, the BMC 140 holds an ordered list of candidates and tells the platform firmware 132 which one to isolate for the current iteration. In another example, the platform firmware 132 selects the candidate and reports the selection to the BMC 140, which records it before the trial boot proceeds. In either case, the identity of the isolated subsystem is stored where it will survive a reset. If the host hangs, the BMC 140 therefore still knows which configuration was being tried.
+
+Carrying Out and Monitoring a Trial Boot
+
+Once isolation is set up, the BMC 140 starts the watchdog timer 142, and the system boot is carried out with the selected subsystem isolated. The timeout period is chosen to exceed the duration of a normal boot by a margin. It may be a fixed value, such as ten minutes, or it may be derived from the durations of earlier successful boots recorded by the BMC 140. Because memory training and device enumeration times vary with the installed hardware, the period may also be adjusted according to what has been isolated.
+
+The boot is deemed complete when a success indication reaches the BMC 140 before the watchdog timer 142 expires. The indication may be sent by the platform firmware 132 when it is ready to hand off to the boot loader, by the boot loader, or by an agent running in the operating system. A later checkpoint covers faults that appear only during operating system initialization, at the cost of a longer iteration. The success indication stops the watchdog timer 142.
+
+If the watchdog timer 142 expires first, the BMC 140 records that the iteration failed and resets or power cycles the host. Before the next trial, the previously isolated subsystem is normally restored, so that only the newly selected candidate is excluded. The automatic diagnostic mode then proceeds to the next subsystem.
+
+Example Method
+
+FIG. 2 illustrates a method 200. At block 202, a boot problem is detected and the automatic diagnostic mode is entered. At block 204, a list of candidate subsystems is built from a hardware inventory held by the BMC 140 or by the platform firmware 132. At block 206, the next candidate is selected and its identity is saved in the non-volatile store 144. At block 208, the candidate is isolated. At block 210, the watchdog timer 142 is started and a system boot is carried out. At block 212, it is determined whether the boot completed before the timer expired.
+
+If the boot completed, the method moves to block 214, where the isolated subsystem is marked as a potential cause of the boot problem. If the timer expired, the method moves to block 216, where it is determined whether untried candidates remain. If so, the method returns to block 206. If not, the method moves to block 218, where the BMC 140 reports that no single subsystem among the candidates was identified.
+
+Order of Iteration
+
+The candidates may be tried in any order, but an informed order can shorten the diagnosis. Subsystems that were added or replaced, or whose firmware was updated, since the last successful boot may be tried first. Subsystems having correctable error records, abnormal sensor readings, or a history of earlier faults may also be ranked high. The last progress code reported before a hang may indicate the initialization phase that failed, and candidates initialized in that phase can be moved to the front of the list. Components that are indispensable to booting, such as the only populated memory channel or the controller of the sole boot device when the success checkpoint requires that device, may be excluded from the list or paired with an alternative.
+
+More than one subsystem may be isolated in an iteration. For instance, all slots behind one PCIe switch may be disabled together. If the boot then succeeds, further iterations can isolate members of the group one at a time to narrow the result. A group-wise or halving search of this kind reduces the number of trial boots in a system with many devices. If isolating single candidates never yields a successful boot, the mode may be repeated with pairs or larger groups, which covers the case of two independent faults.
+
+Example Sequence
+
+FIG. 3 shows an example involving a server with a network card in a first slot, a storage controller in a second slot, and an accelerator card in a third slot, in which the storage controller has defective firmware that hangs the boot. After three watchdog expirations, the diagnostic mode is entered. In the first iteration, the first slot is disabled. The boot still hangs in the storage controller initialization, the watchdog timer 142 expires, and the BMC 140 resets the host. In the second iteration, the first slot is enabled again and the second slot is disabled. The platform firmware 132 reaches the boot loader handoff and sends the success indication before the timer expires. The second slot is therefore marked as a potential cause, and no trial of the third slot is required.
+
+In some implementations the mode stops at the first successful boot, as in this example. In others it continues through all remaining candidates and marks every subsystem whose isolation permits the system to boot, which may be useful where a fault depends on an interaction between two components, so that removing either one avoids it. A confirmation pass may also be run, in which the marked subsystem is enabled again and a failure is expected, or in which it is isolated a second time and success is expected. Confirmation helps separate a persistent fault from an intermittent one.
+
+Recording and Reporting Results
+
+FIG. 4 shows an example diagnostic record 400 maintained by the BMC 140. Each entry includes an identifier of a subsystem, its physical location, the isolation technique applied, the start time of the trial boot, the last progress code received, and an outcome such as pending, boot failed, or potential cause. When the BMC 140 finds a pending entry after a watchdog expiration, it changes the outcome to boot failed.
+
+When a subsystem is marked, the BMC 140 may write an event to its system event log, send an alert to a remote management station, light a fault indicator near the affected component, and show the location and part information in its web or Redfish interface. The system 100 may, under a configurable policy, keep the marked subsystem isolated on later boots so that it can run with reduced capacity. After the component is serviced, the BMC 140 clears the mark and the failure counter and restores the normal configuration.
+
+Implementation
+
+The functions described above may be implemented in hardware, firmware, software, or a combination of these. Instructions executed by the processing resource 110 or by a processor of the BMC 140 may be stored on a non-transitory machine-readable storage medium such as flash memory, read-only memory, or random access memory. The division of tasks between the platform firmware 132 and the BMC 140 may differ from that described, provided that the state needed to resume the iteration is retained across resets of the host. Various modifications can be made without departing from the scope defined by the claims.
+
+CLAIMS
+
+1. A system comprising:
+a plurality of subsystems;
+a baseboard management controller; and
+platform firmware, executing on a processing resource, to implement an automatic diagnostic mode when a boot problem of the system is detected, the automatic diagnostic mode including:
+iterating through the plurality of subsystems,
+at each iteration of the iterating, isolating at least one subsystem of the plurality of subsystems in coordination with the baseboard management controller,
+carrying out a system boot with the at least one subsystem isolated,
+monitoring the system boot against a watchdog timer of the baseboard management controller,
+if the system boot completes without the watchdog timer expiring, mark the at least one subsystem that is isolated as a potential cause of the boot problem, and
+if the watchdog timer expires, continue iterating through the plurality of subsystems.
+
+2. The system of claim 1, wherein the boot problem is detected when a number of consecutive boot attempts in which the watchdog timer expires reaches a threshold.
+
+3. The system of claim 1, wherein the baseboard management controller is to store, in a non-volatile store, an identifier of the at least one subsystem isolated at a current iteration, such that the iterating resumes after a reset of the processing resource.
+
+4. The system of claim 1, wherein the baseboard management controller is to reset or power cycle the processing resource upon expiration of the watchdog timer.
+
+5. The system of claim 1, wherein, before a next iteration, a subsystem isolated at a previous iteration that resulted in expiration of the watchdog timer is restored.
+
+6. The system of claim 1, wherein isolating the at least one subsystem comprises at least one of disabling a Peripheral Component Interconnect Express port, excluding a memory channel from initialization, holding a processor offline, skipping execution of a device driver or option read-only memory, or removing power from a component.
+
+7. The system of claim 1, wherein an order of the iterating is based on at least one of a hardware change since a last successful boot, an error log maintained by the baseboard management controller, or a last progress code received before a failed boot.
+
+8. The system of claim 1, wherein at least one iteration isolates a group of subsystems, and wherein, when the system boot completes with the group isolated, further iterations isolate portions of the group.
+
+9. The system of claim 1, wherein, in response to marking the at least one subsystem, the baseboard management controller is to record an event log entry identifying a physical location of the at least one subsystem.
+
+10. A method of diagnosing a boot problem of a system comprising a plurality of subsystems and a baseboard management controller, the method comprising:
+detecting the boot problem;
+in response, iteratively isolating, by platform firmware in coordination with the baseboard management controller, at least one subsystem of the plurality of subsystems;
+at each iteration, executing a system boot while the at least one subsystem is isolated and monitoring the system boot against a watchdog timer of the baseboard management controller;
+when the system boot completes before the watchdog timer expires, marking the isolated at least one subsystem as a potential cause of the boot problem; and
+when the watchdog timer expires before the system boot completes, proceeding to a next iteration.
+
+11. The method of claim 10, wherein the system boot is determined to be complete upon the baseboard management controller receiving a success indication from the platform firmware, a boot loader, or an operating system agent.
+
+12. The method of claim 10, further comprising setting a timeout period of the watchdog timer based on a duration of at least one earlier successful boot.
+
+13. The method of claim 10, further comprising confirming the potential cause by executing at least one additional system boot with the marked subsystem either enabled or isolated.
+
+14. The method of claim 10, further comprising keeping the marked subsystem isolated during a subsequent boot so that the system operates in a degraded configuration.
+
+15. A non-transitory machine-readable storage medium storing instructions that, when executed in a system comprising a plurality of subsystems and a baseboard management controller, cause the system to:
+enter an automatic diagnostic mode upon detection of a boot problem;
+iterate through the plurality of subsystems, isolating at each iteration at least one subsystem in coordination with the baseboard management controller;
+execute a system boot with the at least one subsystem isolated and monitor the system boot against a watchdog timer of the baseboard management controller;
+mark the at least one subsystem as a potential cause of the boot problem if the system boot completes without expiration of the watchdog timer; and
+continue to iterate if the watchdog timer expires.

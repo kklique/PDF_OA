@@ -1,0 +1,119 @@
+IMAGING SYSTEM AND METHODS DISPLAYING A FUSED MULTIDIMENSIONAL RECONSTRUCTED IMAGE
+
+TECHNICAL FIELD
+
+The present disclosure relates to surgical imaging and visualization. More particularly, it relates to an imaging system, and to related methods, in which a selected portion of a reconstructed multidimensional image of a surgical site is fused with a multidimensional visualization of that site and presented on a display device.
+
+BACKGROUND ART
+
+In minimally invasive and robotically assisted surgery, the surgeon usually observes the operative field through an endoscope, a laparoscope or a surgical microscope. A photosensor in or coupled to such an instrument produces a video stream that is shown on a monitor or in a viewing console. Stereoscopic instruments and structured light arrangements can additionally give the surgeon a sense of depth. These views are current and rich in surface color and texture, but they show essentially only what light can reach. Vessels buried in parenchyma, the margins of a tumor beneath an organ capsule, ducts hidden by fat and nerves running behind connective tissue are generally not visible.
+
+Volumetric modalities such as computed tomography, magnetic resonance imaging, cone beam computed tomography and ultrasound can reveal those hidden structures. The resulting data sets are commonly reviewed before the operation, or are displayed during the operation on a separate monitor or in a separate window. The surgeon must then look away from the operative field, find the relevant slice or rendering, and mentally relate it to the anatomy in the camera view. This mental registration is demanding. It depends on the experience of the individual, and it becomes harder when the camera is moved, when the viewing angle differs from the scanning orientation, or when tissue has shifted since the scan was acquired.
+
+Some systems superimpose an entire preoperative model over the live video. A full overlay of this kind can clutter the view, hide instruments and bleeding points, and give a misleading impression of where a structure lies in depth. There is accordingly a need for an imaging system that lets a user choose a region of interest in the view of the surgical site and see the corresponding reconstructed anatomy at that region, in a manner that conveys its relationship to the visible surface while leaving the remainder of the view undisturbed.
+
+SUMMARY OF THE INVENTION
+
+According to one aspect, an imaging system comprises a processor operatively connected with a display device, and at least one photosensor operatively connected with the processor and configured to generate a visualization of a surgical site of a patient. A multidimensional visualization generation system is configured to create a multidimensional visualization based on the generated visualization. A multidimensional image reconstruction module is configured to receive a selection corresponding to a portion of the multidimensional visualization, to generate a multidimensional reconstructed image related to the surgical site, and to select a portion of the reconstructed image that corresponds to the selected portion of the visualization. A fusion module is configured to fuse the selected portion of the reconstructed image with the multidimensional visualization.
+
+The processor is configured to display the multidimensional visualization and the multidimensional reconstructed image such that the portion of the reconstructed image appears underlaid with respect to the selected portion of the visualization, appears overlaid with respect to that selected portion, or is displayed instead of that selected portion.
+
+Because only the portion corresponding to the user's selection is fused, the surgeon can inspect hidden anatomy exactly where it is of interest, while the surrounding operative field remains visible as acquired. The choice among underlaid, overlaid and replacement presentations allows the display to be matched to the task at hand, for example locating a buried vessel before an incision or checking the extent of a lesion during resection. The system can also reduce the need for the surgeon to shift attention between separate displays.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a schematic view of an imaging system used at a surgical site of a patient.
+
+FIG. 2 is a block diagram showing functional modules of an imaging system.
+
+FIG. 3 is a flow diagram of a method of displaying a fused multidimensional reconstructed image.
+
+FIG. 4A, FIG. 4B and FIG. 4C are illustrations of a display in which a portion of a reconstructed image appears underlaid, overlaid and substituted, respectively, relative to a selected portion of a visualization.
+
+DETAILED DESCRIPTION
+
+The following description sets out exemplary embodiments. Features described for one embodiment may be combined with features of another unless the context indicates otherwise. The term "multidimensional" refers to data or imagery having three or more dimensions, for example three spatial dimensions, or three spatial dimensions together with time. The term "surgical site" refers to any region of the patient at which a diagnostic or therapeutic procedure is performed or planned.
+
+System overview
+
+Referring to FIG. 1, an imaging system 12 includes a scope 14 that is introduced toward a surgical site of a patient, a light source 16, a control unit containing a processor 22, one or more input devices 28 and a display device 34. The scope 14 may be a rigid or flexible endoscope, a laparoscope, an arthroscope, or the optical head of a surgical microscope. It may be held by a clinician or by a robotic arm. At least one photosensor is arranged at a distal end of the scope or in a camera head coupled to it. The photosensor may be a complementary metal oxide semiconductor sensor or a charge coupled device, and it converts light returned from the tissue into image signals that the processor 22 receives.
+
+The light source 16 may supply white light. It may also supply excitation light for fluorescence imaging, for instance in the near infrared range, so that perfusion or a tagged structure can be seen in addition to the ordinary color view. Where two photosensors are provided with a known baseline between them, the processor obtains a stereoscopic image pair. A single photosensor may be used with a time of flight sensor, with a projected light pattern, or with a sequence of frames captured from different poses.
+
+The processor 22 may be one or more central processing units, graphics processing units, field programmable gate arrays or combinations of these, together with memory storing instructions that, when executed, cause the functions described here to be performed. The display device 34 may be a two dimensional monitor, a stereoscopic monitor viewed with glasses, a head mounted display, or the viewer of a surgeon console.
+
+Functional modules
+
+FIG. 2 shows an imaging system 300 that may correspond to the imaging system 12. The system 300 includes a multidimensional visualization generation system 304, a multidimensional image reconstruction module 306 and a fusion module 310, each operatively connected with the processor 22. The modules may be implemented as software executed by the processor, as dedicated hardware, or as a combination, and they may reside in a single enclosure or be distributed among devices that communicate over a wired or wireless network.
+
+The multidimensional visualization generation system 304 creates a multidimensional visualization from the output of the photosensor. In one embodiment, the system 304 rectifies a stereoscopic pair, computes a disparity for matched pixels and converts the disparity into depth using calibration parameters of the optics. The resulting depth map is formed into a point cloud or a triangulated surface mesh, and the color image is applied to the surface as texture. In another embodiment, the system 304 estimates the pose of a moving scope from image features, accumulates surface points over successive frames and thereby extends the model beyond the momentary field of view. The visualization may be refreshed continuously so that it follows the live state of the tissue.
+
+The multidimensional image reconstruction module 306 generates a multidimensional reconstructed image related to the surgical site. The source data may be computed tomography, magnetic resonance, positron emission tomography, cone beam or ultrasound data obtained before or during the procedure and retrieved from a picture archiving and communication system or received directly from a scanner. The module 306 may reconstruct a volume from a stack of slices and segment structures of interest, such as arteries, veins, bile ducts, a ureter, a tumor or bone, by thresholding, region growing, a trained neural network or manual annotation. Each segmented structure can be assigned its own color and opacity. The reconstructed image may be a volume rendering, a set of surface meshes, or a combination of the two.
+
+Registration
+
+To select a corresponding portion of the reconstructed image, the module 306 relates the coordinate frame of the reconstructed image to that of the visualization. An initial rigid alignment may be obtained from anatomical landmarks that the user identifies in both, from fiducial markers visible to both modalities, or from a tracking system, optical or electromagnetic, that reports the pose of the scope relative to a patient reference. The alignment may then be refined by matching the reconstructed outer surface of an organ with the surface derived from the photosensor, for example with an iterative closest point procedure.
+
+Soft tissue deforms with insufflation, respiration and manipulation by instruments. A non-rigid registration may therefore be applied, in which the reconstructed model is warped under elastic or biomechanical constraints so that its surface agrees with the observed surface. Landmarks can be tracked from frame to frame so that the registration is updated as the scope or the tissue moves. The system may compute a residual distance between the two surfaces and show it to the user as an indication of how far the overlay can be trusted locally. When the residual exceeds a threshold, the system may dim the fused portion or prompt for re-registration.
+
+Selecting a portion
+
+The selection received by the module 306 designates a part of the multidimensional visualization. The user may draw a closed contour with a stylus or a mouse, touch a point around which a region of adjustable radius is formed, move a virtual window with a hand controller of a surgeon console, or issue a voice command naming an organ. With eye tracking, the region may follow the gaze of the user. The tip of a tracked instrument may also serve as a pointer, so that the sterile surgeon need not release the instruments. The selection may further be proposed automatically, for example around a structure that lies within a set distance of a cutting instrument, and then confirmed by the user.
+
+The selection is stored in relation to the three dimensional surface and not merely as screen pixels. It therefore remains attached to the same tissue when the viewpoint changes. To find the corresponding portion of the reconstructed image, the module 306 transforms the boundary of the selection into the coordinate frame of the reconstructed image and extrudes it inward along the viewing direction or along the surface normals, to a depth that the user may set. The voxels or mesh elements lying inside this region form the selected portion.
+
+Fusion and display
+
+The fusion module 310 fuses the selected portion of the reconstructed image with the multidimensional visualization. Both are rendered from the same virtual camera, whose parameters are matched to the optics of the scope, so that they appear in correct perspective. For a stereoscopic display device, separate renderings are produced for each eye.
+
+In an underlaid presentation, illustrated in FIG. 4A, the visible surface inside the selected region is made partly transparent and the reconstructed structures are drawn behind it at their registered depths, as though the surgeon were looking into the tissue through a window. Shading of the window edge and a depth dependent change in color or brightness can help the viewer judge how far below the surface a vessel lies. In an overlaid presentation, illustrated in FIG. 4B, the reconstructed structures are drawn in front of the visible surface with a selected opacity, which gives high conspicuity, for example when tracing the outline of a lesion. In a substituted presentation, illustrated in FIG. 4C, the pixels of the selected portion of the visualization are not drawn and the portion of the reconstructed image is displayed in their place, while the rest of the visualization is unchanged.
+
+The user may switch among these presentations and adjust opacity while the procedure continues. Surgical instruments detected in the video, by their color, shape, motion or depth, may be kept in front of the fused portion so that an instrument never appears to pass behind anatomy that it is actually above. The system may also show the complete reconstructed image in a separate pane or inset, with the selected portion marked, so that the local view can be read in its wider anatomical context.
+
+Method of operation
+
+Referring to FIG. 3, a method begins by illuminating the surgical site and generating a visualization with the photosensor. A multidimensional visualization is then created from it. A multidimensional reconstructed image of the site is generated or loaded, and the two are registered. The processor receives a selection of a portion of the visualization, determines the corresponding portion of the reconstructed image, fuses that portion with the visualization in the chosen presentation and displays the result. Registration, correspondence and rendering are then repeated as new frames arrive. The steps need not occur in the order given; for instance, the reconstructed image may be generated before the scope is introduced.
+
+Example: partial nephrectomy
+
+In one example, a computed tomography angiogram of a patient with a renal tumor is segmented before surgery into kidney surface, tumor, renal arteries, renal veins and collecting system. During laparoscopic partial nephrectomy, a stereoscopic laparoscope provides the visualization of the exposed kidney, and the kidney surface model is registered to it. The surgeon traces a region around the suspected tumor location and chooses the underlaid presentation. The tumor and the feeding arterial branches appear beneath the capsule within that region only, and the surgeon marks an intended resection line. During excision the surgeon changes to the overlaid presentation with low opacity to keep the tumor margin in view, with the instruments remaining in front.
+
+Example: intraoperative update
+
+In another example, an ultrasound probe is applied to the liver during resection and is tracked relative to the scope. The reconstruction module builds a local volume from the tracked ultrasound sweeps, which reflects the current shape of the tissue. When the surgeon selects a region ahead of the transection plane, the corresponding part of this volume is displayed instead of the selected part of the surface, showing a hepatic vein that would be encountered at a greater depth.
+
+The same arrangement may be applied in thoracic, colorectal, gynecologic, urologic, neurosurgical, orthopedic and ear, nose and throat procedures, and in simulation or training in which recorded data take the place of live data.
+
+The embodiments above are illustrative. Those skilled in the art will recognize that elements may be rearranged, combined or replaced by equivalents without departing from the scope defined by the claims.
+
+CLAIMS
+
+1. An imaging system (12, 300) comprising: a processor (22) operatively connected with a display device (34); at least one photosensor operatively connected with the processor and configured to generate a visualization of a surgical site of a patient; a multidimensional visualization generation system (304) operatively connected with the processor and configured to create a multidimensional visualization based on the generated visualization of the surgical site; a multidimensional image reconstruction module (306) operatively connected with the processor and configured to receive a selection corresponding to a portion of the multidimensional visualization, generate a multidimensional reconstructed image related to the surgical site, and select a portion of the multidimensional reconstructed image that corresponds to the selected portion of the multidimensional visualization; and a fusion module (310) operatively connected with the processor and configured to fuse the portion of the multidimensional reconstructed image with the multidimensional visualization; wherein the processor is configured to display the multidimensional visualization and the multidimensional reconstructed image with the portion of the multidimensional reconstructed image appearing as being underlaid with respect to the selected portion of the multidimensional visualization, overlaid with respect to the selected portion of the multidimensional visualization or displayed instead of the selected portion of the multidimensional visualization.
+
+2. The imaging system of claim 1, wherein the at least one photosensor is part of an endoscope, a laparoscope or a surgical microscope.
+
+3. The imaging system of claim 1 or 2, wherein the at least one photosensor comprises two photosensors configured to provide a stereoscopic image pair, and the multidimensional visualization generation system is configured to create a three dimensional surface of the surgical site from the stereoscopic image pair.
+
+4. The imaging system of any one of claims 1 to 3, wherein the multidimensional image reconstruction module is configured to generate the multidimensional reconstructed image from computed tomography data, magnetic resonance data, positron emission tomography data or ultrasound data.
+
+5. The imaging system of any one of claims 1 to 4, wherein the multidimensional image reconstruction module is configured to segment at least one anatomical structure and to include the segmented anatomical structure in the multidimensional reconstructed image.
+
+6. The imaging system of any one of claims 1 to 5, wherein the processor is configured to register the multidimensional reconstructed image to the multidimensional visualization using anatomical landmarks, fiducial markers, tracking data or surface matching.
+
+7. The imaging system of claim 6, wherein the processor is configured to apply a non-rigid transformation to the multidimensional reconstructed image to account for deformation of tissue at the surgical site.
+
+8. The imaging system of any one of claims 1 to 7, further comprising an input device configured to provide the selection, the input device comprising a touch screen, a stylus, a mouse, a hand controller, an eye tracker, a voice input or a tracked surgical instrument.
+
+9. The imaging system of any one of claims 1 to 8, wherein the processor is configured to maintain the selection associated with the same tissue of the surgical site when a viewpoint of the at least one photosensor changes.
+
+10. The imaging system of any one of claims 1 to 9, wherein the multidimensional image reconstruction module is configured to select the portion of the multidimensional reconstructed image to a user adjustable depth beneath the selected portion of the multidimensional visualization.
+
+11. The imaging system of any one of claims 1 to 10, wherein the fusion module is configured to adjust an opacity of at least one of the portion of the multidimensional reconstructed image and the selected portion of the multidimensional visualization.
+
+12. The imaging system of any one of claims 1 to 11, wherein the processor is configured to switch, in response to a user input, among underlaid, overlaid and substituted presentations of the portion of the multidimensional reconstructed image.
+
+13. The imaging system of any one of claims 1 to 12, wherein the processor is configured to identify a surgical instrument in the visualization and to display the surgical instrument in front of the portion of the multidimensional reconstructed image.
+
+14. A method of displaying a surgical site using the imaging system of claim 1, the method comprising: generating a visualization of the surgical site with the at least one photosensor; creating a multidimensional visualization based on the visualization; receiving a selection corresponding to a portion of the multidimensional visualization; generating a multidimensional reconstructed image related to the surgical site; selecting a portion of the multidimensional reconstructed image corresponding to the selected portion of the multidimensional visualization; fusing the portion of the multidimensional reconstructed image with the multidimensional visualization; and displaying, on the display device, the portion of the multidimensional reconstructed image as underlaid with respect to, overlaid with respect to, or instead of the selected portion of the multidimensional visualization.
+
+15. A non-transitory computer readable medium storing instructions that, when executed by the processor of the imaging system of any one of claims 1 to 13, cause the imaging system to create the multidimensional visualization, receive the selection, generate the multidimensional reconstructed image, select the corresponding portion, fuse the portion with the multidimensional visualization and display the result.

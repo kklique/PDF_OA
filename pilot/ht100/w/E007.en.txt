@@ -1,0 +1,75 @@
+EXERCISE BALL MANUFACTURING METHOD
+
+TECHNICAL FIELD
+
+The present invention relates to a method for manufacturing a sportsball, and more particularly to a method for manufacturing a stick ball, such as a soft leather ball, that includes a hollow rubber bladder filled with compressed air and a thread wound reinforced layer formed around the bladder. The invention is concerned with the construction of the winding thread used to form that reinforced layer, with a view to reducing the impact force of the finished ball.
+
+BACKGROUND ART
+
+Balls that are struck with a stick, a bat, a racket or the hand have traditionally been built around a core which gives the ball its mass, resilience and shape, and which is enclosed in an outer cover of natural leather, synthetic leather or a similar sheet material. In one well-known construction, the core is a solid body of cork, rubber or a composite thereof around which yarn is wound in many layers to a predetermined diameter. Such balls are durable and keep their shape well, but they are hard and heavy. When they strike the body of a player or a spectator, the force transmitted on impact is large and may cause bruising or more serious injury.
+
+For recreational play, school physical education and practice by children or beginners, soft balls have therefore been proposed. One approach is to use a spherical hollow rubber bladder that is filled with compressed air. Because the interior is occupied mainly by gas, such a ball is lighter and yields more readily on impact than a solid-cored ball. A bare bladder, however, expands unevenly under internal pressure and under repeated hitting. It may lose its sphericity, and it may burst. To restrain the bladder, filament threads are wound evenly over its surface to form a reinforced layer, on which further rubber layers and the outer cover are provided.
+
+In conventional thread wound balls, the winding thread is typically a comparatively thick yarn with little or moderate twist. A thread of this kind has low stretch along its length. When wound under tension in many turns, it forms a stiff shell around the bladder that resists deformation. As a result, much of the softness that the air-filled bladder could otherwise provide is lost, and the impact force remains higher than is desirable. Simply reducing the number of windings softens the ball, but leaves gaps in the reinforced layer, through which the bladder can bulge, and lowers durability and uniformity of rebound.
+
+There is accordingly a need for a manufacturing method that yields a sportsball having a reduced impact force while retaining a reinforced layer that holds the bladder in a stable spherical shape.
+
+SUMMARY OF THE INVENTION
+
+An object of the present invention is to provide a method for manufacturing a sportsball, in particular a stick ball such as a soft leather ball, which has a lower impact force than conventional thread wound balls.
+
+A further object is to provide such a method in which the reinforced layer covers the bladder finely and evenly, so that softness is obtained without sacrificing shape retention or durability, and which can be carried out on ordinary thread winding equipment.
+
+To achieve these objects, the invention provides a method for manufacturing a sportsball comprising a spherical hollow rubber bladder filled with compressed air and a thread wound reinforced layer formed by evenly winding filament threads around the surface of the rubber bladder, wherein nylon filament threads, each formed by highly twisting two filament yarns each of 30 to 50 deniers with a single twist, are used as winding threads.
+
+The fineness of each constituent yarn keeps the winding thread thin, so that many turns can be laid to form a dense and uniform network without building a thick, rigid shell. The high twist gives each thread a compact, coiled structure that can extend and recover when the ball is struck. The reinforced layer therefore follows the momentary deformation of the air-filled bladder, lengthening the duration of contact and lowering the peak force, and then returns the ball to its spherical form.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a partially cut-away perspective view of a sportsball manufactured by a method according to an embodiment of the invention, showing the bladder, the thread wound reinforced layer and the outer layers.
+
+FIG. 2 is an enlarged schematic view of a winding thread formed from two nylon filament yarns highly twisted together with a single twist.
+
+FIG. 3 is a flow diagram of the manufacturing steps according to the embodiment.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Preferred embodiments of the invention will now be described with reference to the drawings. The embodiments are illustrative, and the invention is not limited to the particular materials or dimensions given other than as defined in the claims.
+
+Referring to FIG. 1, a sportsball 1 comprises, in order from the center outward, a spherical hollow rubber bladder 2 filled with compressed air, a thread wound reinforced layer 3 formed on the outer surface of the bladder, an intermediate rubber layer 4, and an outer cover 5. The intermediate layer and the cover may be chosen according to the game for which the ball is intended. For a soft leather ball, the cover may consist of two or more panels of soft natural or synthetic leather stitched or bonded over the intermediate layer.
+
+The rubber bladder 2 is formed from an elastic material having good gas retention, such as butyl rubber, natural rubber or a blend of these. Two hemispherical or leaf-shaped pieces of unvulcanized rubber sheet may be joined and vulcanized in a spherical mold, or the bladder may be formed by any other known technique. A valve may be provided in the wall of the bladder so that air can be introduced and later replenished. Alternatively, a foaming or gas-generating agent, or air injected by a needle through a self-sealing plug, may be used to pressurize the bladder. The wall thickness is selected according to the size of the ball and is, for example, about 0.5 to 2.0 mm. The bladder is inflated with compressed air to a spherical shape of predetermined diameter before winding, so that it presents a firm, round surface to the thread.
+
+Referring to FIG. 2, the winding thread 10 is a nylon filament thread composed of a first filament yarn 11 and a second filament yarn 12. Each yarn has a fineness of 30 to 50 deniers, that is, approximately 33 to 56 decitex. Nylon 6 or nylon 66 multifilament yarn may be used. The two yarns are placed side by side and highly twisted together in one direction by a single twisting operation. No subsequent ply twist in the opposite direction is applied. The resulting thread has a total fineness of approximately 60 to 100 deniers.
+
+The fineness range is significant. If each yarn is finer than 30 deniers, the thread is liable to break during high speed winding, and an impractically long winding time is needed to obtain adequate coverage. If each yarn is thicker than 50 deniers, the thread becomes bulky and stiff, the crossing points in the reinforced layer become prominent, and the surface of the layer becomes hard and uneven.
+
+The degree of twist is selected so that the thread acquires appreciable elongation and elastic recovery beyond those of the untwisted yarns. A twist on the order of 1,000 turns per meter or more is suitable as a guide, the actual value being adjusted to the fineness of the yarns and the desired feel of the ball. Where desired, the twisted thread may be subjected to a mild heat setting, for example with steam, to suppress snarling during feeding. The setting conditions are kept mild enough that the thread does not lose its stretch. A small amount of a lubricant or an adhesive-compatible finish may also be applied.
+
+Referring to FIG. 3, the manufacturing method proceeds as follows. In a first step S1, the rubber bladder is formed. In a second step S2, the bladder is filled with compressed air. In a third step S3, the nylon filament threads are evenly wound around the surface of the bladder to form the reinforced layer. In a fourth step S4, the intermediate rubber layer is applied and, where required, vulcanized in a mold. In a fifth step S5, the outer cover is attached and the ball is finished and inspected.
+
+In the winding step S3, a conventional ball winding machine may be used, in which the bladder is supported and rotated by rollers while its axis of rotation is progressively changed, so that the thread is distributed over the whole surface without concentrating along particular great circles. One thread or several threads may be fed simultaneously from separate bobbins. The winding tension is held substantially constant and is set low enough that the thread retains a reserve of elongation in the finished layer. Excessive tension would draw out the twist structure in advance and stiffen the layer. The bladder surface may be coated with rubber cement before or during winding so that the first turns do not slip, and the completed winding may be dipped in or sprayed with latex to fix the threads in position while leaving them free to deform with the latex.
+
+The total length of thread, or the number of turns, is chosen according to the ball diameter, the internal pressure and the required hardness. Because the thread is thin, the amount wound can be adjusted in fine increments, which allows the weight, circumference and rebound of the finished ball to be controlled closely.
+
+When a ball made in this way is struck or collides with a body, the bladder is momentarily flattened in the region of contact. The highly twisted threads in that region and around it extend, permitting the flattening, and distribute the load over the network of crossing turns. As the air pressure restores the bladder, the threads contract again. Compared with a layer of thick, low-twist thread, the deformation is greater and lasts longer for a given blow, so that the maximum force transmitted is reduced.
+
+EXAMPLES
+
+Example 1. A butyl rubber bladder is molded and inflated with compressed air to a diameter slightly smaller than that of the finished ball. Two nylon 6 multifilament yarns of 40 deniers each are highly twisted together with a single twist to give the winding thread. The thread is wound evenly over the bladder on a winding machine at a constant low tension until the surface is uniformly covered. The wound body is coated with latex, dried, covered with a thin intermediate rubber layer, vulcanized, and finally covered with soft synthetic leather.
+
+Example 2. A ball is made as in Example 1, except that each of the two constituent yarns is nylon 66 of 30 deniers. The thinner thread gives a smoother reinforced layer and a somewhat softer touch. A longer length of thread is wound to obtain comparable coverage. This form is suited to balls intended for young children.
+
+Example 3. A ball is made as in Example 1, except that each constituent yarn is of 50 deniers. Coverage is reached in a shorter winding time and the ball holds its shape firmly, which is suited to practice balls that are hit repeatedly.
+
+For comparative evaluation, a ball may be prepared in the same manner as Example 1 but wound with a thick, low-twist nylon thread, the winding weight being matched to that of Example 1. The balls, brought to the same circumference and internal pressure, may then be dropped or projected against a plate fitted with a load sensor at identical speeds, and the peak force recorded. The construction of the invention is intended to give a lower peak force than the comparative ball, owing to the greater compliance of its reinforced layer.
+
+The invention has been described with reference to a soft leather stick ball, but it may equally be applied to other sportsballs having an air-filled rubber bladder reinforced by thread winding. Various modifications may be made to the cover, the intermediate layer and the winding pattern without departing from the scope of the claims.
+
+CLAIMS
+
+1. A method for manufacturing a sportsball comprising of a spherical hollow rubber bladder filled with compressed air and a thread wound reinforced layer formed by evenly winding filament threads around the surface of the rubber bladder, wherein the nylon filament threads each formed by highly twisting two filament yarns each of 30-50 deniers with a single twist are used as winding threads.
+
+2. The method according to claim 1, further comprising forming an intermediate rubber layer over the thread wound reinforced layer and covering the intermediate rubber layer with an outer cover of natural leather or synthetic leather.
+
+3. The method according to claim 1 or 2, wherein each of the two filament yarns has a fineness of 40 deniers.

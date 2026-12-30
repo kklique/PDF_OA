@@ -1,0 +1,115 @@
+METHOD AND DEVICE FOR TRANSMITTING FRAME IN WIRELESS LAN
+
+TECHNICAL FIELD
+
+The present disclosure relates to wireless communication, and more particularly, to a method for protecting a medium and receiving multi-user downlink data in a wireless local area network (WLAN), and to a device using the method.
+
+BACKGROUND ART
+
+A WLAN based on the IEEE 802.11 family of standards allows a plurality of stations (STAs) to share a wireless medium. A basic service set (BSS) typically includes an access point (AP) and one or more non-AP STAs associated with the AP. Because all of these devices, as well as devices of neighboring BSSs, may operate on the same frequency resources, each device generally performs carrier sensing before transmitting, in accordance with a carrier sense multiple access with collision avoidance (CSMA/CA) procedure.
+
+Carrier sensing alone does not prevent every collision. A STA located on one side of an AP may be unable to detect a transmission of a STA located on the opposite side, although both can communicate with the AP. To address this hidden node problem, a Request to Send (RTS) frame and a Clear to Send (CTS) frame may be exchanged before data is transmitted. A third-party device that receives either frame reads a duration field and sets a network allocation vector (NAV), deferring its own access for the indicated time.
+
+Later amendments to the standard introduced wider operating bandwidths, such as 40 MHz, 80 MHz and 160 MHz, formed by bonding 20 MHz channels. An RTS frame and a CTS frame may be duplicated on each 20 MHz channel so that legacy devices operating on any of those channels can set their NAV. In such a conventional exchange, however, the RTS frame is addressed to a single receiver and solicits a CTS frame from that receiver only.
+
+When an AP intends to deliver data to several STAs at the same time using orthogonal frequency division multiple access (OFDMA), protecting the medium by separate, sequential RTS and CTS exchanges with each STA would consume considerable airtime. The overhead grows with the number of STAs, and the STAs located near one intended receiver may remain unaware of the upcoming transmission until a late point in the sequence. There is therefore a need for a protection procedure that accommodates multiple receivers within a single exchange.
+
+SUMMARY OF THE INVENTION
+
+The present disclosure provides a method in which a single RTS frame protects the medium for downlink OFDMA transmission to a plurality of STAs, each STA being told on which channel or channels it is to respond with a CTS frame. The disclosure also provides a device configured to perform the method.
+
+In one aspect, a method in a WLAN includes receiving, by a STA, from an AP, an RTS frame for medium protection through a plurality of channels. The RTS frame is received by a plurality of STAs and includes identification (ID) information on each of the plurality of STAs and channel information on a channel allocated for each of the plurality of STAs to transmit a CTS frame. In response to the RTS frame, the STA transmits a CTS frame to the AP through an allocated channel, which is at least one channel among the plurality of channels determined based on the RTS frame. The STA then receives from the AP, through the allocated channel, downlink data configured for each of the plurality of STAs based on OFDMA on an overlapping time resource.
+
+In another aspect, a STA includes a transceiver configured to transmit and receive radio signals and a processor operatively coupled with the transceiver, the processor being configured to carry out the above operations.
+
+Because one RTS frame identifies all of the intended receivers and the channels on which they are to answer, the number of control frames preceding a multi-user data transmission can be reduced. Because the CTS frames are transmitted on the channels that will subsequently carry the downlink data, neighboring devices operating on those channels are informed of the upcoming occupancy, and the AP can confirm which channels are actually usable at the receiver side.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 illustrates a WLAN to which embodiments of the present disclosure may be applied.
+
+FIG. 2 is a sequence diagram of medium protection and downlink OFDMA transmission according to an embodiment.
+
+FIG. 3 illustrates an example format of an RTS frame for a plurality of STAs.
+
+FIG. 4 illustrates an example of channel allocation for CTS frames and downlink data over an 80 MHz bandwidth.
+
+FIG. 5 is a block diagram of a wireless device in which embodiments may be implemented.
+
+DETAILED DESCRIPTION
+
+Hereinafter, embodiments of the present disclosure are described with reference to the accompanying drawings. The embodiments are illustrative, and features described for one embodiment may be combined with features of another unless the context indicates otherwise.
+
+In the following description, a STA is any functional medium that includes a medium access control (MAC) layer and a physical (PHY) layer interface to a wireless medium conforming to the applicable standard. The term STA may cover both an AP and a non-AP STA. Where the two need to be distinguished, the term STA refers to a non-AP STA, which may also be called a terminal, a wireless transmit/receive unit, a user equipment or a mobile station. A channel refers to a frequency unit used for transmission, for example a 20 MHz channel, although other widths may be used.
+
+Overview of the network
+
+Referring to FIG. 1, a BSS includes an AP and a first STA, a second STA, a third STA and a fourth STA associated with the AP. During association, the AP assigns to each STA an association identifier (AID). Each STA also has a MAC address. The AP may hold buffered downlink traffic for some or all of the STAs. An overlapping BSS, having its own AP and STAs, may operate on one or more of the channels used by the BSS.
+
+The AP operates over a bandwidth that includes a primary channel and one or more secondary channels. For an 80 MHz operating bandwidth, the channels may be referred to as a first channel, a second channel, a third channel and a fourth channel, each 20 MHz wide, the first channel being the primary channel.
+
+Protection and data exchange procedure
+
+FIG. 2 shows the overall exchange. The AP first contends for the medium. It performs a backoff procedure on the primary channel and checks whether the secondary channels have been idle for a predetermined interval, such as a point coordination function interframe space (PIFS), immediately before the backoff counter reaches zero. The AP selects the channels found to be idle as candidate channels for the multi-user transmission.
+
+The AP then transmits an RTS frame through the plurality of channels. The RTS frame may be transmitted in a duplicated physical layer protocol data unit (PPDU) format, in which the same content is repeated on each 20 MHz channel. A STA that monitors only the primary channel, or a legacy device that monitors only one of the secondary channels, can therefore decode the frame. The RTS frame is not limited to a single receiver. Each of the intended STAs receives it and finds its own entry within it.
+
+Upon receiving the RTS frame, each STA determines whether the frame contains its ID information. A STA whose ID is present obtains the channel information associated with that ID and prepares a CTS frame. After a short interframe space (SIFS) from the end of the RTS frame, the STA transmits the CTS frame on its allocated channel. The CTS frames of the plurality of STAs are thus transmitted at the same time on different channels, or, where two or more STAs share a channel, simultaneously on that channel.
+
+When the AP has received the CTS frames, it transmits, after another SIFS, a downlink multi-user PPDU. The PPDU carries downlink data for each of the STAs in respective frequency resources, and these resources overlap in time. A STA receives its data through the channel on which it sent the CTS frame. After receiving the downlink data, each STA may transmit an acknowledgment, such as a block ack (BA) frame, either simultaneously by uplink multi-user transmission or sequentially in response to block ack request frames.
+
+Format of the RTS frame
+
+FIG. 3 illustrates one possible format. The RTS frame includes a frame control field, a duration field, a receiver address (RA) field, a transmitter address (TA) field, a plurality of per-STA information fields and a frame check sequence (FCS).
+
+The frame control field indicates that the frame is a control frame and may include a type or subtype value, or a reserved bit setting, that distinguishes the frame from a conventional single-user RTS frame. The RA field may be set to a group address or a broadcast address so that no single STA is treated as the only addressee. The TA field carries the MAC address or the BSS identifier of the AP.
+
+Each per-STA information field includes ID information and channel information. The ID information may be the AID of the STA, a partial AID derived from the AID and the BSS identifier, a group identifier combined with a position within the group, or the MAC address. Using the AID keeps each entry short, for example 11 to 16 bits, compared with 48 bits for a MAC address.
+
+The channel information indicates the channel or channels on which the STA is to send its CTS frame. In one example, the channel information is a bitmap in which each bit corresponds to one 20 MHz channel. For four channels, a bitmap of 1000 allocates the first channel and a bitmap of 0011 allocates the third and fourth channels. In another example, the channel information is an index into a predefined table of channel combinations. In a further example, the channel allocation is implicit: the order in which the per-STA information fields appear corresponds to the order of the channels, so that the STA listed first uses the first channel, the STA listed second uses the second channel, and so on. In that case the position of the entry itself serves as the channel information, and no additional bits are needed.
+
+The duration field is set to cover the time needed for the CTS frames, the downlink multi-user PPDU, the acknowledgments and the intervening interframe spaces. A third-party device that decodes the RTS frame on any of the channels updates its NAV according to this value.
+
+CTS transmission
+
+Each STA may construct its CTS frame such that the RA field is set to the address of the AP, as copied from the TA field of the RTS frame, and the duration field is set to the duration value of the RTS frame minus one SIFS and the time required to transmit the CTS frame.
+
+When several STAs are allocated the same channel, their CTS frames are made identical in content, including the duration value and the scrambling sequence used by the physical layer, and are transmitted at the same data rate. The signals then superimpose at the AP in a manner that resembles multipath propagation, and the AP can decode the frame. The data rate, scrambler seed and other transmission parameters may be indicated in the RTS frame or fixed by a predetermined rule. In such a case the AP can determine that at least one of the STAs allocated to that channel has responded.
+
+Before transmitting the CTS frame, a STA may check the state of its allocated channel. If the NAV of the STA indicates that the medium is reserved by another BSS, or if energy above a threshold is detected on the allocated channel during the SIFS, the STA refrains from transmitting the CTS frame on that channel. Where a STA has been allocated two or more channels, it transmits the CTS frame, in duplicate, only on those found to be idle.
+
+The AP examines each of the channels for a CTS frame. A channel on which a CTS frame is received is treated as available. A channel on which no CTS frame is received is treated as unavailable and may be excluded from the downlink PPDU. The AP may then reconfigure the downlink allocation so that data for each responding STA is placed within the available channels. If no CTS frame is received on any channel, the AP does not transmit the downlink data and resumes contention after a backoff.
+
+Downlink OFDMA transmission
+
+FIG. 4 shows an example for an 80 MHz bandwidth and four STAs. The RTS frame is duplicated on the first to fourth channels. The first STA is allocated the first channel, the second STA the second channel, the third STA the third channel and the fourth STA the fourth channel. Each STA returns a CTS frame on its own channel. The AP then transmits a PPDU in which data for the first to fourth STAs occupies subcarriers of the first to fourth channels, respectively. The legacy preamble portion of the PPDU is repeated on each 20 MHz channel, and a signaling field following the preamble indicates the resource units assigned to each STA.
+
+In a variation, the first STA requires more throughput and is allocated both the first and second channels, while the second STA and the third STA are allocated the third and fourth channels. In another variation, the AP places the data of several STAs in different resource units within one 20 MHz channel. Those STAs share that channel for CTS transmission as described above and receive their respective resource units from the downlink PPDU.
+
+In a further example, the second channel is busy at the second STA because of an overlapping BSS that the AP cannot hear. The second STA does not transmit a CTS frame on the second channel. The AP receives CTS frames on the first, third and fourth channels only, and transmits the downlink PPDU on those channels while leaving the second channel unused. The transmission of the other STAs thus proceeds without being disturbed, and interference toward the overlapping BSS is avoided.
+
+Wireless device
+
+FIG. 5 shows a wireless device that may operate as a STA or an AP. The device includes a processor, a memory and a transceiver. The transceiver transmits and receives PPDUs through one or more antennas. The memory is coupled with the processor and stores instructions and information such as the AID and the NAV. The processor implements the MAC and PHY functions described above.
+
+In a STA, the processor is configured to receive the RTS frame through the transceiver, find its ID information, determine the allocated channel from the channel information, control the transceiver to transmit the CTS frame on that channel, and decode the downlink data received through that channel. In an AP, the processor is configured to generate the RTS frame, detect CTS frames on the respective channels and transmit the downlink data by OFDMA.
+
+The functions may be implemented by hardware, firmware, software or a combination thereof, including application-specific integrated circuits, logic circuits and data processing devices. Software may be stored in a read-only memory, a random access memory, a flash memory or another non-transitory storage medium and executed by the processor. Although the operations have been described in a particular order, some may be performed in a different order or concurrently. Those skilled in the art will understand that various modifications are possible without departing from the scope of the appended claims.
+
+CLAIMS
+
+1. A method in a wireless local area network, WLAN, the method comprising: receiving, by a station, STA, from an access point, AP, a Request to Send, RTS, frame for medium protection through a plurality of channels, wherein the RTS frame is received by a plurality of STAs, wherein the RTS frame comprises identification, ID, information on each of the plurality of STAs and channel information on a channel allocated for each of the plurality of STAs to transmit a Clear to Send, CTS, frame; in response to the RTS frame, transmitting, by the STA to the AP, a CTS frame through an allocated channel, the allocated channel being at least one channel among the plurality of channels determined based on the RTS frame; and receiving, by the STA from the AP, downlink data configured for each of the plurality of STAs through the allocated channel based on orthogonal frequency division multiple access, OFDMA on an overlapping time resource.
+
+2. The method of claim 1, wherein the RTS frame is duplicated on each of the plurality of channels, and each of the plurality of channels has a bandwidth of 20 MHz.
+
+3. The method of claim 1, wherein the ID information on each of the plurality of STAs comprises an association identifier of the corresponding STA.
+
+4. The method of claim 1, wherein the channel information comprises a bitmap, each bit of the bitmap corresponding to a respective one of the plurality of channels.
+
+5. The method of claim 1, wherein the CTS frame is transmitted a short interframe space after reception of the RTS frame, simultaneously with transmission of CTS frames by other STAs of the plurality of STAs.
+
+6. The method of claim 1, wherein, when the allocated channel is also allocated to another STA of the plurality of STAs, the CTS frame transmitted by the STA has the same content as a CTS frame transmitted by the another STA through the allocated channel.
+
+7. The method of claim 1, wherein the CTS frame is transmitted through the allocated channel when the allocated channel is determined by the STA to be idle.
+
+8. A station, STA, in a wireless local area network, WLAN, the STA comprising: a transceiver configured to transmit and receive radio signals; and a processor operatively coupled with the transceiver, wherein the processor is configured to: receive, from an access point, AP, through the transceiver, a Request to Send, RTS, frame for medium protection through a plurality of channels, wherein the RTS frame is received by a plurality of STAs and comprises identification, ID, information on each of the plurality of STAs and channel information on a channel allocated for each of the plurality of STAs to transmit a Clear to Send, CTS, frame; in response to the RTS frame, transmit, to the AP, a CTS frame through an allocated channel, the allocated channel being at least one channel among the plurality of channels determined based on the RTS frame; and receive, from the AP, downlink data configured for each of the plurality of STAs through the allocated channel based on orthogonal frequency division multiple access, OFDMA, on an overlapping time resource.

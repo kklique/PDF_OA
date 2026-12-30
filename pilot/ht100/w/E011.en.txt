@@ -1,0 +1,136 @@
+USER EQUIPMENT AND BASE STATION PERFORMING TRANSMISSION AND RECEPTION OPERATIONS
+
+TECHNICAL FIELD
+
+The present disclosure relates to transmission and reception of signals in a communication system, and in particular to a user equipment, a base station, and corresponding methods for performing a plurality of uplink shared channel transmissions scheduled by a single uplink grant.
+
+BACKGROUND
+
+The 3rd Generation Partnership Project (3GPP) develops specifications for the fifth generation radio access technology known as New Radio (NR). NR is intended to serve diverse use cases, including enhanced mobile broadband, massive machine type communication, and ultra-reliable and low-latency communication (URLLC). URLLC services impose demanding targets on both latency and reliability, for example in factory automation, remote driving, and power distribution.
+
+In NR, uplink data is carried on a physical uplink shared channel (PUSCH). A base station may schedule a PUSCH transmission dynamically by sending downlink control information (DCI) that contains an uplink grant. The uplink grant indicates, among other things, the frequency-domain and time-domain resources, the modulation and coding scheme, and information on the antenna ports to be used. The time-domain resources are typically indicated by an index into a table configured by higher layer signaling, where each table entry defines a start symbol and a length within a slot.
+
+To allow the receiver to estimate the radio channel, each PUSCH transmission carries demodulation reference signals (DMRS). A front-loaded DMRS is located at or near the beginning of the transmission so that channel estimation can start early and decoding latency is reduced. A front-loaded DMRS may occupy one OFDM symbol (single-symbol DMRS) or two consecutive OFDM symbols (double-symbol DMRS). A double-symbol DMRS supports a larger number of orthogonal antenna ports, and collects more reference signal energy, at the cost of additional overhead. When the higher layer configuration permits both lengths, the antenna port field of the uplink grant indicates, together with the antenna ports, how many front-loaded DMRS symbols are to be used.
+
+In order to reduce latency and improve reliability, it has been proposed that one uplink grant schedules several PUSCH transmissions, for instance repetitions of the same transport block that may follow one another within a slot or extend into a following slot. Because of slot boundaries, downlink symbols, and other constraints, the individual transmissions may end up with different lengths. The number of DMRS symbols that can be accommodated depends on the length of a transmission. A short transmission may, for example, support only a single-symbol front-loaded DMRS, whereas a longer one may also support a double-symbol front-loaded DMRS. A single antenna port field that applies to all transmissions may therefore indicate a DMRS configuration that is not usable for some of them.
+
+SUMMARY
+
+One non-limiting and exemplary embodiment facilitates providing procedures for performing a plurality of PUSCH transmissions, scheduled by a single uplink grant, with a consistent front-loaded DMRS configuration and without additional signaling overhead.
+
+In an embodiment, the techniques disclosed herein feature a user equipment (UE) comprising a receiver, a processor, and a transmitter. The receiver receives a single uplink grant for a plurality of PUSCH transmissions, the single uplink grant comprising an antenna port field with an index value that is to be used for the plurality of PUSCH transmissions. The processor determines time-domain resources based on the received uplink grant, the time-domain resources prescribing a number of PUSCH transmissions and a length of each of them. The transmitter transmits the number of PUSCH transmissions using the determined time-domain resources, each comprising at least one front-loaded DMRS. The processor determines, based on the received index value, a number of symbols to be used for each front-loaded DMRS. In case at least two of the PUSCH transmissions have different lengths, and in case different numbers of symbols are permissible for each front-loaded DMRS, the transmitter transmits the same or a smaller number of PUSCH transmissions such that different determined numbers of symbols are used for none of the front-loaded DMRS.
+
+Corresponding base stations and methods are also provided. It should be noted that general or specific embodiments may be implemented as a system, a method, an integrated circuit, a computer program, a storage medium, or any selective combination thereof.
+
+Additional benefits and advantages of the disclosed embodiments will be apparent from the description and figures. These benefits and advantages may be individually obtained by the various embodiments and features of the disclosure, not all of which need to be provided in order to obtain one or more of them.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 shows an exemplary architecture of a 3GPP NR system.
+FIG. 2 is a block diagram of a user equipment and a base station according to an embodiment.
+FIG. 3 is a sequence diagram of the exchange between the base station and the user equipment.
+FIG. 4 is a flow chart of the processing performed by the user equipment.
+FIG. 5 illustrates PUSCH transmissions of different lengths and the handling of a double-symbol front-loaded DMRS by omitting a transmission.
+FIG. 6 illustrates an alternative handling in which time-domain resources are redistributed among a smaller or equal number of transmissions.
+
+DETAILED DESCRIPTION
+
+System Overview
+
+As shown in FIG. 1, an NR radio access network comprises base stations, referred to as gNBs, which provide user plane and control plane protocol terminations toward user equipments. The gNBs are connected to one another and to a core network. A gNB performs radio resource management, including the dynamic scheduling of uplink and downlink transmissions.
+
+The term "user equipment" denotes any mobile or stationary device capable of communicating with the base station, such as a mobile phone, a tablet, a vehicle communication module, a sensor, or an industrial controller. The term "base station" denotes a network node providing radio access, and includes a gNB, a transmission and reception point, a relay node, or a sidelink device that takes over the scheduling role.
+
+FIG. 2 shows a UE 100 and a base station 200. The UE 100 comprises a transceiver 110, which includes a receiver and a transmitter, and processing circuitry 120. The base station 200 comprises a transceiver 210 and processing circuitry 220. The processing circuitry may be realized by one or more processors with associated memory, by dedicated hardware, or by a combination of both.
+
+Basic Procedure
+
+FIG. 3 and FIG. 4 show the basic procedure. The base station first provides the UE with higher layer configuration, for example by radio resource control (RRC) signaling. This configuration may include a DMRS type, a maximum front-loaded DMRS length, a number of additional DMRS positions, a table of time-domain resource allocations, and a number of repetitions.
+
+The base station then generates a single uplink grant for a plurality of PUSCH transmissions and sends it in DCI on a physical downlink control channel. The grant comprises a time-domain resource assignment field and an antenna port field. The antenna port field carries one index value, which applies to all of the plurality of PUSCH transmissions.
+
+Upon receiving the grant, the UE determines the time-domain resources. These prescribe the number of PUSCH transmissions and, for each transmission, its start and length in symbols. The UE further reads the index value and determines from the applicable antenna port table the DMRS antenna ports, the number of DMRS code division multiplexing groups without data, and the number of front-loaded DMRS symbols. The UE then generates the PUSCH transmissions and transmits them. The base station, which applies the same rules, knows which resources are used and with which DMRS pattern, and receives the transmissions accordingly.
+
+The plurality of PUSCH transmissions may be repetitions of one transport block, possibly with different redundancy versions, or may carry different transport blocks.
+
+Determination of the Front-Loaded DMRS Length
+
+When the maximum front-loaded DMRS length is configured as one symbol, only single-symbol DMRS is possible and no conflict arises. When the maximum length is configured as two symbols, different numbers of symbols are permissible, and each row of the antenna port table indicates either one or two front-loaded symbols. Table 1 shows a simplified, purely illustrative excerpt.
+
+Table 1
+Index value | CDM groups without data | DMRS ports | Front-loaded symbols
+0 | 1 | 0 | 1
+1 | 1 | 1 | 1
+2 | 2 | 0 | 1
+3 | 2 | 0 | 2
+4 | 2 | 4 | 2
+
+Whether a given transmission can actually carry the indicated number of symbols depends on its length, on the mapping type, and on the configured additional DMRS positions. For example, under an illustrative rule, a double-symbol front-loaded DMRS requires a transmission of at least four symbols, so that two DMRS symbols are accompanied by at least two symbols for data. A transmission of two or three symbols can then carry only a single-symbol DMRS.
+
+A naive approach would let the UE fall back to a single-symbol DMRS in the short transmissions while using a double-symbol DMRS in the others. This changes the reference signal structure between transmissions. Ports that are separated by an orthogonal cover code across two symbols, such as port 4 in Table 1, do not exist in a single-symbol pattern, so the fallback would require a port remapping that the single index value does not describe. The base station would also be unable to combine channel estimates in a uniform manner, and a different energy per reference signal would apply. The present embodiments avoid this by ensuring that all transmitted front-loaded DMRS use the same determined number of symbols.
+
+First Embodiment: Omitting Transmissions
+
+In a first embodiment, the UE keeps the indicated number of DMRS symbols and does not transmit those PUSCH transmissions whose length cannot accommodate it. The UE checks each prescribed transmission against the minimum length associated with the determined number of symbols. Transmissions meeting the minimum are sent, and the others are dropped. As a result, a smaller number of PUSCH transmissions is transmitted, and each of them uses the same DMRS length. If all prescribed transmissions are long enough, the same number is transmitted.
+
+FIG. 5 shows an example. The time-domain resources prescribe three transmissions with lengths of seven, seven, and two symbols, and the index value indicates a double-symbol DMRS. The UE transmits the first two transmissions with the double-symbol DMRS and omits the third. Had the index value indicated a single-symbol DMRS, all three would have been transmitted.
+
+Where redundancy versions are associated with the transmissions, the sequence of redundancy versions may be applied either to the prescribed transmissions, so that a dropped transmission also drops its version, or to the actually transmitted transmissions only. The latter ensures that a self-decodable version is not lost. The choice may be fixed by specification or configured.
+
+Second Embodiment: Redistributing Time-Domain Resources
+
+In a second embodiment, the UE adapts the lengths of the transmissions instead of simply dropping one. A transmission that is too short is merged with an adjacent transmission in the same slot, so that the symbols are still used for data. FIG. 6 shows an example in which lengths of seven and two symbols become a single transmission of nine symbols. The merged transmission carries one double-symbol front-loaded DMRS, and its coded bits are obtained by rate matching to the enlarged resource.
+
+If merging is not possible, for instance because the short transmission lies on the other side of a slot boundary, the UE may move symbols from an adjacent longer transmission in the same slot, or may omit the short transmission as in the first embodiment. A transmission of twelve symbols followed, within the same slot, by one of two symbols may, for example, be changed to two transmissions of seven symbols each. The number of transmissions is then unchanged, and both can carry the double-symbol DMRS. Where no adjacent transmission in the same slot exists, omission applies. The base station applies identical rules, so no further signaling is required.
+
+Third Embodiment: Restriction by the Base Station
+
+In a third embodiment, the base station avoids the conflict when scheduling. Having selected a time-domain allocation that results in at least one short transmission, the base station selects an index value indicating a single-symbol DMRS. Conversely, when it needs antenna ports that exist only with a double-symbol DMRS, it selects a time-domain allocation in which every transmission is long enough. The UE may then treat a grant that would lead to differing numbers of symbols as not expected, and may apply one of the above embodiments as a fallback.
+
+In a variant, the UE and the base station interpret the antenna port field with a table restricted to single-symbol entries whenever any prescribed transmission is too short. All transmissions then use one symbol, and the number of transmissions is unchanged. The bits of the antenna port field may thereby be used to address single-symbol entries only.
+
+Additional DMRS
+
+Besides the front-loaded DMRS, a transmission may comprise additional DMRS at later positions, which is useful for high UE speed. The number and positions of additional DMRS may differ between transmissions according to their lengths. Each additional DMRS may follow the length of the front-loaded DMRS. If the configuration does not allow additional double-symbol DMRS in the available length, the additional DMRS may be omitted while the front-loaded DMRS remains unchanged.
+
+Frequency Hopping
+
+When frequency hopping is enabled, a transmission may be split into hops, each with its own front-loaded DMRS. The length check is then applied to each hop, and the condition that different numbers of symbols are not used applies to all of these front-loaded DMRS.
+
+Hardware and Software Implementation
+
+The present disclosure can be realized by software, hardware, or software in cooperation with hardware. Each functional block used in the above description may be partly or entirely realized by an integrated circuit such as an LSI, which may comprise a single chip or several chips. Dedicated circuitry, general-purpose processors, field programmable gate arrays, or reconfigurable processors may be used. The program instructions may be stored on a non-transitory computer-readable medium.
+
+The embodiments and features described above may be combined with one another. Numerical values such as symbol lengths and table entries are given by way of example and do not limit the scope of the claims. It will be appreciated by those skilled in the art that numerous variations and modifications may be made without departing from the scope of the disclosure.
+
+CLAIMS
+
+1. A user equipment, UE, comprising: a receiver, which in operation, receives a single uplink grant for a plurality of PUSCH transmissions, the single uplink grant comprising an antenna port field with an index value that is to be used for the plurality of PUSCH transmissions; a processor, which in operation, determines time-domain resources based on the received uplink grant, the determined time-domain resources prescribing a number of PUSCH transmissions and a length of each of the number of PUSCH transmissions; a transmitter, which in operation, transmits the number of PUSCH transmissions using the determined time-domain resources, each of the number of PUSCH transmissions comprising at least one front-loaded demodulation reference signal, DMRS, wherein the processor, in operation, determines a number of symbols to be used for each of the at least one front-loaded DMRS of the number of PUSCH transmissions based on the received index value, and, in case at least two of the number of PUSCH transmissions have different lengths, and in case different numbers of symbols are permissible for each of the at least one front-loaded DMRS, the transmitter, in operation, transmits the same or a smaller number of PUSCH transmissions such that, for none of the comprised at least one front-loaded DMRS, a different determined numbers of symbols is used.
+
+2. The UE according to claim 1, wherein the transmitter, in operation, omits each PUSCH transmission whose length is shorter than a minimum length required for the determined number of symbols.
+
+3. The UE according to claim 1 or 2, wherein the processor, in operation, combines a PUSCH transmission whose length is insufficient for the determined number of symbols with an adjacent PUSCH transmission within a same slot.
+
+4. The UE according to claim 1, wherein the processor, in operation, redistributes symbols between PUSCH transmissions within a same slot such that each transmitted PUSCH transmission accommodates the determined number of symbols.
+
+5. The UE according to any one of claims 1 to 4, wherein the different numbers of symbols are one symbol and two symbols.
+
+6. The UE according to any one of claims 1 to 5, wherein the receiver, in operation, receives higher layer signaling indicating a maximum front-loaded DMRS length, and the different numbers of symbols are permissible when the maximum front-loaded DMRS length is two symbols.
+
+7. The UE according to any one of claims 1 to 6, wherein the processor, in operation, further determines, based on the index value, one or more DMRS antenna ports that are used for all of the transmitted PUSCH transmissions.
+
+8. The UE according to any one of claims 1 to 7, wherein the PUSCH transmissions are repetitions of a same transport block.
+
+9. The UE according to claim 8, wherein the processor, in operation, assigns redundancy versions in sequence to the PUSCH transmissions that are actually transmitted.
+
+10. The UE according to any one of claims 1 to 9, wherein at least one of the PUSCH transmissions further comprises an additional DMRS, and the number of symbols of the additional DMRS follows that of the front-loaded DMRS.
+
+11. A base station comprising: a processor, which in operation, generates a single uplink grant for a plurality of PUSCH transmissions, the single uplink grant comprising an antenna port field with an index value that is to be used for the plurality of PUSCH transmissions, and determines time-domain resources prescribing a number of PUSCH transmissions and a length of each of the number of PUSCH transmissions; a transmitter, which in operation, transmits the single uplink grant to a user equipment; and a receiver, which in operation, receives the number of PUSCH transmissions, each comprising at least one front-loaded demodulation reference signal, DMRS, wherein the processor, in operation, determines a number of symbols used for each of the at least one front-loaded DMRS based on the index value, and, in case at least two of the number of PUSCH transmissions have different lengths and different numbers of symbols are permissible, the receiver receives the same or a smaller number of PUSCH transmissions such that different determined numbers of symbols are used for none of the front-loaded DMRS.
+
+12. The base station according to claim 11, wherein the processor, in operation, selects the index value to indicate a single-symbol front-loaded DMRS when any of the PUSCH transmissions is too short for a double-symbol front-loaded DMRS.
+
+13. A transmission method performed by a user equipment, comprising: receiving a single uplink grant for a plurality of PUSCH transmissions, the single uplink grant comprising an antenna port field with an index value that is to be used for the plurality of PUSCH transmissions; determining, based on the uplink grant, time-domain resources prescribing a number of PUSCH transmissions and a length of each of them; determining, based on the index value, a number of symbols to be used for each of at least one front-loaded demodulation reference signal, DMRS, of the PUSCH transmissions; and transmitting the PUSCH transmissions using the time-domain resources, wherein, in case at least two of the PUSCH transmissions have different lengths and different numbers of symbols are permissible, the same or a smaller number of PUSCH transmissions is transmitted such that different determined numbers of symbols are used for none of the front-loaded DMRS.
+
+14. A reception method performed by a base station, comprising: transmitting, to a user equipment, a single uplink grant for a plurality of PUSCH transmissions, comprising an antenna port field with an index value to be used for the plurality of PUSCH transmissions, the uplink grant indicating time-domain resources that prescribe a number of PUSCH transmissions and their lengths; determining, based on the index value, a number of symbols of each front-loaded demodulation reference signal, DMRS; and receiving, in case at least two of the PUSCH transmissions have different lengths and different numbers of symbols are permissible, the same or a smaller number of PUSCH transmissions in which different determined numbers of symbols are used for none of the front-loaded DMRS.
+
+15. An integrated circuit which, in operation, controls a process of a user equipment, the process comprising the steps of the transmission method according to claim 13.

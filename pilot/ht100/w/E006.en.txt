@@ -1,0 +1,97 @@
+A PHOSPHOR COMBINATION FOR A UV EMITTING DEVICE AND A UV GENERATING DEVICE UTILIZING SUCH A PHOSPHOR COMBINATION
+
+TECHNICAL FIELD
+
+The present invention relates to UV emitting devices, and in particular to combinations of phosphors that convert short-wavelength primary radiation, generated for example by an excimer gas discharge, into longer-wavelength ultraviolet radiation. The invention further relates to discharge lamps and other radiation sources employing such phosphor combinations, and to the use of such sources in disinfection, purification, photochemical processing and phototherapy.
+
+BACKGROUND ART
+
+Ultraviolet radiation is widely used to inactivate microorganisms in drinking water, waste water, process water, air and on surfaces. It is also used to drive photochemical reactions, to cure coatings and adhesives, to degrade organic contaminants in advanced oxidation processes and to treat certain skin disorders. For germicidal purposes, radiation in the range from about 250 nm to about 280 nm is particularly effective because it is strongly absorbed by the nucleic acids of bacteria, viruses and protozoa. For phototherapy and some photochemical syntheses, radiation at somewhat longer wavelengths, up to about 315 nm, is desired.
+
+The most common source of such radiation is the low-pressure mercury discharge lamp, which emits mainly at 254 nm. Although efficient, this lamp contains mercury, which is toxic and subject to increasingly strict regulation. Its output also depends markedly on the temperature of the coldest spot of the lamp vessel, and it requires a certain run-up time before the full radiation flux is reached.
+
+Mercury-free alternatives are provided by dielectric barrier discharge lamps filled with rare gases. A xenon-filled lamp of this type emits excimer radiation in a band centred at about 172 nm with a high discharge efficiency. Such lamps reach their full output almost instantaneously, can be switched as often as required and can be built in a variety of geometries. The primary radiation at 172 nm, however, is absorbed within a very short distance by water and oxygen and is therefore unsuited to many applications. It can be converted into radiation of longer wavelength by a phosphor layer arranged on a wall of the discharge vessel.
+
+Converting 172 nm radiation directly into radiation in the range from 250 nm to 315 nm with a single phosphor has proved to be difficult. Only a limited number of activator and host lattice combinations combine strong absorption at the excitation wavelength, emission in the desired range, a high quantum efficiency and adequate stability under the intense vacuum ultraviolet radiation and the ion bombardment prevailing in a discharge. A phosphor whose emission spectrum is well matched to the application may absorb the discharge radiation poorly or degrade rapidly, while a phosphor that absorbs well and is durable may emit at a wavelength of little use. There is consequently a need for a UV emitting device that generates radiation in the range from 250 nm to 315 nm with improved efficiency and lifetime and with greater freedom in the choice of materials.
+
+SUMMARY OF THE INVENTION
+
+It is an object of the present invention to provide a UV emitting device that efficiently converts primary radiation having a wavelength shorter than 200 nm into radiation in the range from 250 nm to 315 nm.
+
+This object is achieved by a UV emitting device having at least one first phosphor which absorbs UV radiation of a wavelength shorter than 200 nm and emits UV radiation of a wavelength between 220 nm and 245 nm, and at least one second phosphor which absorbs UV radiation of a wavelength between 220 nm and 245 nm and emits UV radiation of a wavelength between 250 nm and 315 nm.
+
+The conversion thus takes place in two successive steps. The first phosphor receives the primary radiation and converts it into intermediate radiation. The second phosphor receives the intermediate radiation and converts it into the desired output radiation. Each of the two materials need satisfy only part of the overall requirement. The first phosphor can be selected for strong vacuum ultraviolet absorption and for resistance to the discharge environment, without regard to whether its own emission is useful for the application. The second phosphor can be selected for the spectral position and efficiency of its emission, its excitation band lying in a region that is readily supplied by the first phosphor. It need not absorb the primary radiation efficiently and, depending on the arrangement chosen, need not be exposed to the discharge at all.
+
+The intermediate range from 220 nm to 245 nm is advantageous because the allowed interconfigurational transitions of ions such as Pr3+ and the s-p transitions of ions such as Bi3+ give rise to intense, broad bands in or around this range. A good spectral overlap between the emission of the first phosphor and the excitation of the second phosphor can therefore be obtained, so that the intermediate radiation is absorbed over a short path length. The energy difference between the intermediate and the output radiation is moderate, and the second step can proceed with a high quantum yield.
+
+In preferred embodiments, the first phosphor is selected from YPO4:Bi, LuPO4:Bi, CaSO4:Pr,Na, SrSO4:Pr,Na, LaPO4:Pr and mixtures thereof. The second phosphor is preferably selected from YBO3:Pr, Y2SiO5:Pr, Lu2Si2O7:Pr, YAlO3:Pr and mixtures thereof. The device is preferably a dielectric barrier discharge lamp having a gas filling that comprises xenon.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a schematic cross-sectional view of a coaxial dielectric barrier discharge lamp in which the first and second phosphors are provided as a mixed layer.
+
+FIG. 2 is a schematic cross-sectional view of a wall portion of a discharge vessel in which the first and second phosphors are provided as separate, superposed layers.
+
+FIG. 3 is a schematic cross-sectional view of a flat radiator in which the second phosphor is arranged outside the discharge space.
+
+FIG. 4 is a schematic energy conversion diagram illustrating the two-step conversion of the primary radiation.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+In the context of this description, a phosphor is said to absorb radiation of a given wavelength range if its excitation or absorption spectrum has significant intensity within that range, so that an appreciable fraction of incident radiation of at least one wavelength in the range is taken up and can lead to luminescence. A phosphor is said to emit radiation of a given wavelength range if its emission spectrum has a band or line maximum within that range. The emission bands of real phosphors have a finite width, and part of the emitted intensity may accordingly fall outside the stated limits.
+
+Referring to FIG. 1, a UV emitting device 1 comprises an outer tube 2 and an inner tube 3 arranged coaxially with one another and sealed at their ends to enclose an annular discharge space 4. Both tubes are made of a dielectric material, preferably synthetic fused silica of a grade having a high transmission in the ultraviolet. The discharge space is filled with xenon at a pressure that may, for example, lie between 10 kPa and 60 kPa. An inner electrode 5 is arranged within the inner tube, and an outer electrode 6, formed as a wire mesh or grid so as to let radiation pass, surrounds the outer tube. When an alternating or pulsed voltage of a few kilovolts is applied between the electrodes, a dielectric barrier discharge is ignited in the gas and Xe2* excimers are formed, which emit primary radiation at about 172 nm. A phosphor layer 7 on the inner surface of the outer tube contains both the first phosphor and the second phosphor.
+
+In the mixed layer of FIG. 1, particles of the first phosphor absorb the primary radiation and emit intermediate radiation in all directions. A large part of this radiation encounters particles of the second phosphor and is absorbed there, whereupon the output radiation is emitted and leaves the lamp through the outer tube. The proportion of the two phosphors determines the spectrum of the lamp. A weight ratio of first phosphor to second phosphor in the range from 10:90 to 90:10 may be used, and a ratio from 40:60 to 80:20 is generally preferred. Increasing the share of the second phosphor reduces the residual intermediate radiation in the output, whereas too large a share causes part of the primary radiation to strike the second phosphor directly and to be converted less efficiently.
+
+FIG. 2 shows an alternative arrangement in which a first layer 8 containing the first phosphor faces the discharge space 4 and a second layer 9 containing the second phosphor lies between the first layer and the wall of the tube 2. The primary radiation is absorbed essentially completely in the first layer, which also serves to protect the second layer against ion bombardment and vacuum ultraviolet radiation. The intermediate radiation passes into the second layer and is converted there. The thickness of each layer is chosen so that the preceding radiation is substantially absorbed while scattering losses for the output radiation remain low. Coating weights corresponding to thicknesses of about 5 micrometres to 30 micrometres per layer are typical, with median particle sizes in the range from 1 micrometre to 8 micrometres.
+
+FIG. 3 shows a flat radiator in which a discharge space 4 is bounded by a rear plate 10 and a front plate 11 of fused silica. The first phosphor is arranged as a layer 8 on the side of the front plate facing the discharge, and the rear plate carries a reflective layer 12. The second phosphor is arranged as a layer 9 on the outer face of the front plate, where it may be covered by a further transparent plate 13. Because the intermediate radiation in the range from 220 nm to 245 nm is transmitted by high-purity fused silica, it can pass through the front plate to reach the second phosphor. The second phosphor is in this case entirely shielded from the discharge, so that materials having limited plasma stability may be used.
+
+FIG. 4 illustrates the conversion process. Primary radiation 14 from the discharge excites the first phosphor, either by band-to-band excitation of the host lattice followed by energy transfer to the activator or by direct excitation into higher activator states. After relaxation, the first phosphor emits intermediate radiation 15. The second phosphor absorbs this radiation, relaxes to the lowest level of its excited configuration and emits output radiation 16.
+
+As to the first phosphor, Bi3+-activated orthophosphates are particularly suitable. YPO4:Bi and LuPO4:Bi absorb strongly at 172 nm through their host lattices and emit a band having its maximum at about 240 nm. The bismuth content may, for example, be from 0.1 mol% to 5 mol%, based on the rare earth sites, and is preferably from 0.5 mol% to 2 mol%. Pr3+-activated sulphates such as CaSO4:Pr,Na and SrSO4:Pr,Na, in which the sodium ion provides charge compensation, emit in the region from about 220 nm to 245 nm. LaPO4:Pr, having an emission maximum near 225 nm, is a further option. The phosphates are preferred where the first phosphor is in direct contact with the discharge, on account of their chemical and thermal stability.
+
+As to the second phosphor, Pr3+-activated host lattices in which the lowest 4f5d state lies at a suitable energy are preferred. YBO3:Pr emits in the region around 265 nm and is therefore well suited to germicidal applications. Lu2Si2O7:Pr likewise provides emission in the germicidal region. Y2SiO5:Pr emits a broad band extending from about 270 nm into the longer-wavelength part of the UV-B range and is of interest where output towards 300 nm is desired. YAlO3:Pr may also be used. The praseodymium content may, for example, be from 0.2 mol% to 3 mol%. A co-dopant such as an alkali metal ion may be added to improve crystallinity or charge balance. The host lattice and activator concentration should be chosen so that the excitation band of the second phosphor overlaps the emission band of the selected first phosphor as fully as possible.
+
+The phosphors may be prepared by conventional solid-state reaction or by precipitation followed by calcination. To apply a layer, the phosphor powder is suspended in a solution of a binder, such as nitrocellulose in butyl acetate, optionally with a small amount of an inorganic adhesion promoter. The suspension is applied to the substrate by flushing, dipping or spraying, dried and then heated in air to burn out the organic constituents. The vessel is subsequently evacuated, filled with the discharge gas and sealed.
+
+The device may be incorporated in a water disinfection reactor, in which the lamp is surrounded by a quartz sleeve and water flows past it. It may likewise be used in an air treatment unit, a surface sterilisation station, a photochemical reactor or a phototherapy apparatus. In phototherapy, an optical filter may be added to suppress residual radiation below the therapeutically useful range.
+
+EXAMPLES
+
+The following examples illustrate how the invention can be put into practice. They are not intended to limit its scope.
+
+In a first example, YPO4:Bi containing 1 mol% bismuth is prepared by dissolving yttrium oxide and bismuth oxide in nitric acid, adding the solution to an excess of an ammonium hydrogen phosphate solution, and filtering, washing and drying the precipitate. The dried product is calcined in air at about 1100 degrees C for several hours, milled and sieved. YBO3:Pr containing 1 mol% praseodymium is prepared from yttrium oxide, praseodymium oxide and a slight excess of boric acid by firing at about 1000 degrees C to 1100 degrees C in a weakly reducing atmosphere, followed by washing to remove residual borate. The two powders are mixed in a weight ratio of 60:40, suspended in a nitrocellulose binder and applied to the inner surface of the outer tube of a coaxial lamp as shown in FIG. 1. After baking, the lamp is filled with xenon at about 30 kPa and sealed. In operation, the YPO4:Bi converts the 172 nm excimer radiation into radiation around 240 nm, which the YBO3:Pr in turn converts into radiation around 265 nm.
+
+In a second example, a layered coating according to FIG. 2 is produced. A layer of Y2SiO5:Pr is first applied to the tube wall and baked. A layer of YPO4:Bi is then applied on top of it, facing the discharge. This lamp provides an output extending further into the UV-B range and is suited to applications in which wavelengths towards 300 nm are wanted.
+
+In a third example, a flat radiator according to FIG. 3 is assembled with CaSO4:Pr,Na as the first phosphor on the inner face of the front plate and YBO3:Pr as the second phosphor on its outer face, protected by a fused silica cover plate. In this construction only the first phosphor is exposed to the plasma.
+
+The embodiments and examples described above may be modified in various ways without departing from the scope of the claims. Features described in connection with one embodiment may be combined with those of another, and the lamp geometry, gas filling, layer sequence and phosphor proportions may be adapted to the intended application.
+
+CLAIMS
+
+1. A UV emitting device, having at least one first phosphor which absorbs UV radiation of a wavelength shorter than 200 nm and emits UV radiation of a wavelength between 220 nm and 245 nm, and at least one second phosphor which absorbs UV radiation of a wavelength between 220 nm and 245 nm and emits UV radiation of a wavelength between 250 nm and 315 nm.
+
+2. The UV emitting device according to claim 1, wherein the first phosphor is selected from the group consisting of YPO4:Bi, LuPO4:Bi, CaSO4:Pr,Na, SrSO4:Pr,Na, LaPO4:Pr and mixtures thereof.
+
+3. The UV emitting device according to claim 1 or 2, wherein the second phosphor is selected from the group consisting of YBO3:Pr, Y2SiO5:Pr, Lu2Si2O7:Pr, YAlO3:Pr and mixtures thereof.
+
+4. The UV emitting device according to any one of the preceding claims, wherein the device is a discharge lamp comprising a discharge vessel and means for generating a gas discharge emitting primary radiation of a wavelength shorter than 200 nm.
+
+5. The UV emitting device according to claim 4, wherein the discharge lamp is a dielectric barrier discharge lamp.
+
+6. The UV emitting device according to claim 4 or 5, wherein the discharge vessel contains a gas filling comprising xenon.
+
+7. The UV emitting device according to any one of claims 4 to 6, wherein the first phosphor and the second phosphor are mixed in a common layer on a wall of the discharge vessel.
+
+8. The UV emitting device according to claim 7, wherein the weight ratio of the first phosphor to the second phosphor is from 40:60 to 80:20.
+
+9. The UV emitting device according to any one of claims 4 to 6, wherein the first phosphor is arranged in a first layer and the second phosphor is arranged in a second layer, the first layer being located between a discharge space and the second layer.
+
+10. The UV emitting device according to any one of claims 4 to 6, wherein the first phosphor is arranged inside the discharge vessel and the second phosphor is arranged outside the discharge vessel, a wall of the discharge vessel between them being transmissive to radiation of a wavelength between 220 nm and 245 nm.
+
+11. A system for disinfecting or purifying water, air or a surface, comprising a UV emitting device according to any one of the preceding claims.
+
+12. Use of a UV emitting device according to any one of claims 1 to 10 for carrying out a photochemical reaction.

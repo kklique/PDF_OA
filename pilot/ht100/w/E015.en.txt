@@ -1,0 +1,133 @@
+TOOL HEAD ASSEMBLY FOR SOLID STATE ADDITIVE MANUFACTURING AND CORRESPONDING METHOD
+
+TECHNICAL FIELD
+
+The present disclosure relates to solid state additive manufacturing, and more particularly to a tool head assembly for depositing material by frictional stirring, in which a barrier limits lateral extrusion of the material past a shoulder of a tool head. The disclosure also relates to a solid state additive manufacturing apparatus including such a tool head assembly and to a corresponding method.
+
+BACKGROUND ART
+
+Additive manufacturing builds a component by adding material in successive layers. Many metal additive processes melt a powder or wire feedstock with a laser, an electron beam or an electric arc. Melting and resolidification can give rise to porosity, hot cracking, coarse columnar grains, segregation of alloying elements and large residual stresses. Some high strength aluminum alloys, and combinations of dissimilar metals, are particularly difficult to process in this way.
+
+Solid state additive manufacturing avoids bulk melting. In one family of such processes, often referred to as additive friction stir deposition, a feedstock is fed through a passage in a rotating tool head toward a substrate. A shoulder at the lower end of the tool head presses against the feed material. Friction and plastic deformation heat the material to a temperature below its melting point, at which it softens and can flow. The softened material is stirred, bonded to the underlying surface and spread into a layer as the tool head traverses relative to the substrate. The resulting deposit typically has a fine, equiaxed, recrystallized grain structure.
+
+Because the material is pressed downward by the shoulder while remaining unconfined at the sides, part of it tends to flow outward beyond the periphery of the shoulder. This material forms flash or ragged, partially bonded side portions. The side portions are no longer under the forging pressure of the shoulder and are therefore often poorly consolidated. The deposited layer may have an irregular width and a reduced height, and the unconfined flow reduces the pressure that can be developed beneath the shoulder near the edges of the track. Subsequent machining is needed to remove the irregular portions, which wastes feedstock and adds cost. The waste is especially significant for thin walled structures, where the material removed may be comparable in volume to the material retained.
+
+SUMMARY OF THE INVENTION
+
+It is an object of the present disclosure to provide a tool head assembly, and a corresponding method, that constrain the lateral flow of material during solid state additive manufacturing.
+
+According to one aspect, a tool head assembly for a solid state additive manufacturing apparatus includes a tool head having a material passage configured to receive a material. The tool head is configured to deposit the material from the material passage onto a substrate of the apparatus to form at least one layer of the material on the substrate. The tool head includes a shoulder configured to contact the material such that rotation of the tool head frictionally stirs the material. The assembly further includes a barrier configured to extend along a side surface of the at least one layer as the layer is deposited onto the substrate, such that the barrier constrains the material from extruding past an edge of the shoulder.
+
+By placing a boundary next to the side of the layer at the time of deposition, the material that would otherwise escape laterally is retained beneath the shoulder. It can thereby remain under compressive pressure long enough to be consolidated into the layer. A side surface of a more regular shape may be obtained, the usable fraction of the feedstock may be increased, and the amount of finishing work may be reduced.
+
+In some embodiments the barrier is coupled to a support that does not rotate with the tool head, so that the barrier keeps a selected orientation relative to the direction of travel while the tool head spins. In some embodiments two barriers are arranged on opposite sides of the tool head to confine both side surfaces of the layer. The barrier may be a plate, a shoe or a roller. It may be movable in a vertical direction, a lateral direction or both, may be urged toward the layer by a biasing element or an actuator, and may be cooled or heated.
+
+According to another aspect, a method of solid state additive manufacturing includes supplying a material into a material passage of a tool head, rotating the tool head such that a shoulder of the tool head frictionally stirs the material, moving the tool head relative to a substrate to deposit at least one layer of the material, and, while depositing the layer, positioning a barrier along a side surface of the layer to constrain the material from extruding past an edge of the shoulder.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a schematic perspective view of a solid state additive manufacturing apparatus including a tool head assembly according to an embodiment.
+
+FIG. 2 is a schematic cross-sectional view of the tool head assembly of FIG. 1, taken in a plane transverse to the direction of travel.
+
+FIG. 3 is a schematic plan view showing a tool head and a pair of barriers in relation to a deposited layer.
+
+FIG. 4 is a schematic cross-sectional view of an embodiment in which a barrier is movably mounted and biased toward the deposited layer.
+
+FIG. 5 is a schematic cross-sectional view showing deposition of an upper layer on previously deposited layers.
+
+FIG. 6 is a flow chart of a method of solid state additive manufacturing according to an embodiment.
+
+DETAILED DESCRIPTION
+
+Embodiments are described below with reference to the drawings. The same reference numerals denote the same or corresponding elements. The drawings are schematic and are not necessarily to scale. The embodiments illustrate the invention and do not limit the scope defined by the claims.
+
+Overview of the apparatus
+
+Referring to FIG. 1, a solid state additive manufacturing apparatus 100 includes a substrate 102 and a tool head assembly 104 positioned above the substrate 102. The substrate 102 may be a flat build plate, an existing component to be repaired or provided with added features, or a previously deposited structure. The substrate 102 may be clamped to a table of a machine tool, a gantry system or a robotic cell.
+
+The tool head assembly 104 includes a tool head 110 and at least one barrier 112. A drive unit rotates the tool head 110 about a rotation axis that is generally normal to the deposition surface. A motion system produces relative translation between the tool head 110 and the substrate 102. The tool head 110 may move while the substrate 102 is stationary, the substrate 102 may move under a stationary tool head 110, or both may move. A controller coordinates the rotational speed, the traverse speed, the height of the tool head 110 above the substrate 102, and the rate at which material is fed.
+
+Tool head
+
+As shown in FIG. 2, the tool head 110 has a material passage 120 extending through it along the rotation axis. The material passage 120 receives a material to be deposited. The material may be provided as a solid bar of square, rectangular, polygonal or splined cross section, as a wire, as chips or granules, or as a powder. A non-circular bar in a correspondingly shaped passage transmits torque from the tool head 110 to the bar, so that the bar rotates together with the tool head 110. A pusher, a set of feed rollers or a screw advances the material through the passage 120 toward the substrate 102.
+
+The lower end of the tool head 110 forms a shoulder 130 surrounding an outlet of the material passage 120. The shoulder 130 contacts the material emerging from the outlet. Rotation of the tool head 110 produces frictional heating and severe plastic deformation of the material between the shoulder 130 and the underlying surface. The shoulder 130 may be flat, concave or convex, and may carry scrolls, grooves or protrusions that draw material inward toward the axis or that increase stirring at the interface with the underlying layer. The shoulder 130 has an outer periphery defining an edge 136. In a typical arrangement the edge 136 is circular, and the diameter of the shoulder 130 determines the nominal width of the deposited track.
+
+The softened material forms at least one layer 142 on the substrate 102. The layer 142 has an upper surface shaped by the shoulder 130, a lower surface bonded to the substrate 102, and side surfaces 154. The material may be, for example, an aluminum alloy, a magnesium alloy, a copper alloy, a titanium alloy, a steel, a nickel based alloy, or a metal matrix composite containing ceramic or carbon reinforcement. The material of the layer 142 may be the same as or different from that of the substrate 102.
+
+Barrier
+
+The barrier 112 is arranged to extend along a side surface 154 of the layer 142 as the layer 142 is being deposited. The barrier 112 has a confining face directed toward the deposit. The confining face is located at or near the edge 136 of the shoulder 130, so that material flowing radially outward meets the face and is prevented from extruding past the edge 136. The material held against the face is turned back toward the interior of the track and remains subject to the downward pressure of the shoulder 130.
+
+The confining face may be located directly beneath the edge 136, slightly outward of it, or slightly inward of it where the lower end of the shoulder 130 is recessed to accommodate the barrier 112. A small running clearance is preferably provided between the rotating shoulder 130 and the barrier 112. The clearance is chosen so that the two parts do not rub excessively while the softened material, which has considerable flow stress, does not readily penetrate the gap. For aluminum alloys a clearance of about 0.05 mm to 0.5 mm is one suitable range. In the vertical direction, the barrier 112 preferably spans at least the thickness of the layer 142 being deposited, from the underlying surface to the level of the shoulder 130.
+
+The barrier 112 extends along the direction of travel over a length sufficient to cover the region in which the material is being plasticized. It may begin ahead of the rotation axis and end behind the trailing part of the edge 136. A trailing extension supports the side surface 154 while the material is still hot and weak, which helps to preserve its shape. A leading end of the barrier 112 may be chamfered or rounded so that it passes over irregularities on the underlying surface.
+
+The barrier 112 is made of a material that keeps adequate strength and wear resistance at the deposition temperature and that does not readily bond to the deposit. Examples include hot work tool steel, tungsten based alloys, cemented carbide and technical ceramics. The confining face may be polished or coated, for instance with a nitride coating, to reduce adhesion and friction.
+
+Mounting of the barrier
+
+The barrier 112 may be carried by a support that moves in translation with the tool head 110 but does not rotate with it. For example, the support may be a collar mounted on a non-rotating housing of the drive unit through which the tool head 110 extends. The barrier 112 then stays beside the track as the tool head 110 advances. To follow curved or angled paths, the collar may be rotatable about the tool axis by a separate orientation actuator, under control of the controller, so that the barrier 112 remains substantially tangential to the path.
+
+Referring to FIG. 3, two barriers 112 may be provided on opposite sides of the tool head 110. Together with the shoulder 130 and the underlying surface they define a channel that determines the width of the layer 142. The spacing between the two barriers 112 may be adjustable, to accommodate tool heads of different diameters or to set the width of the track. Where only one side of a deposit requires an accurate surface, or where the other side adjoins a previously deposited track, a single barrier 112 may be used.
+
+Movable barrier
+
+FIG. 4 shows an embodiment in which the barrier 112 is movably mounted. The barrier 112 slides vertically in a guide of the support and is urged downward by a spring, a gas cylinder or a servo actuator. Its lower end thereby rides on the substrate 102 or on a lower layer despite variations in flatness, which closes a path by which material could otherwise escape beneath the barrier 112. The barrier 112 may also be movable laterally. A lateral actuator can press the confining face against the side surface 154 with a controlled force, or can hold it at a set position to define the width of the layer. The barrier 112 may be retracted during plunging, during travel between tracks or when crossing an existing feature.
+
+A force sensor on the barrier support or a profile sensor directed at the deposit may provide signals from which the controller adjusts the feed rate or the traverse speed.
+
+Instead of a sliding plate or shoe, the barrier 112 may be a roller having an axis parallel to the rotation axis of the tool head 110, the cylindrical surface of which rolls along the side surface 154. A disc or endless belt moving with the deposit may also be used. Such rolling members reduce relative motion between the barrier and the material.
+
+The barrier 112 may include coolant channels to lower the material temperature at the confining face and discourage adhesion, or a heating element to reduce the temperature gradient across the track.
+
+Building multiple layers
+
+FIG. 5 illustrates deposition of an upper layer on previously deposited layers. After a first layer 142 has been formed, the tool head 110 is raised by approximately one layer thickness and a further layer is deposited. The barrier 112 is raised with the tool head 110 and extends along the side surface of the layer being formed. It may also overlap an upper part of the side surface of the layer below, which gives lateral support to the underlying material while it is reheated and loaded. This support can be of value when building tall thin walls, where lower layers might otherwise bulge. Successive layers can thus be stacked with side surfaces that are substantially aligned.
+
+Method of operation
+
+Referring to FIG. 6, a method of solid state additive manufacturing begins with providing the substrate 102 and positioning the tool head assembly 104 above it at a selected height. The barrier 112 is positioned according to the intended width of the track. The material is supplied into the material passage 120, and the tool head 110 is rotated so that the shoulder 130 frictionally stirs the material. An initial dwell may be used to bring the material and the substrate to a suitable temperature.
+
+The tool head 110 is then moved relative to the substrate 102 while material is fed, so that the layer 142 is deposited. Throughout this step the barrier 112 is held along the side surface 154 and constrains the material from extruding past the edge 136. At the end of the track, feeding is stopped and the tool head 110 is lifted. The barrier 112 may be withdrawn laterally before lifting, to avoid dragging the fresh side surface. These steps are repeated until the desired structure has been built.
+
+Example
+
+In an illustrative setup, an AA6061 bar of square cross section 9.5 mm on a side is fed through a tool head having a shoulder diameter of 38 mm onto an AA6061 plate. The tool head rotates at about 300 revolutions per minute and traverses at about 120 mm per minute, with a layer thickness of about 1.5 mm. Two tool steel barriers are placed at opposite sides of the shoulder with a running clearance of about 0.2 mm and are biased downward against the plate. In such an arrangement the barriers are expected to limit the deposit to a width close to the shoulder diameter and to suppress the flash that would form at the sides without them. These values are given only as a starting point and may be adjusted for the material, the machine and the geometry of the part.
+
+Modifications
+
+Features of the different embodiments may be combined. The confining face may be inclined or profiled to give the layer a chamfered or contoured side.
+
+CLAIMS
+
+1. A tool head assembly for a solid state additive manufacturing apparatus, the tool head assembly comprising: a tool head comprising a material passage configured to receive a material therein, the tool head being configured to deposit the material from the material passage onto a substrate of the solid state additive manufacturing apparatus to form at least one layer of the material on the substrate, the tool head comprising a shoulder configured to contact the material such that rotation of the tool head frictionally stirs the material; and a barrier configured to extend along a side surface of the at least one layer as the at least one layer is deposited onto the substrate such that the barrier is configured to constrain the material from extruding past an edge of the shoulder.
+
+2. The tool head assembly of claim 1, wherein the barrier is mounted on a support configured to translate with the tool head without rotating with the tool head.
+
+3. The tool head assembly of claim 2, wherein the support is rotatable about a rotation axis of the tool head by an orientation actuator to keep the barrier aligned with a deposition path.
+
+4. The tool head assembly of claim 1, comprising two barriers arranged on opposite sides of the tool head to extend along opposite side surfaces of the at least one layer.
+
+5. The tool head assembly of claim 4, wherein a spacing between the two barriers is adjustable.
+
+6. The tool head assembly of claim 1, wherein the barrier is movable in a direction parallel to a rotation axis of the tool head and is biased toward the substrate.
+
+7. The tool head assembly of claim 1, further comprising an actuator configured to move the barrier laterally relative to the side surface.
+
+8. The tool head assembly of claim 1, wherein the barrier extends behind a trailing portion of the edge of the shoulder in a direction of travel of the tool head.
+
+9. The tool head assembly of claim 1, wherein the barrier comprises a roller configured to roll along the side surface.
+
+10. The tool head assembly of claim 1, wherein the barrier comprises a coolant channel or a heating element.
+
+11. The tool head assembly of claim 1, wherein the barrier is spaced from the shoulder by a running clearance.
+
+12. A solid state additive manufacturing apparatus comprising: a substrate; the tool head assembly of claim 1; a drive unit configured to rotate the tool head; and a motion system configured to produce relative movement between the tool head and the substrate.
+
+13. The apparatus of claim 12, further comprising a sensor configured to detect a force on the barrier or a profile of the at least one layer, and a controller configured to adjust at least one of a material feed rate and a traverse speed based on a signal of the sensor.
+
+14. A method of solid state additive manufacturing, the method comprising: supplying a material into a material passage of a tool head; rotating the tool head such that a shoulder of the tool head contacts and frictionally stirs the material; moving the tool head relative to a substrate to deposit the material and form at least one layer on the substrate; and, while the at least one layer is deposited, positioning a barrier along a side surface of the at least one layer to constrain the material from extruding past an edge of the shoulder.
+
+15. The method of claim 14, further comprising raising the tool head and the barrier and depositing a further layer on the at least one layer, wherein the barrier extends along a side surface of the further layer and overlaps a portion of the side surface of the at least one layer.

@@ -1,0 +1,119 @@
+PROCESS FOR PREPARING (7Z)-7-TRICOSENE
+
+TECHNICAL FIELD
+
+The present invention relates to a process for preparing (7Z)-7-tricosene, also known as muscalure, which is the principal component of the sex pheromone of the housefly, Musca domestica. More particularly, it relates to a process in which a (8Z)-8-pentadecenyl organometallic compound is subjected to a coupling reaction with a 1-halooctane compound so that the C23 skeleton is completed while the Z configuration of the double bond is retained.
+
+BACKGROUND ART
+
+(7Z)-7-Tricosene is a long-chain hydrocarbon having 23 carbon atoms and a cis double bond between the 7-position and the 8-position. It is used in baits, traps and attract-and-kill formulations for controlling flies in livestock barns, poultry houses and food processing facilities. Because pheromone-based control is selective and leaves little residue, a supply of the compound that is inexpensive, reproducible and of high isomeric purity is desired.
+
+Several routes to (7Z)-7-tricosene have been reported. One conventional route is the Wittig reaction between nonanal and a tetradecyl triphenylphosphonium halide in the presence of a strong base. This route requires a stoichiometric amount of a phosphine, produces a large amount of triphenylphosphine oxide that is troublesome to separate from a non-polar hydrocarbon, and generally gives the E isomer as a by-product. Since the activity of the pheromone depends strongly on the Z isomer content, the E isomer must be removed, which lowers the yield and raises the cost.
+
+Another route is the alkylation of an alkyne followed by partial hydrogenation over a poisoned palladium catalyst. The use of a strong base, the use of hydrogen gas, and the risk of over-reduction to tricosane or isomerization to the E isomer make this route unattractive for industrial production.
+
+Accordingly, there is a need for a process for preparing (7Z)-7-tricosene that is short, uses readily available reagents, does not produce a hard-to-remove by-product such as a phosphine oxide, does not require hydrogenation of an alkyne, and gives the Z isomer with a high isomeric purity.
+
+SUMMARY OF THE INVENTION
+
+The present inventors have found that (7Z)-7-tricosene can be prepared efficiently, with the Z configuration maintained, by subjecting an organometallic reagent having a (8Z)-8-pentadecenyl group to a coupling reaction with a 1-halooctane. The pentadecenyl chain already carries the double bond with the desired geometry, and the 1-halooctane supplies the remaining eight carbon atoms, so that the carbon skeleton is built in a single bond-forming step. No double bond is formed in the coupling step, so the Z isomer content of the starting material is carried over to the product.
+
+Thus, according to the present invention, there is provided a process for preparing (7Z)-7-tricosene of the following formula (3):
+
+CH3(CH2)5-CH=CH-(CH2)14-CH3 (the double bond being Z),
+
+the process comprising a step of subjecting a nucleophilic reagent, (8Z)-8-pentadecenyl compound of the following general formula (1):
+
+CH3(CH2)5-CH=CH-(CH2)7-M1 (the double bond being Z),
+
+wherein M1 represents Li, MgZ1, CuZ1 or CuLiZ1, wherein Z1 represents a halogen atom or an (8Z)-8-pentadecenyl group, to a coupling reaction with a 1-halooctane compound of the following general formula (2):
+
+X1-(CH2)7-CH3,
+
+wherein X1 represents a halogen atom, to produce (7Z)-7-tricosene (3).
+
+According to the invention, the target compound is obtained in good yield from readily available starting materials, without producing a phosphine oxide, without using hydrogen gas, and with a high Z isomer content. The process is therefore suitable for industrial production of a housefly pheromone.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Drawings are omitted because the invention is sufficiently described by the chemical formulae and the reaction scheme in the following description.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Overall reaction
+
+The process can be represented by the following scheme.
+
+(8Z)-8-pentadecenyl-M1 (1) + X1-(CH2)7CH3 (2) -> (7Z)-7-tricosene (3) + M1-X1
+
+The reaction is a cross-coupling between an sp3 carbon atom of an organometallic nucleophile and an sp3 carbon atom of an alkyl halide. The carbon atom bonded to the metal at the 1-position of the pentadecenyl chain attacks the carbon atom of the 1-halooctane that bears the halogen atom, and a new carbon-carbon bond is formed. The resulting C23 chain has its double bond between the 7-position and the 8-position when counted from the end of the pentadecenyl chain, which corresponds to (7Z)-7-tricosene.
+
+Nucleophilic reagent (1)
+
+In general formula (1), M1 represents Li, MgZ1, CuZ1 or CuLiZ1, wherein Z1 represents a halogen atom or an (8Z)-8-pentadecenyl group.
+
+When M1 is Li, the reagent is (8Z)-8-pentadecenyl lithium. When M1 is MgZ1 and Z1 is a halogen atom, the reagent is a Grignard reagent, that is, (8Z)-8-pentadecenyl magnesium halide; when Z1 is a pentadecenyl group, it is the dialkyl magnesium. When M1 is CuZ1, the reagent is an alkyl copper halide or a dialkyl copper compound. When M1 is CuLiZ1, the reagent is a lithium alkyl halo cuprate or, when Z1 is a pentadecenyl group, a lithium dialkyl cuprate, that is, a Gilman reagent.
+
+The halogen atom represented by Z1 may be chlorine, bromine or iodine. Chlorine or bromine is preferred from the viewpoint of availability and cost, and bromine is more preferred.
+
+Among these reagents, the Grignard reagent in which M1 is MgZ1 and Z1 is a halogen atom is preferred, because it is easily prepared in an ether solvent from the corresponding halide and magnesium and is stable enough to be handled on an industrial scale. It is preferably used together with a copper catalyst, and copper species formed in situ, such as an alkyl copper or an alkyl cuprate, are considered to take part in the coupling.
+
+Preparation of the nucleophilic reagent (1)
+
+The nucleophilic reagent (1) can be prepared from a (8Z)-8-pentadecenyl halide of the following general formula (4):
+
+(8Z)-8-pentadecenyl-X2 (4)
+
+wherein X2 represents a halogen atom, by a method known to the person skilled in the art.
+
+The Grignard reagent is prepared by reacting the halide (4) with magnesium in an ether solvent such as tetrahydrofuran, diethyl ether or 2-methyltetrahydrofuran. The amount of magnesium is generally from 1.0 to 2.0 gram atoms, preferably from 1.05 to 1.5 gram atoms, per mole of the halide (4). An activator such as iodine or 1,2-dibromoethane may be added to initiate the reaction. The temperature is generally from 20 to 70 degrees C, preferably from 30 to 60 degrees C, and the time is generally from 1 to 10 hours. The halide (4) is added dropwise, and the temperature can be controlled by the rate of addition.
+
+The organolithium reagent is prepared by reacting the halide (4) with lithium metal, or by halogen-lithium exchange of the bromide or iodide with t-butyl lithium, in a solvent such as diethyl ether at from -78 to 0 degrees C. The copper-containing reagents are prepared by transmetalation of the organolithium reagent or the Grignard reagent with a copper(I) salt such as copper(I) chloride, bromide, iodide or cyanide in tetrahydrofuran at from -78 to 20 degrees C. A molar ratio of copper salt to organometallic reagent of about 1:1 gives the alkyl copper, and about 1:2 gives the dialkyl cuprate.
+
+The halide (4) can be prepared, for example, from (8Z)-8-pentadecen-1-ol by treatment with thionyl chloride or phosphorus tribromide. Since the Z configuration is already present in the halide (4), the process requires no step that creates the double bond.
+
+1-Halooctane compound (2)
+
+In general formula (2), X1 represents a chlorine, bromine or iodine atom. The compound (2) is a commodity chemical easily obtained from 1-octanol. Examples include 1-chlorooctane, 1-bromooctane and 1-iodooctane. 1-Chlorooctane is preferred from the viewpoint of cost, and 1-bromooctane from the viewpoint of reactivity. The amount of the compound (2) is generally from 0.5 to 2.0 moles, preferably from 0.8 to 1.3 moles, per mole of the reagent (1). If it is too small, unreacted reagent is converted on work-up into (Z)-8-pentadecene, a hydrocarbon of lower value; if it is too large, surplus 1-halooctane remains in the product and must be removed by distillation.
+
+Coupling reaction
+
+When M1 is Li or MgZ1, the coupling reaction is preferably carried out in the presence of a copper catalyst. When M1 is CuZ1 or CuLiZ1, the reaction proceeds without an additional catalyst because copper is already present in the reagent.
+
+Examples of the copper catalyst include copper(I) chloride, bromide and iodide, copper(II) chloride and bromide, copper(I) cyanide, and dilithium tetrachlorocuprate (Li2CuCl4), which is generally used as a solution in tetrahydrofuran. Dilithium tetrachlorocuprate, copper(I) iodide and copper(I) bromide are preferred. The amount of the catalyst is generally from 0.001 to 0.2 mole, preferably from 0.005 to 0.1 mole, per mole of the reagent (1). If the amount is less than 0.001 mole, the reaction becomes slow and by-products such as elimination products may increase. If it is more than 0.2 mole, no further improvement is obtained and removal of copper residue becomes laborious.
+
+The solvent is preferably the same ether solvent in which the reagent was prepared, such as tetrahydrofuran, diethyl ether, 2-methyltetrahydrofuran or cyclopentyl methyl ether. A hydrocarbon such as hexane, heptane or toluene may be used as a co-solvent. Tetrahydrofuran is particularly preferred because it dissolves both the Grignard reagent and the copper catalyst.
+
+For the Grignard reagent with a copper catalyst, the temperature is generally from -20 to 60 degrees C, preferably from 0 to 40 degrees C. For the organolithium reagent and the copper reagents, it is generally from -78 to 25 degrees C. If the temperature is too high, homo-coupling of the reagent and other side reactions may occur, and if it is too low, the reaction is slow. The reaction time is generally from 1 to 24 hours, and the progress can be monitored by gas chromatography.
+
+Isolation and purification
+
+The organic layer is separated, and the aqueous layer is extracted with hexane or toluene. The combined organic layers are washed with water, with aqueous ammonia as needed to remove copper salts, and with brine, and dried over anhydrous sodium sulfate. The solvent is distilled off under reduced pressure, and the residue is purified by distillation under reduced pressure or silica gel column chromatography to give (7Z)-7-tricosene. The Z isomer content of the product is generally at least 95 percent, preferably at least 98 percent, which is sufficient for use as a housefly pheromone.
+
+EXAMPLES
+
+The following examples illustrate the invention and should not be construed as limiting it. Purity and Z isomer content were determined by gas chromatography, and yields are isolated yields.
+
+Example 1: (8Z)-8-pentadecenyl magnesium chloride and 1-bromooctane
+
+Under nitrogen, 13.4 g (0.55 gram atom) of magnesium turnings and 50 g of tetrahydrofuran were placed in a vessel, and a small piece of iodine was added. The mixture was heated to 50 degrees C, and a solution of 122.6 g (0.50 mole) of (8Z)-8-pentadecenyl chloride in 300 g of tetrahydrofuran was added dropwise over 3 hours at 50 to 60 degrees C. The mixture was stirred at 60 degrees C for 2 hours to give a solution of (8Z)-8-pentadecenyl magnesium chloride.
+
+In a separate vessel, 96.5 g (0.50 mole) of 1-bromooctane, 5.0 ml of a 0.1 mole per liter solution of dilithium tetrachlorocuprate in tetrahydrofuran (0.0005 mole) and 100 g of tetrahydrofuran were cooled to 0 degrees C under nitrogen. The Grignard solution was added dropwise over 2 hours at 0 to 10 degrees C, and the mixture was stirred at room temperature for 5 hours. After cooling to 5 degrees C, 200 g of a 10 percent aqueous ammonium chloride solution was added dropwise. The organic layer was separated, the aqueous layer was extracted with 150 g of hexane, and the combined organic layer was washed with water and brine, dried over anhydrous sodium sulfate and concentrated. Distillation under reduced pressure gave 131.3 g of (7Z)-7-tricosene (yield 81 percent) as a colorless oil having a GC purity of 97.5 percent and a Z isomer content of 98.9 percent.
+
+Example 2: (8Z)-8-pentadecenyl magnesium bromide, 1-chlorooctane and copper(I) iodide with N-methylpyrrolidone
+
+In the same manner as in Example 1, (8Z)-8-pentadecenyl magnesium bromide was prepared from 145.0 g (0.50 mole) of (8Z)-8-pentadecenyl bromide and 13.4 g of magnesium in 400 g of tetrahydrofuran. Separately, 74.3 g (0.50 mole) of 1-chlorooctane, 4.8 g (0.025 mole) of copper(I) iodide, 49.6 g (0.50 mole) of N-methylpyrrolidone and 100 g of tetrahydrofuran were cooled to 0 degrees C under nitrogen. The Grignard solution was added dropwise over 3 hours at 0 to 10 degrees C, and the mixture was stirred at 25 degrees C for 8 hours. Work-up as in Example 1, including a wash with 5 percent aqueous ammonia, and distillation gave 126.5 g of (7Z)-7-tricosene (yield 78 percent), having a GC purity of 97.1 percent and a Z isomer content of 98.8 percent.
+
+Example 3: lithium di[(8Z)-8-pentadecenyl]cuprate
+
+Under nitrogen, 29.0 g (0.10 mole) of (8Z)-8-pentadecenyl bromide was dissolved in 100 g of diethyl ether and cooled to -78 degrees C. A 1.6 mole per liter solution of t-butyl lithium in pentane (130 ml, 0.21 mole) was added dropwise, and the mixture was stirred at -78 degrees C for 1 hour and at -20 degrees C for 30 minutes to give (8Z)-8-pentadecenyl lithium. After cooling to -40 degrees C, 9.5 g (0.05 mole) of copper(I) iodide was added in portions, and the mixture was stirred for 1 hour to give lithium di[(8Z)-8-pentadecenyl]cuprate. Then 19.3 g (0.10 mole) of 1-bromooctane was added dropwise at -40 degrees C, and the mixture was allowed to warm to 0 degrees C over 4 hours. After quenching with saturated aqueous ammonium chloride and work-up as in Example 1, purification by silica gel chromatography with hexane gave 25.8 g of (7Z)-7-tricosene (yield 80 percent) having a Z isomer content of 99.0 percent.
+
+The (7Z)-7-tricosene thus obtained can be used as an attractant in a fly bait, a sticky trap or a slow-release dispenser, in an amount of from 0.01 to 1 percent by weight.
+
+Although the invention has been described with reference to preferred embodiments, various modifications and equivalents can be made without departing from the scope of the invention as defined by the claims.
+
+CLAIMS
+
+1. A process for preparing (7Z)-7-tricosene of the following formula (3): CH3(CH2)5-CH=CH-(CH2)14-CH3 (Z), the process comprising a step of subjecting a nucleophilic reagent, (8Z)-8-pentadecenyl compound of the following general formula (1): CH3(CH2)5-CH=CH-(CH2)7-M1 (Z), wherein M1 represents Li, MgZ1, CuZ1 or CuLiZ1, wherein Z1 represents a halogen atom or an (8Z)-8-pentadecenyl group, to a coupling reaction with a 1-halooctane compound of the following general formula (2): X1-(CH2)7CH3, wherein X1 represents a halogen atom, to produce (7Z)-7-tricosene (3).
+
+2. The process according to claim 1, wherein M1 is MgZ1 in which Z1 is a chlorine atom or a bromine atom, and the coupling reaction is carried out in the presence of a copper catalyst selected from dilithium tetrachlorocuprate, copper(I) iodide and copper(I) bromide in an ether solvent.

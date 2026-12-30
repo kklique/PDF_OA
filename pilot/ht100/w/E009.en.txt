@@ -1,0 +1,117 @@
+FLUID SENSING APPARATUS
+
+TECHNICAL FIELD
+
+The present disclosure relates to a fluid sensing apparatus for use in measuring a property of a fluid flowing through a channel, such as a mass flow rate or a volumetric flow rate. The disclosure also relates to a mass flow controller including such a fluid sensing apparatus.
+
+BACKGROUND
+
+The measurement and control of fluid flow is required in many industrial and scientific processes. Examples include the delivery of process gases to semiconductor deposition and etching chambers, the blending of gas mixtures, the supply of reagents to chemical reactors, and the dosing of gases in analytical instruments. A mass flow controller typically combines a flow sensing arrangement with a proportional valve and an electronic control unit, the valve being adjusted until the sensed flow matches a demanded set point.
+
+One common form of flow sensing relies on a flow restriction placed in a main flow channel. A fluid sensor is connected across the restriction by way of two ports, one upstream and one downstream. The pressure difference that develops across the restriction drives a small proportion of the fluid through the sensor, or is measured directly by it, and the sensor output is related to the total flow through the channel.
+
+The relationship between pressure difference and flow rate depends strongly on the flow regime. When the flow is laminar, the pressure drop along a passage is substantially proportional to the volumetric flow rate and to the viscosity of the fluid. When the flow is turbulent, or when inertial effects are significant, for example where the flow separates at an abrupt change of cross section, the pressure drop includes terms that vary approximately with the square of the flow rate and with the fluid density. These contributions make the sensor response non-linear, increase measurement noise, and make it harder to apply a calibration obtained with one gas to another gas.
+
+Known laminar flow elements address this by dividing the flow into many narrow passages, for instance using a bundle of capillary tubes, a stack of etched plates, a porous plug or a tightly fitted insert with a helical or annular gap. Such elements can be effective but may be difficult to manufacture consistently. Small passages are prone to blockage by particles and can trap residual gas, which lengthens purge times. In many designs the pressure ports are also located in open regions of the channel, ahead of and behind the element, where entrance and exit disturbances affect the sensed pressure.
+
+There is therefore a need for a fluid sensing apparatus that provides a stable and predictable pressure signal, that is simple to manufacture and clean, and that can readily be adapted to different flow ranges.
+
+SUMMARY
+
+According to a first aspect, there is provided a fluid sensing apparatus comprising a fluid flow channel having an inlet and an outlet, a flow restriction located between the inlet and the outlet, a first fluid port at a first location of the fluid flow channel upstream of the flow restriction, a second fluid port at a second location of the fluid flow channel downstream of the flow restriction, a fluid sensor in fluid communication with the first fluid port and the second fluid port, and a laminar flow element. The laminar flow element comprises a flow stabilisation rod which extends along the fluid flow channel at least from the first location to the second location, thereby defining a fluid sensing portion of the fluid flow channel between the outer wall of the channel and the outer surface of the rod. The flow restriction comprises a reduction in the hydraulic diameter of the fluid sensing portion. The reduction is caused by a decrease in diameter of the fluid flow channel, by an increase in the diameter of the flow stabilisation rod, or by both.
+
+Because the rod occupies the central region of the channel, the fluid passes through a generally annular space having a hydraulic diameter much smaller than that of the open channel. For a given flow rate, this lowers the Reynolds number and promotes laminar flow. Because the rod is present at both ports as well as at the restriction, the fluid is already conditioned when it reaches the first port and remains conditioned until it has passed the second port. The restriction itself is formed within this conditioned region, so the pressure difference between the ports arises mainly from viscous losses in a well-defined passage.
+
+The arrangement also allows the flow range to be changed simply. A rod with a different diameter profile may be fitted into an otherwise unchanged channel body, so that a single body can serve a family of instruments.
+
+According to a second aspect, there is provided a mass flow controller comprising a fluid sensing apparatus according to the first aspect, a control valve arranged to regulate flow through the fluid flow channel, and a controller arranged to operate the control valve in response to a signal from the fluid sensor.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Embodiments will now be described, by way of example only, with reference to the accompanying drawings, in which:
+
+Figure A is a schematic cross-sectional view of a mass flow controller including a fluid sensing apparatus;
+
+Figure B is an enlarged longitudinal section of the fluid sensing apparatus in which the flow restriction is formed by an enlarged portion of the flow stabilisation rod;
+
+Figure C is a longitudinal section of an alternative fluid sensing apparatus in which the flow restriction is formed by a narrowed portion of the fluid flow channel;
+
+Figure D is a longitudinal section of a further alternative in which both the channel and the rod vary in diameter; and
+
+Figure E is a transverse section through the fluid sensing portion, showing the flow stabilisation rod and its supports.
+
+DETAILED DESCRIPTION
+
+Referring to Figure A, a mass flow controller 100 comprises a body 101 having a supply connection 102 and a delivery connection 103. Within the body are a control valve 110, a fluid sensing apparatus 120 and an electronic control unit 140. Fluid admitted at the supply connection passes through the fluid sensing apparatus and then through the control valve to the delivery connection. In other arrangements the valve is placed upstream of the sensing apparatus. The upstream position of the valve can be preferred where the delivery pressure is stable, while the downstream position shown can be preferred where the supply pressure is well regulated.
+
+The control valve 110 may be a solenoid proportional valve, a piezoelectric valve or a motorised needle valve. The control unit 140 receives a signal from the fluid sensor, converts the signal to a flow value using stored calibration data, compares the flow value with a set point and adjusts the drive signal of the valve to reduce the difference. A proportional-integral control law is suitable, optionally with a feed-forward term based on the set point so that the valve moves quickly towards its expected opening.
+
+The fluid sensing apparatus 120 has a fluid flow channel 121 bounded by an outer wall 122 and extending from an inlet 123 to an outlet 124. The channel may be a bore formed directly in the body 101, or the inner surface of a sleeve inserted into the body. A circular bore is convenient because it can be drilled and reamed to close tolerance, but other cross sections may be used.
+
+A flow restriction 125 is located between the inlet and the outlet. A first fluid port 132 opens into the channel at a first location 131 upstream of the restriction, and a second fluid port 134 opens into the channel at a second location 133 downstream of the restriction. A fluid sensor 130 is in fluid communication with both ports through respective tappings. The ports are preferably small holes drilled perpendicular to the outer wall, with their edges deburred so that they do not disturb the passing flow.
+
+The fluid sensor 130 may be a thermal flow sensor, for example a micro-machined sensor having a heater between two temperature sensing elements arranged in a bypass passage. In such a sensor, the pressure difference between the ports drives a small bypass flow which carries heat from the upstream element towards the downstream element, and the resulting temperature difference indicates the bypass flow. Alternatively, the sensor may be a differential pressure transducer, such as a diaphragm device with capacitive or piezoresistive readout, in which case there is essentially no net flow through the ports in the steady state. In either case, the signal is representative of the flow through the channel. Where mass flow is to be derived from differential pressure, the control unit may also receive signals from an absolute pressure sensor and a temperature sensor so that density and viscosity can be taken into account.
+
+A laminar flow element 150 is arranged in the channel. In the illustrated embodiments it comprises a flow stabilisation rod 151 which lies substantially on the longitudinal axis of the channel and extends at least from the first location 131 to the second location 133. Preferably the rod extends beyond both locations, for example by a length of at least several times the radial gap, so that the velocity profile has settled before the first port and is not disturbed near the second port by the end of the rod. The ends of the rod may be rounded, conical or otherwise tapered to reduce separation and recirculation.
+
+The space between the outer wall 122 and the outer surface 153 of the rod defines a fluid sensing portion 126 of the channel. For a concentric circular rod in a circular bore, the hydraulic diameter of this portion is equal to the bore diameter minus the rod diameter, that is, twice the radial gap. The Reynolds number is proportional to the product of density, mean velocity and hydraulic diameter divided by viscosity. In an annular passage, for a given mass flow, the Reynolds number depends on the sum of the bore and rod diameters and so is reduced compared with an open bore of the same flow area. The dimensions are preferably selected so that the Reynolds number in the sensing portion, including the restriction, remains below about two thousand over the intended flow range, and more preferably below about one thousand.
+
+In the embodiment of Figure B, the bore has a constant diameter and the rod has a first section 154 of smaller diameter at the first location, an enlarged section 155 between the ports, and a further section 156 of smaller diameter at the second location. The enlarged section narrows the annular gap and forms the flow restriction 125. Transitions 157 between the sections are preferably gradual, for example conical surfaces with a small half angle, so that the flow remains attached to the rod. The length and diameter of the enlarged section set the magnitude of the pressure drop. Since the laminar pressure drop through a narrow annulus varies approximately with the inverse cube of the gap, a modest change in rod diameter gives a large change in flow range.
+
+This embodiment is convenient in that all of the range-determining features are on a turned part that is easy to machine and inspect. The bore can be identical for all ranges, and a different range is obtained by exchanging the rod and repeating the calibration.
+
+In the embodiment of Figure C, the rod has a constant diameter and the outer wall 122 has a reduced-diameter region 128 between the first and second locations. The region may be formed by stepping the bore during machining or by pressing a ring or sleeve into the bore. A constant diameter rod is inexpensive and can be cut from precision ground stock. Its axial position is also not critical, since shifting it along the axis does not alter the geometry between the ports.
+
+In the embodiment of Figure D, the diameter of the bore decreases while the diameter of the rod increases over the same axial region. The required reduction in gap is shared between the two parts, so that each change of diameter is smaller and the transitions can be shorter for a given surface angle. The mean diameter of the annulus can be kept nearly constant through the restriction, which limits acceleration of the fluid to that required by the reduced flow area.
+
+In a further variant, the restriction is adjustable. The rod has a tapered section which cooperates with a tapered section of the outer wall, and an adjusting screw moves the rod axially to vary the gap between them. This allows the pressure drop at a reference flow to be trimmed during manufacture, compensating for machining tolerances. After trimming, the rod is locked in position.
+
+Referring to Figure E, the rod 151 is held concentrically by supports 160. The supports may be thin radial fins, a perforated disc or a spider with three or more arms. They are preferably located outside the region between the first and second ports so that their wakes do not affect the sensed pressure difference. In one arrangement, an upstream support is integral with the rod and has an outer ring clamped between the body and an inlet fitting, while the downstream end of the rod is located by fins that slide within the bore to accommodate differential thermal expansion. In another arrangement, the rod is cantilevered from the inlet end only, which further reduces the number of obstructions.
+
+Concentricity is desirable because the flow through an eccentric annulus is higher than through a concentric one with the same nominal gap. A small repeatable eccentricity is absorbed by calibration, but movement of the rod in service would not be. The supports are therefore arranged to hold the rod firmly against vibration and pressure transients. In some embodiments the rod is deliberately rested against one side of the bore, giving a fully eccentric but highly repeatable passage.
+
+The laminar flow element may include additional features upstream of the rod, such as a mesh screen or a sintered disc, to even out the velocity distribution where the supply connection introduces a bend or an abrupt expansion. A particle filter may also be provided.
+
+The body, outer wall and rod may be formed from stainless steel, which is suitable for many gases. For corrosive media, a nickel alloy or a fluoropolymer lining may be used, and surfaces may be electropolished to reduce adsorption and ease purging. Using similar materials for the rod and body keeps the change of gap with temperature small. The open annular passage has no blind cavities, and the rod can be withdrawn for inspection and cleaning.
+
+Examples
+
+The following dimensions are given purely to illustrate the design approach. In a first example, the bore has a diameter of 6 mm. The rod has a diameter of 5.0 mm at the ports, giving a radial gap of 0.5 mm and a hydraulic diameter of 1.0 mm. An enlarged section 20 mm long has a diameter of 5.6 mm, giving a gap of 0.2 mm and a hydraulic diameter of 0.4 mm. The ports are spaced 30 mm apart and the transitions have a half angle of about ten degrees. For nitrogen near ambient conditions at a few hundred standard cubic centimetres per minute, the calculated Reynolds number is well within the laminar range and the pressure drop is dominated by the enlarged section.
+
+In a second example, intended for higher flow, the same bore is fitted with a rod having an enlarged section of 5.3 mm diameter. The gap at the restriction is then 0.35 mm, and for the same pressure difference the flow is roughly five times that of the first example, subject to the increasing contribution of inertial losses at the transitions.
+
+Calibration may be performed by passing known flows of a reference gas through the apparatus, recording the sensor signal at several points and storing a fitted curve or look-up table in the control unit. Because the pressure drop is principally viscous, conversion to other gases can be based largely on their viscosities, with density and thermal property corrections applied according to the type of sensor used.
+
+Although the description refers chiefly to gases, the apparatus may also be used with liquids, with the dimensions chosen to suit their higher viscosity. The fluid sensing apparatus may be used on its own as a flow meter, without a control valve. Features described in relation to one embodiment may be combined with those of another, and modifications may be made without departing from the scope defined by the claims.
+
+CLAIMS
+
+1. A fluid sensing apparatus comprising: a fluid flow channel having an inlet and an outlet; a flow restriction located between the inlet and the outlet; a first fluid port at a first location of the fluid flow channel upstream of the flow restriction; a second fluid port at a second location of the fluid flow channel downstream of the flow restriction; a fluid sensor in fluid communication with the first fluid port and second fluid port; and a laminar flow element, wherein the laminar flow element comprises a flow stabilisation rod which extends along the fluid flow channel at least from the first location to the second location to define a fluid sensing portion of the fluid flow channel between the outer wall of the fluid flow channel and the outer surface of the flow stabilisation rod, and wherein the flow restriction comprises a reduction in the hydraulic diameter of the fluid sensing portion of the fluid flow channel which is caused by a decrease in diameter of the fluid flow channel, or by an increase in the diameter of the flow stabilisation rod, or by both a decrease in diameter of the fluid flow channel and an increase in the diameter of the flow stabilisation rod.
+
+2. A fluid sensing apparatus according to claim 1, wherein the flow stabilisation rod extends upstream of the first location and downstream of the second location.
+
+3. A fluid sensing apparatus according to claim 1 or claim 2, wherein the flow stabilisation rod is arranged substantially concentrically within the fluid flow channel such that the fluid sensing portion is annular.
+
+4. A fluid sensing apparatus according to any preceding claim, wherein the fluid flow channel has a substantially constant diameter between the first and second locations and the flow stabilisation rod has an enlarged diameter section between the first and second locations.
+
+5. A fluid sensing apparatus according to any one of claims 1 to 3, wherein the flow stabilisation rod has a substantially constant diameter between the first and second locations and the fluid flow channel has a reduced diameter region between the first and second locations.
+
+6. A fluid sensing apparatus according to any one of claims 1 to 3, wherein the fluid flow channel decreases in diameter and the flow stabilisation rod increases in diameter between the first and second locations.
+
+7. A fluid sensing apparatus according to any preceding claim, wherein the reduction in hydraulic diameter is formed with gradual transitions.
+
+8. A fluid sensing apparatus according to claim 7, wherein the gradual transitions comprise conical surfaces.
+
+9. A fluid sensing apparatus according to any preceding claim, wherein at least one end of the flow stabilisation rod is tapered or rounded.
+
+10. A fluid sensing apparatus according to any preceding claim, wherein the flow stabilisation rod is held in the fluid flow channel by one or more supports located outside the region between the first and second locations.
+
+11. A fluid sensing apparatus according to any preceding claim, wherein the flow stabilisation rod is removable from the fluid flow channel.
+
+12. A fluid sensing apparatus according to any preceding claim, wherein the axial position of the flow stabilisation rod is adjustable to vary the flow restriction.
+
+13. A fluid sensing apparatus according to any preceding claim, wherein the fluid sensor is a thermal flow sensor.
+
+14. A fluid sensing apparatus according to any one of claims 1 to 12, wherein the fluid sensor is a differential pressure sensor.
+
+15. A mass flow controller comprising a fluid sensing apparatus according to any preceding claim, a control valve arranged to regulate flow through the fluid flow channel, and a control unit arranged to operate the control valve in response to a signal from the fluid sensor.
