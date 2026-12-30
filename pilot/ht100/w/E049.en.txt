@@ -1,0 +1,126 @@
+PRODUCTS, USES AND METHODS
+
+TECHNICAL FIELD
+
+The invention relates to the production and use of Cas-encoding sequences and vectors comprising them. More particularly, the invention relates to nucleic acid vectors that encode a Type I Cas3 nuclease-helicase together with the Cascade protein complex, to delivery vehicles carrying such vectors, to host cells containing them, and to uses and methods for producing Cas-encoding sequences and CRISPR-Cas components in bacterial or archaeal cells. The invention finds application in microbiology, in the control and modification of bacterial populations, in antimicrobial therapy, in biotechnology and in genome engineering.
+
+BACKGROUND ART
+
+Clustered regularly interspaced short palindromic repeats (CRISPR) and their associated cas genes form an adaptive immune system found in many bacteria and in most archaea. A CRISPR array comprises short repeat sequences separated by spacer sequences, many of which are derived from the genomes of mobile genetic elements such as bacteriophages and plasmids. The array is transcribed and processed into CRISPR RNAs (crRNAs), each of which contains a spacer sequence that can direct a Cas protein or protein complex to a complementary target nucleic acid, referred to as a protospacer. Recognition of the target leads to its cleavage and destruction.
+
+In a Type I system, the crRNA is bound by a multi-protein complex known as Cascade (CRISPR-associated complex for antiviral defence). The composition of Cascade varies between the Type I subtypes, but it commonly includes a large subunit, a small subunit, a backbone protein that forms a helical filament along the crRNA, and a Cas5 and a Cas6 protein. In the well-studied Type I-E system of Escherichia coli the Cascade complex comprises the proteins Cse1, Cse2, Cas7, Cas5 and Cas6e, which are sometimes termed CasA, CasB, CasC, CasD and CasE. Cascade surveys DNA for a short protospacer adjacent motif (PAM) and, where the PAM is present and the crRNA spacer is complementary to the adjacent sequence, forms an R-loop. R-loop formation changes the conformation of Cascade and recruits the Cas3 protein.
+
+Cas3 is the signature protein of Type I systems. It is a single-stranded DNA nuclease, comprising an HD-type nuclease domain, fused in many systems to a superfamily 2 helicase domain. Once recruited to the R-loop, Cas3 nicks the displaced strand of the target and then, using the energy of ATP hydrolysis, translocates along the DNA in a 3' to 5' direction while degrading it. The result is processive degradation of long stretches of DNA, often many kilobases in length, at and beyond the site of Cascade binding. This is in contrast to the Cas9 and Cas12 nucleases, which produce a double-strand break at a defined position and which leave the surrounding DNA largely intact.
+
+SUMMARY OF THE INVENTION
+
+The invention is based on the finding that the genes encoding Cas3 and the proteins of the Cascade complex of a Type I CRISPR-Cas system can be assembled on a single nucleic acid vector under the control of promoters carried by that vector, such that on introduction of the vector into a host cell the encoded proteins are produced in the cell and can form a functional Type I effector system. The vector can be delivered to bacterial or archaeal cells by a variety of delivery vehicles, and permits production of Cas-encoding sequences and their protein products in cells that do not have a functional endogenous Type I system or in which the endogenous system is inactive.
+
+In a first aspect, the invention provides a nucleic acid vector for introduction into a host cell, the vector comprising a first nucleotide sequence encoding a Type I Cas3 and a second nucleotide sequence encoding one or more Cascade proteins, wherein the first and second sequences are under the control of one or more promoters comprised by the vector for expression of the proteins in the cell.
+
+The first and second sequences may be under the control of a single promoter, for example as an operon, or may be under the control of separate promoters. The promoter or promoters may be constitutive or inducible, and may be selected as functional in a bacterial cell, or in an archaeal cell, as the host cell requires. The Cas3 and Cascade proteins may be of the same Type I subtype, for example Type I-E, Type I-F, Type I-C, Type I-B or Type I-A, or may be derived from different subtypes provided that they are compatible. The coding sequences may be codon-optimised for the host cell.
+
+In a further aspect, the invention provides a delivery vehicle comprising the vector of the first aspect. The delivery vehicle may be a bacteriophage particle, a phage-derived particle, a phagemid particle, a conjugative plasmid in a donor cell, a nanoparticle, a liposome or another vehicle suitable for introducing nucleic acid into a bacterial or archaeal cell.
+
+In a further aspect, the invention provides a host cell comprising the vector. The host cell may be a bacterial cell or an archaeal cell. The host cell may be a cell that is to be killed or modified by the system, or it may be a production cell used for the production of the vector, of the Cas3 and Cascade proteins, or of delivery vehicles carrying the vector.
+
+In a further aspect, the invention provides a method of producing a Cas3 and one or more Cascade proteins in a bacterial or archaeal cell, the method comprising introducing the vector into the cell and maintaining the cell under conditions in which the sequences are expressed.
+
+In a further aspect, the invention provides a method of killing or inhibiting the growth of a bacterial or archaeal cell, or of modifying its genome, the method comprising introducing into the cell a vector as described herein, wherein the vector encodes or the cell contains a crRNA that targets a sequence in the cell.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Figure 1 is a schematic representation of an exemplary vector of the invention, showing a first nucleotide sequence encoding Cas3 and a second nucleotide sequence encoding five Cascade proteins, each under the control of a promoter, together with a CRISPR array, an origin of replication and a selectable marker.
+
+Figure 3 is a schematic representation of a delivery vehicle in the form of a phage particle carrying a vector of the invention into a target bacterial cell, and of the production of the Cas3 and Cascade proteins in the cell.
+
+Figure 4 is a graph showing the reduction in the number of colony forming units of a bacterial culture after exposure to a delivery vehicle carrying a vector of the invention, compared with a control vehicle lacking the Cas3 coding sequence.
+
+DETAILED DESCRIPTION
+
+The term "Cas" refers to a CRISPR-associated protein, and "Cas-encoding sequence" refers to a nucleotide sequence that codes for such a protein. The term "Cascade" refers to a multi-subunit ribonucleoprotein complex of a Type I CRISPR-Cas system that binds a crRNA and recognises a target sequence complementary to a spacer of the crRNA. "Cascade proteins" are the protein subunits of that complex. The term "Type I Cas3" refers to the Cas3 protein of a Type I system, including Cas3 proteins in which the helicase and nuclease domains are present as a single polypeptide, and Cas3 proteins in which they are present as separate polypeptides, such as Cas3' and Cas3''. Variants and fragments of natural Cas3 and Cascade proteins that retain the function of the natural protein are included.
+
+The vector
+
+The vector of the invention is a nucleic acid molecule capable of being introduced into a host cell and of directing the expression of the encoded proteins in that cell. The vector may be a DNA molecule, and may be circular or linear, single-stranded or double-stranded. The vector may be a plasmid, a phagemid, a cosmid, a transposon, an artificial chromosome, a viral or phage genome or a derivative or fragment of such a genome. The vector may be capable of replicating autonomously in the host cell, or it may integrate into the host chromosome, or it may be unable to replicate and provide only transient expression.
+
+The vector comprises a first nucleotide sequence encoding a Type I Cas3. The Cas3 may be derived from any Type I subtype. Examples include the Cas3 of the Type I-E system of Escherichia coli, the Cas3 of the Type I-F system of Pseudomonas aeruginosa and of Yersinia pseudotuberculosis, the Cas3 of the Type I-C system of Bacillus halodurans and Neisseria lactamica, the Cas3 of the Type I-B system of Clostridium and Haloarcula species and the Cas3 of the Type I-A system of Sulfolobus species. In the Type I-E system the Cas3 is a single polypeptide with an N-terminal HD nuclease domain and a C-terminal helicase domain. In some other Type I systems, including Type I-A and some Type I-B and Type I-F systems, the nuclease and helicase activities are provided by separate polypeptides, and in the case of such systems the first nucleotide sequence may encode both polypeptides. In some Type I-F systems Cas2 is fused to Cas3. Such fusion proteins fall within the term Type I Cas3 as used herein.
+
+The vector further comprises a second nucleotide sequence encoding one or more Cascade proteins. In embodiments, the second nucleotide sequence encodes sufficient Cascade proteins that, together with a crRNA, a functional Cascade complex can be formed in the host cell. For a Type I-E system, these proteins are Cse1 (CasA), Cse2 (CasB), Cas7 (CasC), Cas5 (CasD) and Cas6e (CasE). For a Type I-F system, they are Csy1, Csy2, Csy3 and Cas6f (Csy4). For a Type I-C system, they are Cas8c, Cas7 and Cas5d. The stoichiometry of the Cascade complex is characteristically uneven; for example, the E. coli Cascade complex contains one copy each of Cse1 and Cas5, two copies of Cse2, six copies of Cas7 and one copy of Cas6e. The vector may therefore be designed so that the promoter, the ribosome binding sites and the gene order give an expression level for each protein that supports assembly of the complex. In some embodiments, the vector encodes fewer than all of the Cascade proteins, for example where the host cell already provides the remaining proteins, or where a hybrid complex is to be formed with proteins encoded by a second vector.
+
+The first and second sequences are under the control of one or more promoters comprised by the vector. A promoter may be a nucleotide sequence that is recognised by the RNA polymerase of the host cell and that initiates transcription of the sequence under its control. The first sequence and the second sequence may be under the control of the same promoter, in which case they may be transcribed as a polycistronic mRNA, each coding sequence preceded by a ribosome binding site. Alternatively the first sequence may be under the control of a first promoter and the second sequence under the control of a second promoter, which may be the same as or different from the first. Where the second sequence encodes several Cascade proteins, each may be under the control of its own promoter or the proteins may be encoded in an operon. The use of separate promoters permits independent regulation, for example by placing the Cas3 sequence under the control of a tightly regulated inducible promoter, so that Cas3 is not produced until Cascade has accumulated and is loaded with crRNA.
+
+Guide sequences and CRISPR arrays
+
+In many embodiments the vector also comprises a third nucleotide sequence encoding a crRNA, or a CRISPR array from which one or more crRNAs are produced. The array comprises at least one spacer flanked by repeat sequences recognised by the Cas6 protein of the Cascade complex used, and may comprise a plurality of spacers that are the same or different. A plurality of different spacers can target a plurality of sites in the host genome, or a plurality of different strains or species, which reduces the likelihood of escape by mutation of the target. The spacer is typically 30 to 35 nucleotides in length for a Type I-E system and 32 to 34 nucleotides in length for a Type I-F system, although other lengths may be used. The spacer is chosen to be complementary to a target sequence that is adjacent to a PAM recognised by the Cascade complex. For Type I-E systems the PAM is commonly 5'-AAG-3', 5'-ATG-3', 5'-AGG-3' or 5'-GAG-3' immediately 5' of the protospacer on the target strand, and for Type I-F systems the PAM is commonly 5'-GG-3'.
+
+The CRISPR array may be under the control of its own promoter. Alternatively, the array may be transcribed from the same promoter as the Cas sequences. In other embodiments no spacer is present on the vector, and the user adds a spacer to a cloning site in the vector, for example a pair of restriction sites or a pair of sites flanking a counter-selectable marker, to obtain a vector of the desired specificity. A library of vectors with different spacers may be produced and used for screening.
+
+The target sequence may be a sequence essential for viability of the cell, such as a gene encoding a ribosomal protein, a DNA gyrase or a cell wall biosynthetic enzyme. The target sequence may also be a gene conferring antibiotic resistance, a virulence factor, a toxin gene or a gene conferring another phenotype that it is desired to eliminate. Where the target is on a plasmid, the plasmid is lost. Where the target is chromosomal, the processive activity of Cas3 leads to degradation of the chromosome, with the effect that the cell is killed or that a large deletion is produced in the surviving cell if the cell is able to repair the damage.
+
+The vector may be introduced into the host cell by any of a number of methods known in the art. These include transformation, electroporation, conjugation and transduction. In embodiments, the vector is comprised by a delivery vehicle. The delivery vehicle may be a phage particle in which the vector, or a part of it, is packaged in a phage capsid. The phage may be a temperate phage or a lytic phage, or it may be a phage lacking some of the genes needed for replication and propagated in a helper strain. The phage may be, for example, a lambda phage, an M13 filamentous phage, a P1 phage, a T4 phage or a phage specific for another species. The vector may be a phagemid carrying a phage packaging signal, with packaging provided by a helper phage or by a packaging cell, so that the particle is able to introduce the vector into a target cell but cannot replicate within it. The use of phage capsids to deliver the vector provides specificity for the target species, as phages recognise surface receptors that are characteristic of particular species or strains.
+
+The delivery vehicle may comprise targeting moieties, for example receptor binding proteins, antibodies or antibody fragments or other ligands, that increase affinity for the target cell.
+
+The host cell may be a bacterial cell or an archaeal cell. Examples of bacterial cells include cells of the genera Escherichia, Salmonella, Shigella, Klebsiella, Pseudomonas, Acinetobacter, Vibrio, Yersinia, Staphylococcus, Streptococcus, Enterococcus, Clostridium, Clostridioides, Bacillus, Listeria, Mycobacterium, Helicobacter, Campylobacter, Neisseria and Haemophilus. In certain embodiments the cell is a cell of a pathogenic strain, a multidrug resistant strain or a strain of an environmental or industrial organism that is to be controlled. Examples of archaeal cells include cells of the genera Sulfolobus, Haloferax, Methanococcus, Pyrococcus and Thermococcus.
+
+Methods
+
+In a method of producing Cas-encoding sequences or Cas proteins, a vector as described is introduced into a bacterial or archaeal cell, and the cell is cultured under conditions permitting expression. The proteins may be recovered from the cell by lysis and purified by standard techniques, for example using affinity tags. The complex may be purified as an assembled Cascade complex loaded with crRNA.
+
+In a method of killing a bacterial or archaeal cell, the vector is introduced into the cell, the proteins are expressed, a Cascade complex loaded with crRNA is formed, and the complex binds to a target sequence adjacent to a PAM. The Cas3 is recruited, and degrades the DNA. Because Cas3 translocates and degrades DNA processively, a single targeting event may be sufficient to cause extensive damage to the chromosome, and the effect is typically lethal. The killing may be bactericidal, and the method may be used to reduce the number of cells of a given species or strain in a mixed population. The method may be applied in vitro, ex vivo, in vivo or in the environment.
+
+In a method of treating or preventing infection in a subject, an effective amount of the delivery vehicle, formulated as a pharmaceutical composition, is administered to the subject. The subject may be a human or a non-human animal. The composition may be administered orally, topically, by inhalation, by injection or by another route. The composition may comprise a pharmaceutically acceptable carrier, diluent, excipient or adjuvant. It may be co-administered with an antibiotic, and the method may be used to re-sensitise resistant bacteria to the antibiotic by targeting a gene conferring resistance.
+
+EXAMPLES
+
+Example 1: Construction of a vector encoding Cas3 and Cascade
+
+A vector was constructed on a plasmid backbone comprising a medium copy number origin of replication and a kanamycin resistance marker. The cas3 gene of the E. coli Type I-E system was amplified by PCR from genomic DNA, and the genes cse1, cse2, cas7, cas5 and cas6e were amplified as a contiguous fragment. The fragments were cloned using restriction enzyme-based assembly, so that the cas3 gene was under the control of a first, arabinose-inducible promoter and the five Cascade genes were under the control of a second, constitutive promoter. A CRISPR array comprising two repeats and one spacer was placed under the control of a third promoter, and the spacer was designed to be complementary to a sequence in the lacZ gene adjacent to a 5'-AAG-3' PAM. A control vector was identical except that the cas3 gene was omitted. The sequences of the constructs were verified by sequencing.
+
+Example 2: Expression of Cas3 and Cascade proteins in a bacterial cell
+
+The vector of Example 1 was introduced into an E. coli strain lacking its own cas genes, by electroporation, and transformants were selected on kanamycin in the absence of arabinose. Cultures were grown to mid-exponential phase and arabinose was then added to a final concentration of 0.2 percent. Samples were taken before induction and at intervals up to four hours after induction. Production of Cas3 and Cascade proteins was examined by western blot, using antibodies against an epitope tag fused to Cas3 and to Cas7. Cas3 was detected only after induction, whereas Cas7 was detected at similar levels before and after induction. Cascade complex was purified from the cells by affinity chromatography and was shown by gel electrophoresis and by electron microscopy to contain the five subunits and the crRNA in the expected stoichiometry.
+
+Example 3: Killing of bacterial cells by the vector
+
+Cells of E. coli carrying a chromosomal target adjacent to a 5'-AAG-3' PAM, and cells in which the target had been mutated, were transformed with the vector of Example 1 or the control vector. After transformation, cells were plated on kanamycin plates with and without arabinose. In the presence of arabinose, the number of transformants obtained with the vector of Example 1 was reduced by more than three orders of magnitude relative to the control vector lacking cas3 when the target was present, whereas no reduction was seen where the target was mutated. In the absence of arabinose the vector of Example 1 gave a similar number of transformants as the control, showing that the inducible promoter provides tight control of Cas3. This demonstrates that the vector produces a functional Type I system in the cell and that the killing depends on both the presence of the target and expression of Cas3.
+
+Example 4: Delivery by phage particles
+
+The vector of Example 1 was modified to include a phage packaging signal and an origin of replication, and was packaged into phage particles using a helper phage lacking its own packaging signal. The particles were purified by caesium chloride gradient centrifugation and the titre was determined. A culture of target E. coli cells in exponential phase was infected with the particles at a multiplicity of infection of 10, with the cas3 gene expressed from a constitutive promoter in this experiment. After 60 minutes, the culture was diluted and plated. Colony forming units were reduced by approximately 99.9 percent compared with a culture treated with particles carrying a vector lacking cas3, and no significant reduction was seen in a culture of cells of a non-target strain. The results show that the vector delivered by a phage particle was capable of selectively killing the target cells.
+
+All publications mentioned in this specification are incorporated herein by reference. Modifications and variations of the described aspects and embodiments of the invention will be apparent to those skilled in the art without departing from the scope of the invention. Although the invention has been described in connection with specific preferred embodiments, it should be understood that the invention as claimed should not be unduly limited to such specific embodiments.
+
+CLAIMS
+
+1. A nucleic acid vector for introduction into a host cell, the vector comprising a first nucleotide sequence encoding a Type I Cas3 and a second nucleotide sequence encoding one or more Cascade proteins, wherein the first and second sequences are under the control of one or more promoters comprised by the vector for expression of the proteins in the cell.
+
+2. The vector of claim 1, wherein the second nucleotide sequence encodes all of the Cascade proteins required to form a functional Cascade complex.
+
+3. The vector of claim 1 or 2, wherein the Cas3 and the Cascade proteins are of a Type I-E, Type I-F, Type I-C, Type I-B or Type I-A system.
+
+4. The vector of any preceding claim, further comprising a third nucleotide sequence encoding a CRISPR array or a crRNA comprising a spacer sequence complementary to a target sequence in the host cell.
+
+5. The vector of claim 4, wherein the target sequence is a chromosomal sequence, a plasmid sequence, an antibiotic resistance gene, a virulence gene or a sequence essential for viability of the host cell.
+
+6. The vector of any preceding claim, wherein the first sequence is under the control of a first promoter and the second sequence is under the control of a second promoter.
+
+7. The vector of claim 6, wherein the first promoter is an inducible promoter.
+
+8. The vector of any one of claims 1 to 5, wherein the first and second sequences are under the control of a single promoter and are arranged as an operon.
+
+9. The vector of any preceding claim, wherein the vector is a plasmid, a phagemid or a phage genome.
+
+10. The vector of any preceding claim, wherein the host cell is a bacterial cell or an archaeal cell.
+
+11. A delivery vehicle comprising the vector of any preceding claim, wherein the delivery vehicle is selected from a bacteriophage particle, a phagemid particle, a conjugative plasmid in a donor cell, a liposome and a nanoparticle.
+
+12. A host cell comprising the vector of any one of claims 1 to 10.
+
+13. A method of producing a Cas3 and one or more Cascade proteins in a bacterial or archaeal cell, the method comprising introducing the vector of any one of claims 1 to 10 into the cell and culturing the cell under conditions in which the first and second sequences are expressed.
+
+14. A method of killing or inhibiting the growth of a bacterial or archaeal cell, or of modifying the genome of the cell, the method comprising introducing into the cell the vector of claim 4 or 5 or the delivery vehicle of claim 11.
+
+15. A pharmaceutical composition comprising the delivery vehicle of claim 11 and a pharmaceutically acceptable carrier, for use in treating or preventing a bacterial infection.
+

@@ -1,0 +1,121 @@
+METHOD FOR TREATMENT MEDICAL DEVICES MADE FROM NICKEL - TITANIUM (NITI) ALLOYS
+
+TECHNICAL FIELD
+
+The present invention relates to the surface modification of medical devices made from nickel-titanium (NiTi) alloys. In particular, it relates to a gaseous plasma treatment in which a device is first exposed to reactive particles generated in hydrogen and subsequently exposed to neutral oxygen atoms together with those hydrogen particles, so that a titanium oxide film essentially free of nickel is formed on the surface. The invention is applicable to implantable and interventional devices that come into contact with blood or tissue, such as vascular stents, stent grafts, occluders, vena cava filters, heart valve frames, guide wires, retrieval baskets, orthodontic wires and orthopaedic staples.
+
+BACKGROUND ART
+
+NiTi alloys having a near-equiatomic composition are widely used in medicine because of their shape memory effect and superelasticity. A self-expanding stent made from such an alloy can be compressed into a delivery catheter and recovers its programmed shape once released in a vessel. The mechanical behaviour of the material is also favourable in comparison with stainless steel or cobalt-chromium alloys, since its apparent elastic response is closer to that of biological tissue.
+
+The main drawback of NiTi alloys is their high content of nickel, typically about half of the atoms. Nickel is a known sensitiser, and nickel ions released into the surrounding tissue or blood may cause allergic reactions, inflammation and cytotoxic effects. Under ambient conditions the alloy is covered by a thin native oxide layer, which consists predominantly of titanium oxide but usually also contains nickel oxide and metallic nickel. The native layer is non-uniform in thickness and composition, it often carries organic contamination and residues from drawing, laser cutting and heat setting, and it may crack when the device is crimped and deployed.
+
+Devices implanted in the bloodstream are further exposed to the risk of thrombosis. When blood contacts a foreign surface, plasma proteins adsorb on it, platelets adhere, change their shape, spread and release mediators that recruit further platelets. Patients receiving stents therefore commonly require prolonged antiplatelet therapy, which carries a risk of bleeding.
+
+Several methods have been proposed for modifying the surface of NiTi alloys. Mechanical polishing is difficult to apply to the fine struts of a stent. Electropolishing and chemical passivation in acids improve the smoothness and corrosion resistance, but involve hazardous liquids, can leave residues and may still leave nickel in the outermost layer. Thermal oxidation in air or oxygen at elevated temperature produces thicker oxides, but temperatures of several hundred degrees can alter the phase transformation temperatures of the alloy and thereby its functional behaviour, and can lead to nickel enrichment near the surface. Coatings of polymers, carbon or noble metals act as barriers, but may delaminate during the large deformations to which superelastic devices are subjected. Treatment in oxygen plasma alone often oxidises both metals, or acts on a surface still covered by the inhomogeneous native layer, so that the result depends strongly on the initial state of the sample.
+
+There is therefore a need for a dry, reproducible method which removes the native oxide of a NiTi device and replaces it with an oxide film consisting solely of titanium oxide, without damaging the bulk properties of the alloy, and which at the same time provides a surface morphology favourable for contact with blood.
+
+SUMMARY OF THE INVENTION
+
+It is an object of the present invention to provide a method for treating a medical device made from a NiTi alloy which results in a biocompatible titanium oxide surface layer and prevents nickel from being present in the top surface layer.
+
+It is a further object to enable nanostructuring of the surface, the size and density of the nanostructures being adjustable through the treatment conditions.
+
+According to the invention, the device is mounted into a reaction chamber, and the chamber is evacuated to a pressure below atmospheric pressure, preferably in a range between about 0.1 Pa and about 1 Pa. Hydrogen gas is then leaked into the chamber during continuous pumping, so that the pressure in the chamber is between 1 and 100 000 Pa, preferably between 10 and 1000 Pa. An electrical discharge is established in the hydrogen, and the device is reacted with the gaseous particles created upon excitation of the hydrogen molecules until the native oxide is eliminated. Neutral oxygen atoms are then introduced into the chamber, and the device reacts simultaneously with these atoms and with the particles created in hydrogen until a titanium oxide film is established on its surface. Finally, the discharge is turned off, the gas inlets are closed and the chamber is vented with essentially dry air.
+
+The sequence is significant. The first stage strips the native oxide together with contaminants, so that oxidation starts from a well-defined metallic surface irrespective of the history of the device. In the second stage, oxygen is supplied while the reducing hydrogen environment is maintained. Titanium has a very high affinity for oxygen and its oxide is not readily reduced under these conditions, whereas nickel oxide is thermodynamically much less stable and is readily reduced by atomic hydrogen. Titanium oxide therefore grows selectively, while nickel is not retained as an oxide at the surface and becomes buried beneath the growing film.
+
+The resulting devices have improved biocompatibility. Platelets do not readily attach to and activate on the treated surfaces, and the thrombus formation rate is reduced in comparison with extensively used untreated NiTi alloys.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+Fig. 1 is a schematic representation of an apparatus suitable for carrying out the method of the invention.
+
+Fig. 2 is a flow diagram showing the successive steps of the method.
+
+Fig. 3 is a schematic cross-section of the surface region of a NiTi device before treatment, after the hydrogen stage and after the combined hydrogen and oxygen stage.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Referring to Fig. 1, the apparatus comprises a reaction chamber 1, preferably made of a material with a low coefficient for heterogeneous surface recombination of atoms, such as borosilicate glass or quartz. A vacuum pump 2 is connected to the chamber through a valve 3. Hydrogen is supplied from a source 4 through a first leak valve 5. A second inlet is provided for oxygen, comprising an oxygen source 6, a second leak valve 7 and a source of neutral oxygen atoms 8. A generator 9 coupled to a coil or electrodes 10 establishes the discharge in the chamber. The device 11 to be treated rests on a holder 12. A vacuum gauge 13 monitors the pressure, and a venting valve 14 is connected to a supply of dry air.
+
+The device 11 may be made from any NiTi alloy used for medical purposes, for example an alloy containing from about 54 to about 57 percent by weight of nickel, the balance being essentially titanium. Ternary alloys containing minor additions of elements such as copper, chromium or niobium may also be treated. The device may be a finished product, for example a laser-cut or braided stent which has already been heat set, or a semi-finished product such as a wire, tube or sheet. Before mounting, the device is preferably degreased in an organic solvent such as isopropanol, rinsed in deionised water and dried. Such pre-cleaning is not essential, since residual organic contaminants are largely removed in the hydrogen stage, but it shortens that stage.
+
+The holder is preferably designed so that the contact area with the device is small. A stent may, for instance, be threaded loosely over a thin glass or ceramic rod, or suspended on fine supports, so that both the outer and the inner surfaces of the struts are accessible to gaseous particles. Where only the metallic device is placed in the chamber without electrical connection, it assumes a floating potential, and ions arrive at its surface with a low kinetic energy. Sputtering of the material is then negligible and the modification is essentially chemical.
+
+Evacuation and hydrogen admission
+
+After mounting, the chamber is closed and evacuated, preferably to between about 0.1 Pa and about 1 Pa. This removes most of the air and water vapour, and can be achieved with an ordinary two-stage rotary or dry scroll pump. Hydrogen is then leaked in while pumping continues. The continuous flow carries away the volatile reaction products, in particular water vapour and light hydrocarbons, which would otherwise accumulate and re-oxidise or re-contaminate the surface. The working pressure lies between 1 and 100 000 Pa. The range from 10 to 1000 Pa is preferred, since a high density of hydrogen atoms can there be obtained at moderate power.
+
+Hydrogen stage
+
+The discharge may be a radiofrequency discharge, inductively or capacitively coupled, a microwave discharge, a direct current glow discharge, a pulsed discharge or a dielectric barrier discharge, the last being suitable towards the upper end of the pressure range. An inductively coupled radiofrequency discharge at an industrial frequency such as 13.56 MHz or 27.12 MHz is particularly convenient. The electrodes can be placed outside the dielectric chamber, so that no electrode material is sputtered onto the device.
+
+In the discharge, hydrogen molecules are excited, dissociated and ionised, yielding neutral hydrogen atoms, excited molecules, and ions such as H+, H2+ and H3+. The neutral atoms are by far the most numerous of the chemically reactive species. They reduce the oxides of the native layer, the released oxygen leaving the surface as water, and convert carbonaceous deposits into volatile hydrocarbons. The stage is continued until the native oxide is eliminated. The required time depends on the discharge power, the pressure, the size of the chamber and the total surface area of the load, and typically ranges from a few seconds to some tens of minutes.
+
+The end point may be monitored by optical emission spectroscopy. While oxide is being reduced, emission from OH radicals near 309 nm and from oxygen-containing species is observed, and its decay to a steady low level indicates that the removal is substantially complete. Alternatively, the time may be established in preliminary experiments by analysing witness samples with a surface-sensitive technique.
+
+The device is warmed by the recombination of atoms and the neutralisation of ions on its surface. The temperature is preferably kept below about 500 degrees Celsius, more preferably below about 300 degrees Celsius, so that the shape memory properties are retained. Since thin struts and wires have a small heat capacity and can heat rapidly, the power may be limited or the discharge may be operated in pulses.
+
+Oxidation stage
+
+When the native oxide has been removed, neutral oxygen atoms are introduced while the hydrogen discharge remains on. In one embodiment, molecular oxygen is passed through a separate discharge source, for example a microwave or radiofrequency source connected to the chamber by a narrow glass tube, and the atoms produced there flow into the chamber. In another embodiment, a controlled amount of oxygen is leaked directly into the hydrogen discharge, where the molecules are dissociated by electron impact. In either case the atoms are neutral and arrive with thermal energy, so that they react with the outermost atoms without being implanted into the material.
+
+The proportion of oxygen to hydrogen is chosen so that titanium is oxidised while nickel is kept in the reduced state. As a guide, the oxygen flow may be from about 0.5 to about 20 percent of the hydrogen flow. Oxygen may be admitted gradually, so that the first monolayers of oxide form under strongly reducing conditions. Once a continuous titanium oxide film covers the surface, further growth proceeds by diffusion through the film, and titanium, having the stronger affinity for oxygen, is preferentially drawn to the oxide. The film thickness may be from a few nanometres to about one hundred nanometres or more, depending on the duration and the temperature. Films in the range from about 5 to about 50 nm are preferred for devices subjected to large strains.
+
+Termination
+
+The discharge is then turned off, the gas inlets are closed, and the chamber is vented with essentially dry air. Dry air avoids the adsorption of large amounts of water on the freshly formed, highly reactive surface while the device cools, and prevents condensation in the chamber. The valve to the pump is closed before venting. Where the hydrogen pressure is high, the chamber is preferably first evacuated or flushed with an inert gas before air is admitted, for safety reasons. The treated device may then be packaged and sterilised by a conventional method.
+
+Surface nanostructuring
+
+The combined action of reduction and oxidation causes a rearrangement of atoms at the surface, and features with lateral dimensions in the nanometre range develop. Their form depends on the treatment conditions. Short treatments at low temperature tend to give a fine granular morphology, whereas longer treatments, higher atom fluxes and higher temperatures tend to give larger grains or elongated protrusions. The typical lateral size may range from about 10 nm to about 500 nm. The morphology can be examined by scanning electron microscopy or atomic force microscopy, and the conditions can be selected accordingly for the intended application.
+
+EXAMPLES
+
+The following examples illustrate preferred embodiments and do not limit the scope of the invention.
+
+Example 1
+
+Discs of a NiTi alloy containing about 55.8 percent by weight of nickel were ground, polished, cleaned ultrasonically in ethanol and in deionised water, and dried. The samples were placed in a cylindrical borosilicate glass chamber, which was evacuated to about 0.5 Pa. Hydrogen was leaked in under continuous pumping to a pressure of 75 Pa. An inductively coupled radiofrequency discharge at 13.56 MHz with a generator power of 500 W was ignited and maintained for 60 s. Oxygen was then admitted at a flow corresponding to about 5 percent of the hydrogen flow, and the combined treatment was continued for 90 s. The discharge was switched off, the gas valves were closed and the chamber was vented with dry air.
+
+Analysis of the treated samples by X-ray photoelectron spectroscopy is used to verify the composition of the top layer. For a sample treated according to the invention, the titanium 2p spectrum shows the doublet characteristic of Ti4+ in titanium dioxide, and nickel is not detected in the top surface layer within the sensitivity of the method. An untreated reference sample, by contrast, shows nickel signals together with titanium oxide and adventitious carbon.
+
+Example 2
+
+A self-expanding laser-cut NiTi stent was threaded loosely on a quartz rod and treated in the apparatus of Example 1. The hydrogen pressure was 100 Pa, and the discharge was operated in pulses in order to limit the temperature of the struts. After removal of the native oxide, as judged from the decay of the OH emission, neutral oxygen atoms were supplied from a separate microwave source while the hydrogen discharge was maintained. After venting, the stent could be crimped and released in the usual manner, and its inner and outer surfaces carried a titanium oxide film.
+
+Example 3
+
+Platelet interaction was assessed in vitro by incubating treated and untreated discs with fresh human blood or platelet-rich plasma from healthy donors at 37 degrees Celsius. After incubation the samples were gently rinsed, fixed, dehydrated and examined by scanning electron microscopy. On untreated NiTi, numerous platelets adhered, many of them spread with pseudopodia and forming aggregates, which indicates activation. On samples treated according to the invention, considerably fewer platelets were present, and those observed largely retained a rounded, discoid shape characteristic of the non-activated state. The reduced adhesion and activation correspond to a lower rate of thrombus formation than on the untreated alloy.
+
+The method uses no liquid chemicals, consumes only small quantities of gas, and can treat many devices in one batch. Because the reactive particles are gaseous and penetrate into openings and between struts, complex three-dimensional shapes can be treated. Numerous modifications of the embodiments described above will be apparent to a person skilled in the art without departing from the scope of the claims.
+
+CLAIMS
+
+1. Method for treatment a medical device made from a NiTi alloy, such as stent or the like, comprising:
+• mounting said device made from NiTi alloys into a reaction chamber;
+• evacuating said reaction chamber to achieve pressure below atmospheric pressure, preferably in a range between about 0.1 Pa to about 1 Pa;
+• leaking hydrogen gas into said reaction chamber during continuous pumping of said reaction chamber so that the pressure in the said reaction chamber is between 1 and 100 000 Pa, preferably between 10 and 1000 Pa;
+• establishing an electrical discharge in the said reaction chamber filled with said hydrogen;
+• reacting said device made from NiTi alloys with gaseous particles created in hydrogen upon excitation of said hydrogen molecules by said electrical discharge until the native oxide is eliminated;
+• introducing neutral oxygen atoms into said reaction chamber;
+• simultaneously reacting said device made from NiTi alloys with said neutral oxygen atoms in said reaction chamber and with gaseous particles created in hydrogen upon excitation of said hydrogen by said electrical discharge until a titanium oxide film is established on the surface of said device made from NiTi alloys; and
+• turning off said electrical discharge in said treatment chamber, closing inlet of said gases and venting said treatment chamber with essentially dry air.
+
+2. Method according to claim 1, wherein said electrical discharge is a radiofrequency discharge or a microwave discharge.
+
+3. Method according to claim 1 or 2, wherein the neutral oxygen atoms are produced in a separate discharge source supplied with oxygen and connected to said reaction chamber.
+
+4. Method according to claim 1 or 2, wherein the neutral oxygen atoms are produced by leaking molecular oxygen into said electrical discharge in hydrogen.
+
+5. Method according to any preceding claim, wherein the elimination of the native oxide is monitored by optical emission spectroscopy, and the neutral oxygen atoms are introduced after emission from OH radicals has decayed.
+
+6. Method according to any preceding claim, wherein the temperature of said device is kept below 500 degrees Celsius during the treatment.
+
+7. Method according to any preceding claim, wherein the duration and conditions of the simultaneous reaction are selected to produce nanostructures on the surface of said titanium oxide film.
+
+8. Medical device made from a NiTi alloy, treated by the method according to any preceding claim, having a surface layer of titanium oxide in which nickel is not present in the top surface layer.
+
+9. Medical device according to claim 8, wherein the device is a vascular stent.
