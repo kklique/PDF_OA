@@ -1,0 +1,108 @@
+PROCESS FOR PRODUCING DIESEL FUEL FROM A BIORENEWABLE FEED
+
+TECHNICAL FIELD
+
+The technical field relates to the production of diesel boiling range hydrocarbons from biorenewable feedstocks, and more particularly to a hydrotreating process in which a biorenewable feed is first treated in a guard bed reactor and then deoxygenated at a higher temperature.
+
+BACKGROUND
+
+Demand for transportation fuels derived from renewable sources has increased as refiners and governments seek to reduce reliance on petroleum and to lower the net carbon emissions associated with fuel combustion. Vegetable oils, animal fats, used cooking oils, greases and algal oils are attractive raw materials for this purpose. These materials consist largely of triglycerides and free fatty acids having aliphatic chains that typically contain from about 8 to about 24 carbon atoms, a range that corresponds well with the carbon numbers of jet fuel and diesel fuel.
+
+An alternative is catalytic hydroprocessing, in which oxygen is removed with hydrogen to yield paraffinic diesel. Hydroprocessing biorenewable feeds presents difficulties that are less pronounced with petroleum feeds. Many fats and oils carry metals and metalloids, such as sodium, potassium, calcium, magnesium, iron and phosphorus, frequently in the form of phospholipids and soaps. These contaminants deposit on the hydrotreating catalyst, block pores, cover active sites and form crusts that raise the pressure drop across the reactor. The feeds also contain olefinic bonds, and the unsaturated chains can polymerize when heated, particularly in the absence of sufficient dissolved hydrogen. The resulting gums and polymers foul heat exchanger surfaces and fired heater tubes and can plug the top of a catalyst bed. Free fatty acids can further contribute to corrosion of heated equipment. Consequently, run lengths may be short, and the unit may have to be shut down to clean equipment or to replace catalyst.
+
+There is therefore a need for a process that conditions a biorenewable feedstock before it is exposed to the high temperatures required for deoxygenation, so that fouling of heating equipment and deactivation of the main hydrotreating catalyst are reduced.
+
+SUMMARY
+
+A process is provided for hydrotreating a biorenewable feedstock. The process comprises contacting a biorenewable feed stream in a guard bed reactor in the presence of hydrogen to saturate olefins and remove metals to produce a contacted feed stream. The contacted feed stream is heated in a charge heater. The contacted feed stream is then hydrotreated in the presence of hydrogen and a hydrotreating catalyst to deoxygenate the contacted feed stream and to provide a hydrotreated stream.
+
+In an embodiment, the contacted feed stream is heated in the charge heater to a temperature higher than the temperature in the guard bed reactor. Because the guard bed reactor operates at a comparatively mild temperature, a substantial portion of the reactive olefinic bonds can be saturated and a substantial portion of the metals can be captured before the feed reaches the hot surfaces of the charge heater. The charge heater therefore receives a stabilized feed that has a reduced tendency to polymerize and to deposit solids, and the main hydrotreating catalyst receives a feed that carries a reduced burden of poisons.
+
+The process may further comprise separating the hydrotreated stream into a vapor stream and a liquid hydrocarbon stream, recycling a portion of the liquid hydrocarbon stream as a diluent for the biorenewable feed stream, isomerizing the liquid hydrocarbon stream to improve cold flow properties, and fractionating the product to recover a diesel stream.
+
+BRIEF DESCRIPTION OF THE DRAWING
+
+The various embodiments will hereinafter be described in conjunction with the FIGURE, which is a schematic process flow diagram of a process and apparatus for producing diesel fuel from a biorenewable feedstock. The FIGURE omits pumps, valves, instrumentation and other items that are not needed for an understanding of the process and that are well within the knowledge of a person skilled in the art.
+
+DETAILED DESCRIPTION
+
+The following detailed description is merely exemplary in nature and is not intended to limit the claimed process or its uses. There is no intention to be bound by any theory presented in the background or in this description.
+
+Definitions
+
+The term "biorenewable feedstock" means a feedstock of biological origin other than petroleum crude oil. The term "predominant" means greater than 50 percent by weight. The term "diesel boiling range" means hydrocarbons boiling from about 132 degrees C to about 399 degrees C as determined by a standard distillation method such as ASTM D2887. As used herein, the term "hydrotreating" refers to a process in which hydrogen is contacted with a hydrocarbonaceous material in the presence of a catalyst that is primarily active for the removal of heteroatoms, such as oxygen, sulfur and nitrogen, and for the saturation of unsaturated bonds.
+
+Feedstock
+
+The biorenewable feedstock may comprise any of a variety of fats and oils. Examples include canola oil, corn oil, soy oil, rapeseed oil, soybean oil, colza oil, tall oil, sunflower oil, hempseed oil, olive oil, linseed oil, coconut oil, castor oil, peanut oil, palm oil, mustard oil, cottonseed oil, jatropha oil, camelina oil, carinata oil, inedible tallow, yellow grease, brown grease, lard, fish oil, sewage sludge oil, algal oil and mixtures of these. A typical feed may contain from about 1 to about 500 wppm of total metals and phosphorus. The feedstock may be pretreated, for example by degumming, water washing, bleaching or ion exchange, to remove part of the contaminants before it is introduced into the process. Such pretreatment is optional, and the guard bed reactor can accommodate residual contaminants that remain after pretreatment or that are present in an untreated feed.
+
+Guard Bed Reactor
+
+With reference to the FIGURE, a biorenewable feed stream in line 10 is delivered from a feed surge drum by a charge pump. The feed stream may be combined with a diluent stream in line 12 to form a combined feed stream in line 14. A guard bed hydrogen stream in line 16 is added, and the mixture is passed to a guard bed reactor 20. Before entering the guard bed reactor, the combined feed stream may be warmed by indirect heat exchange with a hot process stream, such as the effluent of a hydrotreating reactor, to reach a desired inlet temperature.
+
+The diluent stream may comprise a recycled portion of the hydrotreated liquid product. The diluent serves as a heat sink that moderates the temperature rise caused by the exothermic saturation and deoxygenation reactions, and it increases the quantity of hydrogen dissolved in the liquid phase per unit of reactive feed. The volume ratio of diluent to fresh feed may range from about 0.5:1 to about 8:1, and suitably from about 1:1 to about 5:1.
+
+In the guard bed reactor 20, the feed stream contacts a guard bed material in the presence of hydrogen under conditions that saturate olefins and remove metals. The guard bed reactor may be operated at a temperature from about 150 degrees C to about 300 degrees C, and preferably from about 180 degrees C to about 260 degrees C. The pressure may range from about 1.4 MPa (gauge) to about 13.8 MPa (gauge), and preferably from about 2.8 MPa (gauge) to about 6.9 MPa (gauge). The liquid hourly space velocity of fresh feed may be from about 0.5 to about 10 per hour. The hydrogen rate may be from about 50 to about 1000 normal cubic meters per cubic meter of fresh feed.
+
+The guard bed reactor may contain one or more beds of material. Suitable materials include a base metal catalyst comprising nickel, cobalt, molybdenum or a combination thereof supported on a porous refractory oxide such as alumina, silica or silica-alumina. A catalyst comprising nickel and molybdenum on gamma alumina with a large pore diameter and a high pore volume is particularly suitable, because the large pores accommodate deposited metals and phosphorus. The guard bed may also include graded layers of high void fraction inert shapes and of low activity demetallation material located upstream of the more active catalyst, so that particulates and contaminants are distributed through the bed and do not accumulate as a crust at its top. The catalyst may be presulfided before use, and a sulfur compound such as dimethyl disulfide may be added to the feed or the hydrogen to maintain the metals in the sulfided state.
+
+Within the guard bed reactor, a majority of the olefinic bonds of the fatty acid chains are preferably saturated. For example, at least about 50 percent, and preferably at least about 90 percent, of the olefins in the fresh feed may be saturated. At least about 50 percent, and preferably at least about 90 percent, of the metals may be removed. Some deoxygenation may occur in the guard bed reactor, but the severity is preferably selected so that the greater part of the deoxygenation takes place downstream. Limiting the extent of deoxygenation in the guard bed reactor limits the heat released there.
+
+The process may employ two or more guard bed reactors arranged in a lead and lag configuration or in parallel. When the pressure drop across one vessel rises or its capacity for metals is exhausted, that vessel can be isolated and reloaded with fresh material while the other remains in service. The main hydrotreating reactor thereby continues to operate without interruption.
+
+Charge Heater
+
+A contacted feed stream is withdrawn from the guard bed reactor 20 in line 22. The contacted feed stream is heated in a charge heater 30 to provide a heated contacted feed stream in line 32. The charge heater may be a fired heater, although an electric heater or a heat exchanger supplied with a high temperature heat transfer medium may also be used. The contacted feed stream is heated to a temperature that is higher than the temperature in the guard bed reactor, for example higher than the outlet temperature of the guard bed reactor. The outlet temperature of the charge heater may be from about 250 degrees C to about 400 degrees C, and preferably from about 280 degrees C to about 360 degrees C. The difference between the charge heater outlet temperature and the guard bed reactor outlet temperature may be from about 10 degrees C to about 150 degrees C.
+
+Hydrotreating Reactor
+
+The heated contacted feed stream in line 32 is passed to a hydrotreating reactor 40 together with a hydrotreating hydrogen stream in line 34. In the hydrotreating reactor, the contacted feed stream is deoxygenated in the presence of a hydrotreating catalyst. Oxygen is removed by hydrodeoxygenation, which produces water and retains all of the carbon atoms of the fatty acid chain, and by decarboxylation and decarbonylation, which produce carbon dioxide or carbon monoxide and a hydrocarbon having one carbon atom fewer than the fatty acid chain. The glycerol backbone of the triglycerides is largely converted to propane. Sulfur and nitrogen compounds are converted to hydrogen sulfide and ammonia, respectively, and remaining olefins are saturated.
+
+The hydrotreating catalyst may comprise at least one Group VIII metal, preferably nickel or cobalt, and at least one Group VIB metal, preferably molybdenum or tungsten, on a high surface area support such as gamma alumina. The Group VIII metal may be present in an amount from about 1 to about 10 percent by weight, and the Group VIB metal in an amount from about 2 to about 25 percent by weight. Noble metal catalysts comprising platinum or palladium may also be employed. More than one type of catalyst may be loaded in the same reactor.
+
+The hydrotreating reactor may operate at a temperature from about 250 degrees C to about 430 degrees C, a pressure from about 1.4 MPa (gauge) to about 13.8 MPa (gauge), a liquid hourly space velocity from about 0.5 to about 5 per hour, and a hydrogen rate from about 200 to about 2000 normal cubic meters per cubic meter of fresh feed. The reactor may contain a plurality of catalyst beds, with quench hydrogen or cooled recycle liquid introduced between beds to control the temperature rise. At least about 90 percent, and preferably at least about 99 percent, of the oxygen in the contacted feed stream is removed.
+
+Separation, Isomerization and Fractionation
+
+A hydrotreated stream is withdrawn from the hydrotreating reactor in line 42, cooled, and passed to a separator 50. The separator may be a hot separator operating at a temperature from about 150 degrees C to about 340 degrees C and at a pressure slightly below that of the hydrotreating reactor. A vapor stream comprising hydrogen, water, carbon oxides, propane, hydrogen sulfide and ammonia is removed in line 52. A liquid hydrocarbon stream is removed in line 54. A portion of the liquid hydrocarbon stream may be recycled in line 12 as the diluent. Gas from line 52 may be treated to remove carbon dioxide and hydrogen sulfide and recycled, with makeup hydrogen added to replace the hydrogen consumed.
+
+The remaining portion of the liquid hydrocarbon stream, which is rich in normal paraffins, may have a high pour point and cloud point. It may therefore be passed in line 56 with hydrogen to an isomerization reactor 60 containing a bifunctional catalyst, such as platinum or palladium on a support comprising a molecular sieve like SAPO-11 or a zeolite, at a temperature from about 260 degrees C to about 400 degrees C. Branching of the paraffins lowers the cloud point. An isomerized effluent in line 62 is passed to a fractionation section 70, which may include a stripper column and a product fractionation column. A light ends stream is taken in line 72, a naphtha stream in line 74, and a diesel stream in line 76. A jet fuel boiling range stream may additionally be recovered.
+
+The diesel stream may have a cetane number of at least about 70, an oxygen content below the detection limit of conventional analysis, a sulfur content of less than about 10 wppm and a cloud point that can be adjusted by selecting the isomerization severity. It may be used as a fuel by itself or blended with petroleum derived diesel.
+
+EXAMPLES
+
+The following examples are prophetic and illustrate expected operation of particular embodiments. They do not limit the scope of the claims.
+
+In a first example, a degummed soybean oil containing about 25 wppm of combined sodium, calcium, magnesium and phosphorus and having an iodine value of about 130 is blended with recycled hydrotreated liquid at a volume ratio of diluent to fresh feed of about 3:1. The blend and hydrogen are fed to a guard bed reactor containing a sulfided nickel molybdenum on alumina catalyst at an inlet temperature of about 200 degrees C, a pressure of about 4.8 MPa (gauge) and a fresh feed space velocity of about 2 per hour. It is expected that more than 90 percent of the olefins are saturated and more than 90 percent of the metals are removed. The contacted feed stream is heated in a charge heater to about 310 degrees C and is passed with additional hydrogen over a sulfided nickel molybdenum hydrotreating catalyst. Substantially complete deoxygenation is expected, with a liquid product consisting predominantly of normal paraffins having 15 to 18 carbon atoms.
+
+In a second example, a mixture of used cooking oil and tallow containing about 80 wppm of metals and phosphorus is processed in two guard bed reactors in a lead and lag arrangement, with the lead vessel operated at about 230 degrees C. The contacted feed stream is heated to about 330 degrees C before hydrotreating. It is expected that the rate of pressure drop increase across the charge heater and the hydrotreating reactor is substantially lower than that observed when the same feed is heated directly to hydrotreating temperature without first passing through a guard bed. The hydrotreated liquid is isomerized and fractionated to recover a diesel stream suitable for blending.
+
+SPECIFIC EMBODIMENTS
+
+While the following is described in conjunction with specific embodiments, it will be understood that the description is intended to illustrate and not to limit the scope of the foregoing description and the appended claims. Features described for one embodiment may be combined with features of another. All temperatures are set forth in degrees Celsius, and all parts and percentages are by weight unless otherwise indicated.
+
+CLAIMS
+
+1. A process for hydrotreating a biorenewable feedstock, the process comprising:
+contacting a biorenewable feed stream in a guard bed reactor in the presence of hydrogen to saturate olefins and remove metals to produce a contacted feed stream;
+heating said contacted feed stream in a charge heater; and
+hydrotreating said contacted feed stream in the presence of hydrogen and a hydrotreating catalyst to deoxygenate said contacted feed stream to provide a hydrotreated stream.
+
+2. The process of claim 1, wherein said contacted feed stream is heated in said charge heater to a temperature higher than a temperature in said guard bed reactor.
+
+3. The process of claim 1, wherein said guard bed reactor is operated at a temperature from about 150 degrees C to about 300 degrees C.
+
+4. The process of claim 1, wherein said charge heater heats said contacted feed stream to a temperature from about 280 degrees C to about 360 degrees C.
+
+5. The process of claim 1, wherein at least about 90 percent of olefins in said biorenewable feed stream are saturated in said guard bed reactor.
+
+6. The process of claim 1, wherein said guard bed reactor contains a catalyst comprising nickel and molybdenum on an alumina support.
+
+7. The process of claim 1, further comprising separating said hydrotreated stream into a vapor stream and a liquid hydrocarbon stream.
+
+8. The process of claim 7, further comprising recycling a portion of said liquid hydrocarbon stream to be combined with said biorenewable feed stream upstream of said guard bed reactor.
+
+9. The process of claim 7, further comprising isomerizing at least a portion of said liquid hydrocarbon stream in the presence of hydrogen and an isomerization catalyst to provide an isomerized stream.
+
+10. The process of claim 9, further comprising fractionating said isomerized stream to recover a diesel stream.

@@ -1,0 +1,147 @@
+ELECTROLYTE COMPOSITION, SECONDARY CELL, AND METHOD FOR MANUFACTURING ELECTROLYTE SHEET
+
+TECHNICAL FIELD
+
+The present disclosure relates to an electrolyte composition, to a secondary cell that includes an electrolyte layer formed from the electrolyte composition, and to a method for manufacturing an electrolyte sheet.
+
+BACKGROUND ART
+
+Secondary cells such as lithium ion cells are widely used as power sources for portable electronic devices, electric vehicles and stationary power storage systems. A conventional secondary cell includes a positive electrode, a negative electrode, a porous separator disposed between the electrodes, and a liquid electrolytic solution that fills the pores of the separator and of the electrodes. The electrolytic solution generally contains a flammable organic solvent. Leakage of the solution, or a rise in the internal temperature of the cell, can therefore become a safety concern.
+
+To address this concern, electrolytes in the form of a layer or sheet have been studied. In one approach, a polymer is combined with an electrolyte salt and a solvent so that the liquid is retained in a polymer matrix. In another approach, particles of an inorganic oxide are added to give the layer mechanical strength and to keep the positive and negative electrodes apart. A self-supporting sheet of this kind can take the place of both the separator and much of the free liquid, and it can simplify the assembly of a cell, for example a cell having a bipolar stacked structure.
+
+Such a sheet is nevertheless subject to competing requirements. A polymer that holds the solvent well tends to swell, and the swollen sheet may be soft, tacky and difficult to handle. A highly crystalline polymer gives a strong sheet but may hold the solvent poorly, so that liquid oozes from the sheet during storage and ion conduction becomes uneven. Blending several polymers of different kinds to balance these properties can lead to phase separation during drying. There is thus a need for an electrolyte composition from which an electrolyte layer can be formed that combines handling strength, retention of the liquid component and good ion conduction.
+
+SUMMARY OF THE INVENTION
+
+Technical Problem
+
+An object of the present disclosure is to provide an electrolyte composition capable of forming an electrolyte layer that is easy to handle and that gives a secondary cell favorable discharge characteristics. Another object is to provide a secondary cell using the composition and a method for manufacturing an electrolyte sheet from it.
+
+Solution to Problem
+
+An aspect of the present disclosure provides an electrolyte composition comprising one or two or more polymers, oxide particles, at least one electrolyte salt selected from the group consisting of a lithium salt, a sodium salt, a calcium salt and a magnesium salt, and a solvent. Structural units constituting the one or two or more polymers comprise a first structural unit selected from the group consisting of tetrafluoroethylene and vinylidene fluoride, and a second structural unit selected from the group consisting of hexafluoropropylene, acrylic acid, maleic acid, ethyl methacrylate and methyl methacrylate. A content of the one or two or more polymers is more than 90% by mass based on a total amount of polymers in the electrolyte composition. A mass ratio of a content of the first structural unit to a content of the second structural unit in the one or two or more polymers is 50/50 or more.
+
+Another aspect provides a secondary cell comprising a positive electrode, a negative electrode, and an electrolyte layer disposed between the positive electrode and the negative electrode, the electrolyte layer being formed from the electrolyte composition.
+
+A further aspect provides a method for manufacturing an electrolyte sheet, comprising applying a slurry containing the electrolyte composition and a dispersion medium onto a base material and removing the dispersion medium to form an electrolyte layer on the base material.
+
+Advantageous Effects of Invention
+
+According to the present disclosure, an electrolyte layer can be obtained in which the first structural unit contributes to chemical stability and mechanical strength, while the second structural unit contributes to affinity for the solvent. Because the polymers containing these units account for more than 90% by mass of all polymers, the matrix is substantially uniform in character.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. A is a schematic perspective view of a secondary cell according to an embodiment.
+
+FIG. B is an exploded perspective view of an electrode group of the secondary cell shown in FIG. A.
+
+FIG. C is a schematic cross-sectional view of an electrolyte sheet according to an embodiment.
+
+DESCRIPTION OF EMBODIMENTS
+
+Embodiments of the present disclosure are described below. The present disclosure is not limited to these embodiments. In this specification, a numerical range expressed using "to" includes the values before and after "to" as the minimum and maximum values. Materials mentioned as examples may be used singly or in combination of two or more unless otherwise stated.
+
+Electrolyte Composition
+
+The electrolyte composition of the present embodiment contains a polymer component, oxide particles, an electrolyte salt and a solvent.
+
+Polymer
+
+The one or two or more polymers contain, among their structural units, both the first structural unit and the second structural unit. The two units may be contained in one copolymer, or they may be distributed among two or more polymers. For example, the composition may contain a copolymer of vinylidene fluoride and hexafluoropropylene. It may instead contain polyvinylidene fluoride together with a polymer having units derived from methyl methacrylate. A copolymer containing both kinds of units in one molecular chain is preferable, because the units are then less likely to segregate when the dispersion medium is removed.
+
+The first structural unit is derived from tetrafluoroethylene or vinylidene fluoride. These units have strong carbon-fluorine bonds and are resistant to oxidation and reduction in the operating voltage range of a cell. Sequences of such units can also form crystalline domains that act as physical crosslinking points in the layer. Vinylidene fluoride is preferable from the viewpoint of solubility in common dispersion media.
+
+The second structural unit is derived from hexafluoropropylene, acrylic acid, maleic acid, ethyl methacrylate or methyl methacrylate. Hexafluoropropylene introduces a bulky trifluoromethyl side group that lowers crystallinity and widens the amorphous region in which the solvent can be held. Units derived from acrylic acid or maleic acid carry carboxyl groups, which interact with the surfaces of the oxide particles and with the electrodes and thereby improve adhesion. Units derived from ethyl methacrylate or methyl methacrylate have ester groups with affinity for carbonate solvents and ionic liquids.
+
+The mass ratio of the first structural unit to the second structural unit is 50/50 or more. When the proportion of the first structural unit is at least this value, the layer keeps sufficient strength even after it takes up the solvent. The ratio may be 60/40 or more, 70/30 or more, 80/20 or more, or 85/15 or more. It may be 99/1 or less, 97/3 or less, or 95/5 or less, so that the effect of the second structural unit is obtained reliably. When a plurality of polymers is used, the ratio is calculated from the total mass of each unit across all of them.
+
+The content of the one or two or more polymers is more than 90% by mass based on the total amount of polymers in the composition, and may be 92% by mass or more, 95% by mass or more, or 100% by mass. Any remaining polymer may be, for example, polyethylene oxide, polyacrylonitrile, styrene-butadiene rubber or a cellulose derivative.
+
+The weight average molecular weight of each polymer may be 100,000 to 2,000,000, and is preferably 200,000 to 1,000,000. A molecular weight in this range helps a slurry to have a viscosity suitable for coating. The content of the polymers may be 5 to 50% by mass, or 10 to 40% by mass, based on the total amount of the electrolyte composition excluding any dispersion medium.
+
+Oxide Particles
+
+The oxide particles are particles of a metal oxide or a semimetal oxide. Examples include particles of silicon dioxide, aluminum oxide, aluminum hydroxide oxide, zirconium oxide, titanium oxide, magnesium oxide, cerium oxide, barium titanate and lithium-containing composite oxides having ion conductivity. Silicon dioxide, aluminum oxide and zirconium oxide are preferable because they are readily available as fine powders with controlled surfaces.
+
+The surfaces of the oxide particles may be treated with a silane coupling agent or the like. Hydrophobic treatment can improve dispersibility in the slurry, while hydroxyl groups left on the surface can help retain the electrolyte salt solution.
+
+The average primary particle diameter of the oxide particles may be 5 nm or more, 7 nm or more, or 10 nm or more, and may be 1 micrometer or less, 300 nm or less, or 100 nm or less. The particle diameter can be determined from an electron microscope image or by laser diffraction. The content of the oxide particles may be 5 to 60% by mass, or 10 to 40% by mass, based on the total amount of the composition excluding the dispersion medium. Too small a content may give insufficient strength, and too large a content may make the sheet brittle.
+
+Electrolyte Salt
+
+The electrolyte salt is at least one selected from a lithium salt, a sodium salt, a calcium salt and a magnesium salt. The anion may be, for example, a hexafluorophosphate ion, a tetrafluoroborate ion, a perchlorate ion, a bis(fluorosulfonyl)imide ion, a bis(trifluoromethanesulfonyl)imide ion, a trifluoromethanesulfonate ion or a bis(oxalato)borate ion. For a lithium ion cell, lithium bis(fluorosulfonyl)imide, lithium bis(trifluoromethanesulfonyl)imide and lithium hexafluorophosphate are particularly suitable. The content of the electrolyte salt may be 1 to 40% by mass, or 5 to 25% by mass, based on the composition excluding the dispersion medium.
+
+Solvent
+
+The solvent dissolves the electrolyte salt and is retained in the polymer matrix. It may include an organic solvent such as ethylene carbonate, propylene carbonate, dimethyl carbonate, ethyl methyl carbonate, diethyl carbonate, gamma-butyrolactone, sulfolane or a glyme such as triglyme or tetraglyme.
+
+The solvent may also include an ionic liquid. The cation of the ionic liquid may be an imidazolium, pyrrolidinium, piperidinium, pyridinium, quaternary ammonium or phosphonium cation, and the anion may be any of those listed for the electrolyte salt. A mixture of a glyme and a lithium salt that forms a solvated complex may likewise be used. These liquids have low volatility, so that they tend to remain in the sheet while the dispersion medium is removed by heating. The content of the solvent may be 10 to 80% by mass, or 20 to 60% by mass.
+
+The composition may further contain additives such as vinylene carbonate, fluoroethylene carbonate or an antioxidant.
+
+Electrolyte Sheet and Manufacturing Method
+
+FIG. C shows an electrolyte sheet that includes a base material and an electrolyte layer provided on the base material. A protective film may be laminated on the side of the electrolyte layer opposite the base material.
+
+The sheet is manufactured by first preparing a slurry that contains the electrolyte composition and a dispersion medium. The dispersion medium may be N-methyl-2-pyrrolidone, dimethylacetamide, acetone, methyl ethyl ketone, gamma-butyrolactone or a mixture thereof. In one procedure, the electrolyte salt is dissolved in the solvent, the oxide particles are dispersed in the resulting solution, and the polymer and the dispersion medium are then added and mixed. This order helps to wet the particle surfaces with the salt solution before the viscosity rises.
+
+The slurry is applied onto the base material with a doctor blade, a die coater, a gravure coater or the like. The base material may be a film of polyethylene terephthalate, polytetrafluoroethylene, polyimide, polyethylene or polypropylene. The dispersion medium is then removed by drying, for example at 50 to 150 degrees C for 1 minute to 2 hours, under conditions chosen so that the solvent remains in the layer. A volatile dispersion medium such as acetone or methyl ethyl ketone permits drying at a low temperature.
+
+The thickness of the electrolyte layer after drying may be 5 to 200 micrometers, or 10 to 50 micrometers. A thin layer lowers internal resistance, while a thicker layer better prevents short circuits. A long sheet may be wound into a roll with the protective film in place.
+
+Secondary Cell
+
+As shown in FIG. A, a secondary cell according to an embodiment includes an electrode group, a bag-shaped outer package that houses the electrode group, and a positive electrode current collecting tab and a negative electrode current collecting tab that project from the outer package. The outer package may be formed of a laminate film having a metal foil and resin layers, or may be a metal can.
+
+As shown in FIG. B, the electrode group includes a positive electrode, an electrolyte layer and a negative electrode stacked in this order. The positive electrode includes a positive electrode current collector, such as an aluminum foil, and a positive electrode mixture layer. The mixture layer contains a positive electrode active material, such as lithium iron phosphate or a lithium composite oxide containing nickel, cobalt or manganese, together with a conductive agent and a binder. The negative electrode includes a negative electrode current collector, such as a copper foil, and a negative electrode mixture layer containing a negative electrode active material such as graphite, a silicon-containing material, lithium titanate or metallic lithium.
+
+The cell can be assembled by peeling off the protective film, transferring the electrolyte layer onto one of the electrodes, removing the base material and stacking the other electrode on the exposed surface. The slurry may alternatively be applied directly to an electrode mixture layer. A bipolar cell can be obtained by stacking a plurality of electrolyte layers with bipolar electrodes each having a positive electrode mixture layer on one face of a current collector and a negative electrode mixture layer on the other.
+
+EXAMPLES
+
+The following examples illustrate how the embodiments may be carried out. They are described as working procedures and do not limit the present disclosure.
+
+Example A
+
+A copolymer of vinylidene fluoride and hexafluoropropylene having a mass ratio of 88/12 is used as the only polymer. Lithium bis(trifluoromethanesulfonyl)imide is dissolved in an ionic liquid, N-methyl-N-propylpyrrolidinium bis(fluorosulfonyl)imide, in a dry argon atmosphere. Silicon dioxide particles having an average primary particle diameter of about 12 nm are dispersed in the solution. The copolymer and N-methyl-2-pyrrolidone are added, and the mixture is stirred until uniform. The proportions of polymer, oxide particles, salt and ionic liquid, excluding the dispersion medium, are 34, 25, 11 and 30% by mass. The slurry is applied to a polyethylene terephthalate film and dried to give an electrolyte layer about 25 micrometers thick.
+
+Example B
+
+The procedure of Example A is followed except that a mixture of polyvinylidene fluoride and polymethyl methacrylate in a mass ratio of 80/20 is used as the polymers. In this case the mass ratio of the first structural unit to the second structural unit is 80/20, and the two polymers make up all of the polymer in the composition.
+
+Example C
+
+A copolymer of vinylidene fluoride and maleic acid is used together with a vinylidene fluoride-hexafluoropropylene copolymer. A lithium salt dissolved in a mixture of ethylene carbonate and sulfolane is used as the electrolyte solution, aluminum oxide particles are used as the oxide particles, and acetone is used as the dispersion medium. The layer is dried at a low temperature to limit loss of the solvent.
+
+Evaluation
+
+Each electrolyte layer may be checked for self-supporting property by peeling it from the base material and observing whether it keeps its shape without tearing. Retention of the liquid may be checked by placing the layer between filter papers under a fixed load and measuring the change in mass. Ion conductivity may be determined by alternating current impedance measurement of the layer held between blocking electrodes. For cell evaluation, the layer is placed between a positive electrode containing lithium iron phosphate and a negative electrode containing graphite, and the discharge capacity is measured at several current rates. The ratio of the capacity at a high rate to that at a low rate serves as an index of discharge characteristics.
+
+CLAIMS
+
+1. An electrolyte composition, comprising: one or two or more polymers; oxide particles; at least one electrolyte salt selected from the group consisting of a lithium salt, a sodium salt, a calcium salt, and a magnesium salt; and a solvent, wherein structural units constituting the one or two or more polymers comprise a first structural unit selected from the group consisting of tetrafluoroethylene and vinylidene fluoride, and a second structural unit selected from the group consisting of hexafluoropropylene, acrylic acid, maleic acid, ethyl methacrylate, and methyl methacrylate, a content of the one or two or more polymers is more than 90% by mass based on a total amount of polymers in the electrolyte composition, and a mass ratio of a content of the first structural unit to a content of the second structural unit in the one or two or more polymers is 50/50 or more.
+
+2. The electrolyte composition according to claim 1, wherein the one or two or more polymers include a copolymer containing both the first structural unit and the second structural unit.
+
+3. The electrolyte composition according to claim 2, wherein the first structural unit is vinylidene fluoride and the second structural unit is hexafluoropropylene.
+
+4. The electrolyte composition according to any one of claims 1 to 3, wherein the mass ratio is from 70/30 to 97/3.
+
+5. The electrolyte composition according to any one of claims 1 to 4, wherein the oxide particles are particles of at least one selected from the group consisting of silicon dioxide, aluminum oxide, and zirconium oxide.
+
+6. The electrolyte composition according to any one of claims 1 to 5, wherein an average primary particle diameter of the oxide particles is from 5 nm to 1 micrometer.
+
+7. The electrolyte composition according to any one of claims 1 to 6, wherein the electrolyte salt is a lithium salt.
+
+8. The electrolyte composition according to any one of claims 1 to 7, wherein the solvent comprises an ionic liquid.
+
+9. The electrolyte composition according to any one of claims 1 to 8, further comprising a dispersion medium.
+
+10. A secondary cell, comprising: a positive electrode; a negative electrode; and an electrolyte layer disposed between the positive electrode and the negative electrode and formed from the electrolyte composition according to any one of claims 1 to 8.
+
+11. The secondary cell according to claim 10, wherein a thickness of the electrolyte layer is from 5 to 200 micrometers.
+
+12. A method for manufacturing an electrolyte sheet, comprising: applying a slurry containing the electrolyte composition according to any one of claims 1 to 8 and a dispersion medium onto a base material; and removing the dispersion medium to form an electrolyte layer on the base material.
+
+13. The method according to claim 12, wherein the slurry is prepared by dispersing the oxide particles in a solution of the electrolyte salt in the solvent and then adding the one or two or more polymers and the dispersion medium.

@@ -1,0 +1,136 @@
+METHOD FOR PREPARING A PULTRUDED POLYURETHANE COMPOSITE
+
+TECHNICAL FIELD
+
+The present invention relates to a method for preparing a pultruded polyurethane composite by a polyurethane pultrusion process, to a pultruded polyurethane composite prepared by the method, and to uses of the composite.
+
+BACKGROUND ART
+
+Pultrusion is a continuous process for producing fiber reinforced profiles of essentially constant cross section. Continuous reinforcements such as rovings, strands or mats are guided from a creel, wetted with a liquid resin, and drawn by a pulling device through a heated mold, in which the resin cures and the profile takes its final shape. The cured profile is then cut to length. Profiles made in this way are used in construction, electrical engineering, transportation and energy installations, where a high strength to weight ratio and resistance to corrosion are wanted.
+
+Unsaturated polyester, vinyl ester and epoxy resins have long been used as matrix materials. Polyurethane matrices have attracted increasing interest because they can give composites with good transverse strength, interlaminar shear strength, impact resistance and toughness, and because their high strength may allow a reduction in the amount of mat or fabric needed in a profile.
+
+The reaction between polyisocyanates and polyols, however, begins as soon as the components are mixed. The pot life of a conventional polyurethane pultrusion system is therefore limited, and the resin is usually supplied through a closed injection box. To obtain a sufficiently cured profile, conventional processes also rely on long heated molds, commonly of the order of one meter, often divided into several temperature zones. Long molds are expensive to machine, polish and plate. They occupy considerable space on the production line, require more heating elements and energy, and give rise to a large contact area between the curing resin and the mold wall, which increases the pulling force and the risk of deposits and surface defects. Changing from one profile to another is correspondingly slow and costly.
+
+There is accordingly a need for a polyurethane pultrusion method which can be carried out with a short mold, while keeping a productive line speed and obtaining a well cured composite.
+
+SUMMARY OF THE INVENTION
+
+It is an object of the present invention to provide a method for preparing a pultruded polyurethane composite that employs a short mold, improves production efficiency and saves costs.
+
+In one aspect, the invention provides a method for preparing a pultruded polyurethane composite by a polyurethane pultrusion process. A fiber reinforcing material is impregnated with a polyurethane composition comprising a component A including one or more organic polyisocyanates, a component B, and a component C which is a free radical initiator. Component B includes b1) one or more organic polyols in an amount of 21 to 60 wt%, preferably 21 to 40 wt%, based on the total weight of the polyurethane composition as 100 wt%, and b2) one or more compounds having a structure of formula (I):
+
+H2C=C(R1)-C(=O)-O-(R2-O)n-H    (I)
+
+wherein R1 is selected from hydrogen, methyl or ethyl; R2 is selected from an alkylene group having 2 to 6 carbon atoms, 2,2-di(4-phenylene)-propane, 1,4-di(methylene)benzene, 1,3-di(methylene)benzene and 1,2-di(methylene)benzene; and n is an integer selected from 1 to 6. The impregnated fiber reinforcing material is drawn at a speed of 0.2 to 2 m/min, preferably 0.4 to 1.5 m/min, through a mold having a length of 21 to 55 cm, preferably 25 to 55 cm, more preferably 30 to 50 cm, and a controlled temperature of 110 to 230°C, preferably 150 to 220°C, and is cured to form the pultruded polyurethane composite.
+
+In further aspects, the invention provides a pultruded polyurethane composite prepared by this method, and the use of the composite in structural and functional articles such as window and door frames, cable trays, ladders, gratings, utility crossarms and reinforcing elements.
+
+Without wishing to be bound by theory, it is believed that the compound of formula (I) serves two functions. Its hydroxyl group reacts with isocyanate groups and so binds it into the polyurethane network, while its ethylenically unsaturated group undergoes free radical polymerization once the initiator decomposes in the hot mold. The rapid radical reaction builds up crosslink density quickly and supplements the polyaddition reaction, so that the profile reaches dimensional stability over a shorter heated distance.
+
+BRIEF DESCRIPTION OF THE DRAWING
+
+The drawing is a schematic side view of an arrangement for carrying out the method, showing a creel supplying fiber reinforcing material, a guide plate, an impregnation unit fed by a metering and mixing device, a short heated mold, a pulling device and a cutting device arranged in the direction of travel of the material.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Unless otherwise stated, percentages are by weight and the weight of the polyurethane composition does not include the weight of the fiber reinforcing material.
+
+Component A
+
+Component A includes one or more organic polyisocyanates, which may be aliphatic, cycloaliphatic or aromatic polyisocyanates having an isocyanate functionality of at least two. Suitable examples include hexamethylene diisocyanate, isophorone diisocyanate, dicyclohexylmethane diisocyanate, toluene diisocyanate, naphthalene diisocyanate, diphenylmethane diisocyanate (MDI) in the form of its 2,4'- and 4,4'-isomers, polymeric MDI, and modified polyisocyanates containing carbodiimide, uretonimine, allophanate or urethane groups. Mixtures may be used. Aromatic polyisocyanates are preferred, and polymeric MDI is particularly preferred because it is readily available, has a low vapor pressure and contributes to crosslinking. The isocyanate content of component A is preferably from 20 to 33 wt%, and its viscosity at 25°C is preferably from 5 to 600 mPa·s, which favors rapid wetting of the fibers.
+
+Component B
+
+The organic polyol b1) may be a polyether polyol, a polyester polyol, a polycarbonate polyol, a vegetable oil based polyol or a mixture of these. Polyether polyols obtained by addition of ethylene oxide and/or propylene oxide to starters such as glycerol, trimethylolpropane, propylene glycol, sorbitol or sucrose are particularly suitable. The polyol preferably has a functionality of 1.7 to 6, more preferably 2 to 4.5, and a hydroxyl number of 150 to 1100 mg KOH/g, more preferably 250 to 550 mg KOH/g.
+
+The amount of b1) is 21 to 60 wt%, preferably 21 to 40 wt%, based on the total weight of the polyurethane composition. Within this range the urethane network provides toughness and adhesion to the fibers, while there remains room for enough of the compound of formula (I) to give a fast radical cure.
+
+The compound b2) may be, for example, hydroxyethyl acrylate, hydroxyethyl methacrylate, hydroxypropyl acrylate, hydroxypropyl methacrylate, hydroxybutyl acrylate or hydroxybutyl methacrylate, or an alkoxylated derivative in which n is from 2 to 6. Compounds in which R2 is derived from a bisphenol A or xylylene structure may be chosen where higher heat resistance or stiffness is wanted. Hydroxypropyl methacrylate and hydroxyethyl methacrylate are preferred. A single compound or a mixture may be used. Such compounds may be obtained by esterifying (meth)acrylic acid or ethylacrylic acid with a diol, or by adding an alkylene oxide to the corresponding acid. The amount of b2) is preferably from 4 to 30 wt%, more preferably from 7 to 22 wt%, based on the total weight of the polyurethane composition. The compound also lowers the viscosity of component B and so assists impregnation.
+
+Component C
+
+The free radical initiator may be added to component A, to component B, or metered as a separate stream. Suitable initiators include peroxides, peroxyesters, peroxycarbonates, persulfates and azo compounds, for example tert-butyl peroxybenzoate, tert-butyl peroxy-2-ethylhexanoate, tert-amyl peroxy-2-ethylhexanoate, benzoyl peroxide, cumene hydroperoxide, bis(4-tert-butylcyclohexyl) peroxydicarbonate and azobisisobutyronitrile. The amount is preferably 0.1 to 8 wt% based on the total weight of the composition. A combination of an initiator having a lower decomposition temperature with one having a higher decomposition temperature can spread the radical reaction along the mold. The initiator is selected so that it remains essentially inactive at the temperature of the impregnation unit and decomposes rapidly at the mold temperature.
+
+Additives
+
+The polyurethane composition may further contain additives known in the art, such as catalysts for the reaction of isocyanate with hydroxyl groups, internal mold release agents, fillers such as calcium carbonate, talc or aluminum trihydroxide, flame retardants, moisture scavengers such as molecular sieves, defoamers, wetting agents, pigments, ultraviolet absorbers and antioxidants. A delayed action catalyst is preferred where a long open time is wanted. An internal release agent reduces adhesion to the mold wall and lowers the pulling force. The amounts of the components are chosen such that the ratio of isocyanate groups to hydroxyl groups is preferably from 0.9 to 1.5, more preferably from 1.0 to 1.3.
+
+Fiber reinforcing material
+
+The fiber reinforcing material may comprise glass fibers, carbon fibers, basalt fibers, aramid fibers, natural fibers or polymer fibers, in the form of rovings, yarns, continuous strand mats, woven or multiaxial fabrics, veils or combinations of these. Glass fiber rovings are preferred for general purpose profiles, and carbon fibers where high specific stiffness is required. The fiber content of the composite is preferably 50 to 85 wt%, more preferably 65 to 82 wt%, based on the weight of the composite. Surfaces of the fibers may carry a sizing compatible with polyurethane or vinyl functional resins.
+
+Process
+
+Fibers are drawn from the creel through guide plates that fix the position of each strand in the cross section. Components A, B and C are delivered by a metering device to a static or dynamic mixer and fed to the impregnation unit. The impregnation unit may be a closed injection box attached to the mold inlet or separated from it, or, where the pot life of the composition permits, an open bath. A temperature of the composition of about 15 to 40°C in the impregnation unit is generally suitable.
+
+The wetted material passes through the mold, whose length is 21 to 55 cm, preferably 25 to 55 cm, more preferably 30 to 50 cm, measured in the drawing direction. The controlled temperature of the mold is 110 to 230°C, preferably 150 to 220°C. The mold may be heated in a single zone or in two or three zones with a temperature rising toward the outlet; where zones are used, each heated zone in which curing takes place is kept within the stated range. The inlet region of the mold may be cooled to prevent premature gelling in the injection box. Electric heating plates or cartridges with thermocouple control are convenient.
+
+The drawing speed is 0.2 to 2 m/min, preferably 0.4 to 1.5 m/min. The speed, mold length and temperature are matched to one another and to the thickness of the profile. A thicker profile or a shorter mold generally calls for a speed in the lower part of the range. Below the lower limit, output is uneconomic and the surface may be overheated; above the upper limit, the core may leave the mold insufficiently cured, leading to blisters, deformation or cracks. The pulling device may be of the caterpillar or reciprocating clamp type. After leaving the mold the profile cools in air or with a cooling device and is cut by a saw travelling with the profile. A post cure may be applied but is not required.
+
+Because the mold is short, the cost of tooling and of chromium plating is reduced, less heating power is installed, the line is more compact, and cleaning and changeover take less time. The smaller friction area also tends to lower the pulling force, which permits stable operation and reduces wear of the mold.
+
+Composite and uses
+
+The composite obtained may be a solid rod, flat strip, angle, channel, tube or multi chamber hollow profile. It may be used for window and door frames, curtain wall components, cable trays, insulating rails, ladders, handrails, gratings, bridge deck elements, utility poles and crossarms, frames for solar panels, sucker rods, spar caps of wind turbine blades and parts of vehicles.
+
+EXAMPLES
+
+The following examples illustrate ways of carrying out the invention and do not limit its scope.
+
+Example A
+
+Component B is prepared by blending 32 parts by weight of a glycerol started propylene oxide polyether polyol having a hydroxyl number of about 400 mg KOH/g, 16 parts of hydroxypropyl methacrylate, 3 parts of an internal mold release agent and 2 parts of a molecular sieve paste. Component C, 1 part of tert-butyl peroxybenzoate, is dispersed in this blend. Component A, 46 parts of polymeric MDI having an isocyanate content of about 31 wt%, is metered together with the blend into a mixer. The polyol content of the composition is 32 wt%.
+
+Glass fiber rovings are impregnated with the mixture in an injection box and drawn at 0.8 m/min through a chromium plated steel mold 45 cm long for a flat profile having a cross section of 50 mm by 4 mm. The mold is heated in two zones at 160°C and 200°C. The profile is cooled in air and cut to length. It is expected to leave the mold with a smooth surface and a hard, cured core. The fiber content is adjusted to about 78 wt% by the number of rovings.
+
+Example B
+
+The procedure of Example A is followed, except that component B contains 26 parts of the polyether polyol, 20 parts of hydroxyethyl methacrylate and the same additives, the amount of component A is 48 parts, and the initiator is a mixture of tert-butyl peroxy-2-ethylhexanoate and tert-butyl peroxybenzoate totaling 1 part. The impregnated rovings are drawn at 0.5 m/min through a mold 30 cm long held at 190°C.
+
+Example C
+
+The composition of Example A is used with carbon fiber rovings. The material is drawn at 1.2 m/min through a mold 52 cm long having zones at 170°C and 215°C, to give a strip suitable as a reinforcing element.
+
+The degree of cure of profiles obtained in this way may be checked by differential scanning calorimetry, and their mechanical performance by flexural and interlaminar shear tests according to customary standards. Those skilled in the art will appreciate that the embodiments described may be modified without departing from the scope of the invention as defined by the claims.
+
+CLAIMS
+
+1. A method for preparing a pultruded polyurethane composite by a polyurethane pultrusion process, comprising the steps of:
+impregnating a fiber reinforcing material with a polyurethane composition comprising the following components:
+a component A, including one or more organic polyisocyanates;
+a component B, including:
+b1) one or more organic polyols in an amount of 21 to 60 wt%, preferably 21 to 40 wt%, based on the total weight of the polyurethane composition as 100 wt%;
+b2) one or more compounds having a structure of formula (I)
+H2C=C(R1)-C(=O)-O-(R2-O)n-H    (I)
+wherein R1 is selected from the group consisting of hydrogen, methyl or ethyl; R2 is selected from the group consisting of an alkylene group having 2 to 6 carbon atoms, 2,2-di(4-phenylene)-propane, 1,4-di(methylene)benzene, 1,3-di(methylene)benzene, 1,2-di(methylene)benzene; n is an integer selected from 1 to 6; and
+a component C, free radical initiator;
+drawing the impregnated fiber reinforcing material at a speed of 0.2 to 2 m/min, preferably 0.4 to 1.5 m/min through a mold having a length of 21 to 55 cm, preferably 25 to 55 cm, more preferably 30 to 50 cm and a controlled temperature of 110 to 230°C, preferably 150 to 220°C, curing to form the pultruded polyurethane composite.
+
+2. The method according to claim 1, wherein the organic polyisocyanate comprises polymeric diphenylmethane diisocyanate.
+
+3. The method according to claim 1 or 2, wherein the organic polyol has a functionality of 1.7 to 6 and a hydroxyl number of 150 to 1100 mg KOH/g.
+
+4. The method according to any one of claims 1 to 3, wherein the organic polyol comprises a polyether polyol.
+
+5. The method according to any one of claims 1 to 4, wherein the compound of formula (I) is selected from hydroxyethyl methacrylate, hydroxypropyl methacrylate, hydroxyethyl acrylate, hydroxypropyl acrylate and mixtures thereof.
+
+6. The method according to any one of claims 1 to 5, wherein the compound of formula (I) is present in an amount of 4 to 30 wt% based on the total weight of the polyurethane composition.
+
+7. The method according to any one of claims 1 to 6, wherein the free radical initiator is selected from peroxides, peroxyesters, peroxycarbonates, persulfates, azo compounds and mixtures thereof.
+
+8. The method according to any one of claims 1 to 7, wherein the free radical initiator is present in an amount of 0.1 to 8 wt% based on the total weight of the polyurethane composition.
+
+9. The method according to any one of claims 1 to 8, wherein the fiber reinforcing material is selected from glass fibers, carbon fibers, basalt fibers, aramid fibers, natural fibers and combinations thereof.
+
+10. The method according to any one of claims 1 to 9, wherein the composite has a fiber content of 50 to 85 wt% based on the weight of the composite.
+
+11. The method according to any one of claims 1 to 10, wherein the mold has a length of 30 to 50 cm.
+
+12. The method according to any one of claims 1 to 11, wherein the mold has at least two heating zones and the temperature increases toward the mold outlet.
+
+13. The method according to any one of claims 1 to 12, wherein the impregnation is carried out in an injection box.
+
+14. A pultruded polyurethane composite prepared by the method according to any one of claims 1 to 13.
+
+15. Use of the pultruded polyurethane composite according to claim 14 in a window or door frame, a cable tray, a ladder, a grating, a utility crossarm, a solar panel frame or a wind turbine blade.

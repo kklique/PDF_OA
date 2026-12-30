@@ -1,0 +1,113 @@
+METHOD AND APPARATUS FOR PRODUCING A SEAL
+
+TECHNICAL FIELD
+
+The present disclosure relates to the production of seals for sealing structures. In particular, it relates to a method and an apparatus for producing a seal from a sealant that cures on exposure to electromagnetic radiation, the seal being formed to a desired shape within a mould. The seals may be used, for example, in an aircraft fuel tank.
+
+BACKGROUND ART
+
+Sealants are widely used to prevent the passage of liquids, vapours and gases through joints in engineered structures. An aircraft wing provides a demanding example. The wing box commonly serves as an integral fuel tank, and every joint between skins, spars, ribs and stringers, together with every fastener that penetrates the tank boundary, is a potential leak path. Such locations are therefore covered with sealant, for instance as fillet seals along the edges of overlapping parts or as caps over the ends of fasteners.
+
+The sealants traditionally used for this purpose are two-part materials, such as polysulphide or polythioether compounds. A base and a curing agent are mixed shortly before use and the mixture is applied by gun, brush or spatula. The material then cures over a period of many hours, sometimes days. The working time of the mixed sealant is limited, so material that is not applied in time is wasted. Parts carrying uncured sealant must be protected against contamination and accidental contact, and subsequent assembly operations may be held up until the sealant has become sufficiently firm.
+
+The shape of a manually applied seal depends heavily on the skill of the operator. Too little material may leave a region inadequately covered, whereas too much adds weight. Air may be trapped within the bead or beneath it, and the seal may need to be reworked after inspection. In a structure containing many thousands of fasteners, the cumulative time and cost are considerable.
+
+It has been proposed to use preformed seal caps, which are placed over fasteners and bonded with a quantity of fresh sealant. Such caps can give a more consistent external shape. However, where the caps are themselves made from conventional chemically curing sealant, each cap must remain in its mould until it has cured enough to be handled. Production rates are then low unless a large number of moulds is maintained. Freezing partly cured caps to arrest the reaction is possible but introduces the need for refrigerated storage and transport, and limits shelf life.
+
+There is accordingly a need for a way of producing seals of well-defined shape more quickly and with greater consistency.
+
+SUMMARY OF THE INVENTION
+
+According to a first aspect, there is provided a method of producing a seal for sealing a structure. The method comprises providing a mould having a mould cavity, the mould cavity having the desired shape of the seal. A sealant is introduced into the mould cavity, the sealant being an electromagnetic radiation curing sealant. The sealant is then illuminated with electromagnetic radiation by causing the radiation to pass through at least a part of the mould onto the sealant within the mould cavity. The sealant is thereby cured within the mould cavity to produce the seal.
+
+Because curing is initiated by radiation, the sealant can remain workable while it is introduced into the cavity and can then be cured on demand, typically in seconds or a few minutes. Because the radiation reaches the sealant through the mould itself, curing takes place while the sealant is still held in the desired shape. The mould can be emptied and reused after a short interval, and the resulting seal has dimensions that are set by the cavity and not by the dexterity of an operator.
+
+The mould, or at least a part of it, is transmissive to radiation of a wavelength that cures the sealant. The sealant may be, for example, curable by ultraviolet radiation, by visible light or by infrared radiation. In some embodiments the whole mould is made of a transmissive material. In others, one or more windows are provided in an otherwise opaque body.
+
+According to a second aspect, there is provided an apparatus for producing a seal for sealing a structure. The apparatus comprises a mould having a mould cavity of the desired shape of the seal, means for introducing an electromagnetic radiation curing sealant into the mould cavity, and a source of electromagnetic radiation arranged so that radiation emitted by it passes through at least a part of the mould onto sealant within the cavity.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+Embodiments will now be described, by way of example only, with reference to the accompanying drawings, in which:
+
+Figure 1 is a schematic cross-sectional view of an apparatus for producing a seal, with a mould open before the introduction of sealant;
+
+Figure 2 is a schematic cross-sectional view of the apparatus of Figure 1 with the mould closed and sealant being introduced into the mould cavity;
+
+Figure 3 is a schematic cross-sectional view of the apparatus during illumination of the sealant;
+
+Figure 4 is a perspective view of a seal in the form of a fastener cap produced by the method;
+
+Figure 5 is a schematic cross-sectional view of the seal fitted over a fastener in a wall of an aircraft fuel tank; and
+
+Figure 6 is a flow chart showing the steps of the method.
+
+DETAILED DESCRIPTION
+
+Referring to Figure 1, an apparatus 100 for producing a seal comprises a mould 200, a sealant delivery device 300 and a radiation source 400. The mould 200 comprises a first mould part 210 and a second mould part 220 which can be brought together along a parting surface 230 to define a mould cavity 240. The first mould part 210 has a recess that defines the outer surface of the seal, and the second mould part 220 has a projecting core that defines the inner surface of the seal. The cavity 240 thus has the shape that the finished seal is required to have, subject to any small allowance made for shrinkage of the sealant on curing.
+
+In this embodiment the first mould part 210 is made of a material that transmits ultraviolet radiation. Suitable materials include fused silica, certain grades of poly(methyl methacrylate) that are free of ultraviolet absorbing additives, cyclic olefin polymers and transparent silicone elastomers. A rigid material such as fused silica offers high transmission and good dimensional stability. A silicone elastomer offers flexibility, which assists release of the seal, particularly where the seal has a shallow undercut. The second mould part 220 may be made of the same material or of an opaque material such as a metal. Where the second part is metallic, its surface may be polished so as to reflect radiation back into the sealant, so that regions that have already been traversed once by the radiation receive a further dose.
+
+One or both mould surfaces bounding the cavity may carry a release layer, for example a thin fluoropolymer coating or a silicone release agent. The release layer is chosen to be transmissive at the curing wavelength where it lies in the radiation path. Alternatively, a thin transparent film may be laid into the recess before the sealant is introduced and peeled from the seal afterwards, which protects the mould surface and extends its life.
+
+Referring to Figure 2, the mould 200 is closed and the sealant delivery device 300 introduces sealant 500 into the cavity 240 through an inlet 250. The delivery device 300 may be a hand-held cartridge gun, a pneumatically driven syringe or a metering pump fed from a reservoir. The reservoir, supply line and nozzle are opaque to the curing radiation, so that the sealant does not begin to cure before it reaches the cavity. One or more vents 260, located at the points of the cavity that are last to fill, allow air to escape. Filling may be regarded as complete when sealant appears at the vents. To reduce the likelihood of voids, the cavity may be evacuated before or during filling, or the sealant may be degassed beforehand.
+
+Injection into a closed mould is not the only possibility. In an alternative arrangement, a measured quantity of sealant is dispensed into the open recess of the first mould part 210 and the second mould part 220 is then lowered into it, displacing the sealant so that it spreads to fill the cavity. Excess material passes into an overflow channel around the parting surface. This arrangement is well suited to cup-shaped caps and to sealants of high viscosity.
+
+The sealant 500 comprises a polymerisable component and a photoinitiator. The polymerisable component may, for example, comprise a thiol-terminated polythioether or polysulphide together with a compound having two or more ethylenically unsaturated groups, which react by a thiol-ene mechanism when the photoinitiator is activated. Such formulations can give a cured elastomer having the resistance to hydrocarbon fuel and the low-temperature flexibility needed in a fuel tank. Acrylate-functional urethanes, silicones or fluorosilicones may be used where their properties suit the application. The sealant may further contain fillers for reinforcement or for reducing density, such as silica or hollow microspheres, and adhesion promoters. Fillers that absorb or scatter radiation strongly are limited in amount so that the required depth of cure can be reached.
+
+Referring to Figure 3, the radiation source 400 is then operated to emit radiation 410. The radiation passes through the first mould part 210 and into the sealant 500 within the cavity 240, where it activates the photoinitiator and causes the sealant to cure. The source 400 may comprise an array of light emitting diodes, a mercury vapour lamp or another lamp suited to the absorption spectrum of the photoinitiator. A wavelength in the range from about 320 nm to about 480 nm is convenient, since radiation at the longer end of this range penetrates filled materials more deeply and is transmitted by a wider range of mould materials. Infrared radiation may be used with a sealant whose curing is thermally triggered by absorption of that radiation.
+
+The source may be arranged to illuminate the cavity from several directions, for instance by placing emitters in an arc or ring around a dome-shaped recess, or by rotating the mould relative to a fixed source. Reflectors, lenses or light guides may be used to direct radiation to thicker parts of the seal. The irradiance and exposure time are selected according to the sealant and the thickness of the seal. A dose sensor 420 may be located behind a transmissive portion of the mould to measure the radiation arriving there, and a controller 430 may end the exposure once a predetermined dose has been received. This compensates for ageing of the source and for gradual loss of transmission of the mould.
+
+Curing need not be taken to completion within the mould. It is sufficient that the sealant is cured to the point where the seal holds its shape and can be removed without damage. Where a partial cure is preferred, for example so that the surface of the seal retains some reactivity to promote bonding during installation, the exposure is shortened accordingly or an inner face of the seal is left less exposed.
+
+After illumination the mould 200 is opened and the seal 700 is removed, for instance by hand, by a gentle jet of compressed air or by ejector pins. Any flash along the parting line or material remaining at the inlet and vents is trimmed. The mould is then ready for the next cycle.
+
+Figure 4 shows a seal 700 in the form of a cap having a dome 710, a flange 720 surrounding the open end of the dome and an internal hollow 730 shaped to receive the end of a fastener. Because the cap is moulded, its wall thickness is controlled around the whole of the hollow. The cap may be translucent, which allows an installer to see whether the fresh sealant used to fix it has filled the interior without large bubbles.
+
+Referring to Figure 5, a fastener 810 passes through a wall 800 of an aircraft fuel tank and is secured by a nut 820 on the inside of the tank. A quantity of interfacial sealant 830 is placed in the hollow 730 and the seal 700 is pressed over the nut and fastener end until the flange 720 meets the wall and a small bead of interfacial sealant is squeezed out around its edge. The interfacial sealant may itself be curable by radiation passing through a translucent cap, so that the installed cap is fixed in place within a short time.
+
+The method is not limited to caps. The cavity may instead define a fillet seal of generally triangular cross-section, a gasket, a grommet or a seal following the profile of a particular joint. Long seals may be produced in an elongate mould, along which the radiation source is traversed. A single mould may also contain a plurality of cavities, connected by runners, so that a batch of seals is filled and cured together.
+
+The mould may further be applied directly against the structure to be sealed, the surface of the structure closing one side of the cavity. In that case a transmissive mould is held over the joint or fastener, sealant is injected, and radiation is directed through the mould, so that the seal is formed and cured in place with its outer shape defined by the cavity.
+
+Figure 6 summarises the method. In step S1 a mould having a cavity of the desired shape is provided. In step S2 the radiation curing sealant is introduced into the cavity. In step S3 the sealant is illuminated through at least a part of the mould, thereby curing it. In an optional step S4 the seal is removed from the mould, inspected and installed on the structure.
+
+Example
+
+By way of illustration, a mould for a fastener cap having a base diameter of about 25 mm, a height of about 20 mm and a wall thickness of about 2 mm may be formed with a first part of transparent silicone elastomer and a second part of polished aluminium. A thiol-ene polythioether sealant containing an acylphosphine oxide photoinitiator is dispensed into the recess, and the core is lowered to form the cap. An array of light emitting diodes having a peak emission near 395 nm illuminates the recess through the silicone, for example at an irradiance of about 100 mW per square centimetre for between 10 and 60 seconds. The cap can then be removed and the mould refilled. Suitable exposure conditions for any particular formulation may be established by curing trial specimens of the relevant thickness and measuring hardness at the face furthest from the source.
+
+The embodiments described above are illustrative. Features of one embodiment may be combined with those of another, and modifications may be made without departing from the scope defined by the claims.
+
+CLAIMS
+
+1. A method of producing a seal for sealing a structure, the method comprising: providing a mould having a mould cavity, the mould cavity having the desired shape of the seal; introducing a sealant into the mould cavity, the sealant being an electromagnetic radiation curing sealant; and illuminating the sealant with electromagnetic radiation by causing electromagnetic radiation to pass through at least a part of the mould onto the sealant within the mould cavity, thereby curing the sealant within the mould cavity to produce the seal.
+
+2. A method according to claim 1, wherein the sealant is an ultraviolet radiation curing sealant and the at least a part of the mould is transmissive to ultraviolet radiation.
+
+3. A method according to claim 1 or claim 2, wherein the mould comprises a first mould part and a second mould part which together define the mould cavity, at least the first mould part being transmissive to the electromagnetic radiation.
+
+4. A method according to claim 3, wherein a surface of the second mould part reflects the electromagnetic radiation back into the sealant.
+
+5. A method according to claim 3 or claim 4, wherein introducing the sealant comprises dispensing the sealant into a recess of one mould part and bringing the other mould part into the recess so as to displace the sealant into the shape of the seal.
+
+6. A method according to any one of claims 1 to 4, wherein introducing the sealant comprises injecting the sealant into a closed mould cavity through an inlet while allowing air to escape through at least one vent.
+
+7. A method according to any preceding claim, wherein the at least a part of the mould comprises a silicone elastomer, fused silica or a transparent polymer.
+
+8. A method according to any preceding claim, further comprising measuring a dose of the electromagnetic radiation and ending the illumination when a predetermined dose has been reached.
+
+9. A method according to any preceding claim, wherein the seal is a cap having a hollow for receiving an end of a fastener.
+
+10. A method according to any preceding claim, further comprising removing the seal from the mould and installing the seal on the structure.
+
+11. A method according to any preceding claim, wherein the structure is an aircraft fuel tank.
+
+12. An apparatus for producing a seal for sealing a structure, the apparatus comprising: a mould having a mould cavity, the mould cavity having the desired shape of the seal; a sealant delivery device for introducing an electromagnetic radiation curing sealant into the mould cavity; and a source of electromagnetic radiation arranged to cause electromagnetic radiation to pass through at least a part of the mould onto sealant within the mould cavity, thereby to cure the sealant and produce the seal.
+
+13. An apparatus according to claim 12, wherein the source of electromagnetic radiation comprises a plurality of light emitting diodes arranged to illuminate the mould cavity from a plurality of directions.
+
+14. An apparatus according to claim 12 or claim 13, wherein the mould has a plurality of mould cavities.
+
+15. An apparatus according to any one of claims 12 to 14, further comprising a radiation sensor and a controller configured to control the source in dependence on an output of the sensor.

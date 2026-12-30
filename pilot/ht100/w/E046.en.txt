@@ -1,0 +1,111 @@
+CHARACTERISING MOTION CONSTRAINTS
+
+TECHNICAL FIELD
+
+This disclosure relates to surgical robots, and in particular to the control of a surgical robot arm that manipulates an instrument passing through a port in a patient. It further relates to characterising the constraint that the port places on the motion of the arm, so that the arm can subsequently be driven in a manner consistent with that constraint.
+
+BACKGROUND ART
+
+Robots are increasingly used to assist in, or to carry out, surgical procedures. A typical surgical robot comprises a base, an arm extending from the base and an instrument attached to the distal end of the arm. The arm comprises a series of links connected by joints, and each joint can be driven by a motor or another actuator. A surgeon commonly commands motion of the instrument from a console having one or more hand controllers.
+
+In minimally invasive procedures, such as laparoscopy, the instrument does not reach the surgical site through a large open incision. Instead, it passes through a small incision, usually fitted with a port or trocar. The body wall around the port limits how the instrument can move. The instrument may slide along its own axis, rotate about that axis and pivot about a point located at the port, but it should not be translated sideways at the port. A sideways movement at that location presses on or stretches the tissue, which may cause trauma, post-operative pain or damage to the incision, and may also disturb the position of the instrument tip.
+
+To respect this constraint, the control system needs to know where the pivot point is. One approach is to provide the arm with a mechanical remote centre of motion, so that the geometry of the linkage forces the instrument to rotate about a fixed point. The base of the arm must then be positioned precisely so that the fixed point coincides with the port, and the linkage tends to be bulky. Another approach is to realise the pivot in software using a general-purpose arm. In that case the position of the port must be established relative to the base. It could be measured using an external tracking system, or an operator could be asked to bring the instrument tip to the port and register that position. External tracking adds equipment. Manual registration of a single point adds a step to the set-up and is only as accurate as the operator's placement. Moreover, the effective pivot point is not necessarily at the skin surface; it depends on the thickness and compliance of the tissue and may differ from what can be seen.
+
+There is therefore a need for an improved way of determining the location of a port and of transitioning from manual set-up of a surgical robot to driven operation.
+
+SUMMARY OF THE INVENTION
+
+According to one aspect there is provided a surgical robot comprising a flexible arm extending from a base and having a plurality of joints whereby the configuration of the arm can be altered, a plurality of drivers arranged to drive the joints to move, and an attachment structure for attaching a tool to the arm, the joints permitting the angular attitude of the attachment structure relative to the base to be varied, and a control unit configured to control the drivers. The control unit is operable in a compliant mode, in which it controls the drivers such that the arm maintains a position in which it is placed by means of a force applied directly to the arm, so as to permit an operator to locate a tool attached to the attachment structure into a port. The control unit is subsequently operable in a calibration mode, in which it estimates the location of the port by monitoring the configuration of the arm under the presence of an external force applied to the arm and transmitted through the tool to the port so as to cause the attitude of the attachment structure to the base to alter. The control unit is subsequently operable in a driven mode, in which the configuration of the arm is driven in dependence on inputs received from a three-dimensional controller and the estimated port location.
+
+In this way the arm itself serves as the measuring instrument. The operator places the tool through the port by hand, moves the arm so that the tool pivots in the port, and the control unit infers the pivot location from the joint positions. No external tracker need be provided, and the arm need not have a mechanical remote centre of motion.
+
+In the calibration mode the control unit may record a plurality of distinct configurations of the arm, derive for each configuration a position and direction of an axis of the tool, and estimate the port location as the point that best corresponds to a common intersection of those axes. The control unit may allow the arm to move freely in response to the external force in at least those degrees of freedom that correspond to sideways motion of the tool relative to its axis, so that the port, rather than the drivers, determines how the arm settles. In the driven mode the control unit may compute joint positions such that the axis of the tool continues to pass through the estimated port location while the tool tip follows the commands of the three-dimensional controller.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Embodiments will now be described, by way of example, with reference to the accompanying drawings, in which:
+
+FIG. 1 is a schematic view of a surgical robot having an instrument inserted through a port;
+
+FIG. 2 is a schematic diagram of a control system for the robot of FIG. 1;
+
+FIG. 3 is a flow diagram of the modes of operation of the control unit; and
+
+FIG. 4 illustrates the estimation of a port location from a plurality of poses of the instrument axis.
+
+DETAILED DESCRIPTION
+
+FIG. 1 shows a surgical robot having a base 1 and an arm 2. The base may be mounted to the floor, to a cart or to an operating table. The arm extends from the base to a distal attachment structure 3, to which a surgical instrument 4 is releasably attached. The instrument has an elongate shaft 5 and an end effector 6, such as graspers, shears, a needle driver or an endoscopic camera. The shaft passes through a port 7 in the body wall 8 of a patient.
+
+The arm comprises a plurality of rigid links joined by revolute joints 9. In the illustrated example there are seven or eight joints, comprising both roll joints, whose axes run generally along the adjacent link, and pitch or yaw joints, whose axes are generally transverse to it. This provides redundancy: for a given position of the tool tip and a given port location, the arm can adopt a range of configurations, which allows the elbow of the arm to be moved clear of other equipment or staff. The joints nearest the distal end form a wrist that permits the angular attitude of the attachment structure relative to the base to be varied about two or more axes. The arm is flexible in the sense that its configuration can be altered; the individual links need not themselves bend.
+
+Each joint is provided with a driver 10, for example an electric motor acting through a gearbox. Each joint also has a position sensor 11, such as an absolute rotary encoder, and a torque sensor 12 that measures the torque about the joint axis downstream of the gearbox. Measuring torque on the output side means that the influence of gearbox friction on the measurement is small.
+
+Referring to FIG. 2, a control unit 13 receives signals from the position sensors and torque sensors and provides drive signals to the drivers. The control unit comprises a processor 14 and a non-volatile memory 15 storing program code executable by the processor, together with a kinematic model of the arm, the masses and centres of mass of the links and data describing the attached instrument. The control unit may be housed in the base, in a separate cabinet or distributed among processors located at the joints and a central computer. It communicates with a surgeon's console 16 having a three-dimensional controller 17, for example a hand controller supported on a linkage that senses its position in three translational dimensions and, optionally, its orientation.
+
+The modes of operation are shown in FIG. 3.
+
+Compliant mode
+
+The compliant mode is used during set-up. It may be entered when an operator presses a button on the arm, selects an option at a user interface or squeezes a sensor provided on the wrist. In this mode the control unit computes, from the measured joint positions and the stored mass data, the torque that gravity exerts about each joint, and commands the drivers to counteract it. The arm therefore does not sag under its own weight or that of the instrument.
+
+When the operator pushes or pulls on the arm, the torque sensors register torques that differ from the expected gravitational torques. The control unit drives the joints in the direction of the excess torque, so that the arm yields and appears light to the operator. When the force is removed, the control unit holds the joints where they are. A small dead band may be applied so that sensor noise does not cause drift, and a damping term proportional to joint velocity may be included so that the motion feels controlled. The operator can thereby guide the instrument tip into the port and leave the arm supporting it there.
+
+Calibration mode
+
+Once the instrument is in the port, the control unit enters the calibration mode. Entry may be triggered by an explicit command, or automatically, for example when the operator releases the set-up button after the instrument has been advanced by more than a threshold distance, or when the measured torques indicate that the tool is meeting a lateral resistance consistent with being held in a port.
+
+An external force is then applied to the arm. Conveniently, the operator grasps the wrist or another part of the arm and sweeps it gently from side to side and back and forth. Because the shaft is held at the port, the force is transmitted through the tool to the port, and the port reacts against it. The attachment structure consequently changes its attitude as the shaft pivots about the port. Alternatively, the external force may be supplied by an assistant pressing on the instrument, or may be the force of gravity or the reaction of the tissue acting on an arm whose wrist has been made slack.
+
+During this time the control unit sets the wrist joints, or those joints whose motion corresponds to sideways displacement of the shaft, to a low-stiffness behaviour. The drivers compensate for gravity but do not otherwise resist, so that the arm conforms to the constraint imposed by the port. The proximal joints may remain in the compliant behaviour so that the operator can move the arm as a whole.
+
+The control unit samples the joint positions repeatedly, for instance at between 10 Hz and 1 kHz. From each sample i it uses the kinematic model to calculate a point p_i on the instrument axis, such as the origin of the attachment structure, and a unit vector d_i along the axis, both in a frame fixed relative to the base.
+
+FIG. 4 shows several such axes. In the ideal case all of them pass through a single point. In practice, because of tissue compliance, sensor noise and model error, they do not intersect exactly. The control unit therefore finds the point c that minimises the sum, over all samples, of the squared perpendicular distance from c to the axis. Writing M_i for the matrix I minus d_i multiplied by its transpose, where I is the identity matrix, the solution satisfies the linear system (sum of M_i) c = (sum of M_i p_i). This system is small and can be updated incrementally as each new sample arrives, without retaining the whole history.
+
+The system is poorly conditioned if the sampled axes are nearly parallel. The control unit therefore monitors the spread of the directions d_i, for example through the smallest eigenvalue of the summed matrix, and does not accept an estimate until that value exceeds a threshold. A light or a message may prompt the operator to move the arm further or in a different direction. Samples that are nearly identical to one already taken may be discarded, so that a long pause in one pose does not dominate the result. Samples whose distance from the current estimate is large, for instance because the instrument had not yet entered the port, may be rejected and the estimate recomputed.
+
+The measured torques can refine the estimate. A force applied at the port acts at a distance from each wrist joint, and the ratio of the torques at two joints indicates the distance along the shaft at which the reaction acts. Where the operator's force is applied proximally of the torque sensors used for this purpose, the reaction at the port can be distinguished from the applied force.
+
+Driven mode
+
+When an estimate of acceptable quality has been obtained, the control unit stores it and may enter the driven mode, either automatically or after confirmation by the operator. To avoid any jump in position, the initial tip position is taken to be the current one, and subsequent motions of the three-dimensional controller are applied as increments, optionally scaled, to that position. Motion may be enabled only while the surgeon holds an engagement switch.
+
+For each control cycle the control unit determines a desired tip position from the controller input. The required direction of the shaft is that of the line from the estimated port location to the desired tip position, and the required insertion depth is the length of that line. Inverse kinematics then yields joint positions that place the end effector at the desired point with the shaft passing through the port. Where the instrument has an articulation near its tip, the articulation joints are solved together with the arm joints, so that the shaft remains on the line through the port while the end effector takes the commanded orientation. The redundant freedom of the arm may be used to keep joints away from their limits. The drivers are servoed to the computed positions, with torque limits chosen so that an unexpected obstruction does not produce excessive force.
+
+The port location need not remain fixed. Insufflation, breathing or movement of the operating table can shift it. During driven operation the control unit may monitor the joint torques for a persistent lateral force at the port and adjust the stored location gradually so as to reduce that force, subject to a maximum rate and a maximum total displacement. If the displacement exceeds the maximum, the control unit may alert the operator and return to the calibration mode.
+
+The applicant hereby discloses in isolation each individual feature described herein and any combination of two or more such features, to the extent that such features or combinations are capable of being carried out based on the present specification as a whole in the light of the common general knowledge of a person skilled in the art. Aspects of the invention may consist of any such individual feature or combination of features, and modifications may be made within the scope of the invention.
+
+CLAIMS
+
+1. A surgical robot comprising a flexible arm extending from a base and having a plurality of joints whereby the configuration of the arm can be altered, a plurality of drivers arranged to drive the joints to move, and an attachment structure for attaching a tool to the arm, the joints permitting the angular attitude of the attachment structure relative to the base to be varied, and a control unit configured to control the drivers, the control unit being operable in: a compliant mode in which the control unit controls the drivers such that the robot arm maintains a position in which it is placed by means of a force applied directly to the arm so as to permit an operator to locate a tool attached to the attachment structure into a port; subsequently, operate in a calibration mode in which the control unit is configured to estimate the location of the port by monitoring the configuration of the arm under the presence of an external force applied to the arm and transmitted through the tool to the port so as to cause he attitude of the attachment structure to the base to alter; and subsequently, operate in a driven mode in which the configuration of the robot arm is driven in dependence on inputs received from a three-dimensional controller and the estimated port location.
+
+2. A surgical robot as claimed in claim 1, further comprising a plurality of position sensors, each arranged to sense the position of a respective one of the joints, wherein the control unit is configured to monitor the configuration of the arm by means of signals from the position sensors.
+
+3. A surgical robot as claimed in claim 2, wherein the control unit is configured to determine, for each of a plurality of configurations of the arm sampled in the calibration mode, a line corresponding to a longitudinal axis of the tool, and to estimate the location of the port in dependence on the plurality of lines.
+
+4. A surgical robot as claimed in claim 3, wherein the control unit is configured to estimate the location of the port as the point that minimises a sum of squared perpendicular distances from the point to the lines.
+
+5. A surgical robot as claimed in claim 3 or 4, wherein the control unit is configured to accept the estimate only when the spread of directions of the lines exceeds a threshold.
+
+6. A surgical robot as claimed in any of claims 3 to 5, wherein the control unit is configured to reject a sampled configuration whose line lies further than a predetermined distance from a current estimate of the location of the port.
+
+7. A surgical robot as claimed in any preceding claim, further comprising a plurality of torque sensors, each arranged to sense torque about a respective one of the joints, wherein in the compliant mode the control unit is configured to control the drivers in dependence on signals from the torque sensors.
+
+8. A surgical robot as claimed in claim 7, wherein the control unit is configured to estimate the location of the port further in dependence on torques sensed in the calibration mode.
+
+9. A surgical robot as claimed in any preceding claim, wherein in the compliant mode the control unit is configured to control the drivers to compensate for the effect of gravity on the arm and the tool.
+
+10. A surgical robot as claimed in any preceding claim, wherein in the calibration mode the control unit is configured to control the drivers such that at least some of the joints yield to reaction forces from the port.
+
+11. A surgical robot as claimed in any preceding claim, wherein the external force is applied by hand to the arm.
+
+12. A surgical robot as claimed in any preceding claim, wherein in the driven mode the control unit is configured to drive the arm such that a longitudinal axis of the tool passes through the estimated port location.
+
+13. A surgical robot as claimed in any preceding claim, wherein in the driven mode the control unit is configured to update the estimated port location in dependence on a lateral force sensed at the port.
+
+14. A surgical robot as claimed in any preceding claim, wherein the control unit is configured to enter the calibration mode automatically following insertion of the tool into the port in the compliant mode.
+
+15. A surgical robot as claimed in any preceding claim, further comprising the three-dimensional controller.

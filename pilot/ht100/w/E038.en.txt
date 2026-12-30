@@ -1,0 +1,163 @@
+NON-ORIENTED ELECTRICAL STEEL SHEET AND METHOD FOR PREPARING SAME
+
+TECHNICAL FIELD
+
+The present disclosure relates to a non-oriented electrical steel sheet and a method for preparing the same. More particularly, it relates to a non-oriented electrical steel sheet in which the contents of the segregating elements Sn, Sb and P are controlled in relation to one another, and in which a small amount of at least one of Ga and Ge is contained, so that the magnetic properties of the steel sheet can be improved.
+
+BACKGROUND ART
+
+A non-oriented electrical steel sheet is a soft magnetic material having relatively uniform magnetic properties in all directions within the plane of the sheet. It is widely used as a core material for rotating machines such as drive motors, industrial motors, compressor motors and generators, and for small transformers and other electrical equipment in which electrical energy is converted into mechanical energy or vice versa.
+
+The efficiency of such equipment depends strongly on the properties of the core material. The two properties of principal interest are iron loss and magnetic flux density. Iron loss is the energy dissipated as heat when the core is magnetized by an alternating field, and a lower iron loss results in a higher efficiency of the machine. Magnetic flux density is the degree of magnetization obtained under a given magnetizing field, and a higher magnetic flux density allows the same torque to be produced with a smaller exciting current, which reduces copper loss and permits the machine to be made smaller.
+
+To lower iron loss, elements that raise the electrical resistivity of steel, such as Si, Al and Mn, are commonly added. Increasing the amounts of these elements reduces eddy current loss, but it also lowers the saturation magnetic flux density and makes the steel harder and more brittle, so that cold rolling becomes difficult. Reducing the sheet thickness also lowers eddy current loss, but it raises the rolling load and lowers productivity.
+
+Another approach is to improve the crystallographic texture of the final sheet. Grains having a {100} plane parallel to the sheet surface are favorable for magnetization, whereas grains having a {111} plane parallel to the sheet surface are unfavorable. Elements such as Sn, Sb and P segregate at grain boundaries and at the surface of the steel, and they are known to suppress the nucleation and growth of the unfavorable orientations during annealing. Segregating elements may also suppress surface oxidation and nitridation during annealing.
+
+However, the effects of these elements are not simply additive. Sn, Sb and P compete with one another for sites at grain boundaries and surfaces. When their total amount or their mutual proportion is inappropriate, grain growth is excessively inhibited, hysteresis loss increases, or the steel becomes embrittled and breaks during cold rolling. Accordingly, there is a need for a non-oriented electrical steel sheet in which the segregating elements are used in a balanced manner and in which the texture can be improved further without impairing manufacturability.
+
+SUMMARY OF THE INVENTION
+
+Technical Problem
+
+An object of the present disclosure is to provide a non-oriented electrical steel sheet having low iron loss and high magnetic flux density.
+
+Another object of the present disclosure is to provide a method for preparing such a steel sheet with stable productivity.
+
+Technical Solution
+
+A non-oriented electrical steel sheet according to an exemplary embodiment of the present invention includes, by weight, Si: 2.0 to 3.5 %, Al: 0.3 to 2.5 %, Mn: 0.3 to 3.5 %, Sn: 0.0030 to 0.2 %, Sb: 0.0030 to 0.15 %, P: 0.0040 to 0.18 %, individually or in a total amount of 0.0005 to 0.03 % of at least one of Ga and Ge, and a remainder including Fe and unavoidable impurities, and satisfies Equation 1 below.
+
+Equation 1: 0.05≤Sn+Sb/P≤25
+
+In Equation 1, [Sn], [Sb] and [P] respectively represent the content (% by weight) of Sn, Sb and P. In the embodiments described below, the value of Equation 1 is evaluated as the ratio of the combined content of Sn and Sb to the content of P, that is, ([Sn]+[Sb])/[P].
+
+The steel sheet may further include at least one of C, S, N, Ti, Nb and V, each in an amount of 0.005 % by weight or less. The steel sheet may further include at least one of Cu, Ni and Cr in an amount of 0.05 % by weight or less each, and may further include at least one of Zr, Mo and V within the impurity ranges described below.
+
+A method for preparing a non-oriented electrical steel sheet according to another exemplary embodiment includes heating a slab having the above composition, hot rolling the heated slab to obtain a hot-rolled sheet, cold rolling the hot-rolled sheet to obtain a cold-rolled sheet, and final annealing the cold-rolled sheet. The method may further include annealing the hot-rolled sheet before cold rolling.
+
+Advantageous Effects
+
+According to the exemplary embodiments, the balance among Sn, Sb and P is controlled and a small amount of Ga and/or Ge is added, so that the development of textures favorable to magnetization is promoted. As a result, a non-oriented electrical steel sheet having a low iron loss and a high magnetic flux density can be obtained. Such a steel sheet can contribute to higher efficiency and smaller size of motors and generators.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+The terminology used herein is for describing particular embodiments only and is not intended to limit the invention. Singular forms include plural forms unless the context clearly indicates otherwise. The term "comprising" or "including" specifies the presence of stated features, regions, integers, steps, operations or elements and does not exclude the presence or addition of others. Unless otherwise stated, "%" means % by weight, and 1 ppm is 0.0001 % by weight. A numerical range expressed with "to" includes both end values.
+
+In an exemplary embodiment, further inclusion of an additional element means that the additional element replaces a corresponding amount of the Fe that forms the remainder.
+
+Composition of the steel sheet
+
+The reasons for limiting the content of each component are as follows.
+
+Si: 2.0 to 3.5 %
+
+Silicon increases the electrical resistivity of the steel and thereby reduces eddy current loss. When the Si content is less than 2.0 %, it is difficult to obtain a sufficiently low iron loss. When the Si content exceeds 3.5 %, the hardness of the steel increases and its ductility decreases, so that sheet fracture may occur during cold rolling, and the magnetic flux density is also lowered. The Si content may be, for example, 2.3 to 3.3 %.
+
+Al: 0.3 to 2.5 %
+
+Aluminum, like silicon, increases the electrical resistivity and reduces iron loss. It also combines with nitrogen to form coarse nitrides, which are less harmful to grain growth than fine precipitates. When the Al content is less than 0.3 %, the reduction in iron loss is insufficient and fine AlN may be formed. When the Al content exceeds 2.5 %, the magnetic flux density decreases, and problems may arise in steelmaking and continuous casting. The Al content may be, for example, 0.4 to 1.5 %.
+
+Mn: 0.3 to 3.5 %
+
+Manganese increases the electrical resistivity and combines with sulfur to form MnS. When the Mn content is less than 0.3 %, fine MnS precipitates may be formed and hinder grain growth. When the Mn content exceeds 3.5 %, the formation of textures unfavorable to magnetism is encouraged, the magnetic flux density decreases, and an austenite phase may be formed during heat treatment. The Mn content may be, for example, 0.5 to 2.0 %.
+
+Sn: 0.0030 to 0.2 %
+
+Tin segregates at grain boundaries and at the surface of the steel. It suppresses the nucleation of {111} oriented grains from grain boundaries during recrystallization and suppresses the formation of a surface oxide layer. When the Sn content is less than 0.0030 %, these effects are hardly obtained. When the Sn content exceeds 0.2 %, grain growth is inhibited, iron loss increases and rollability deteriorates. The Sn content may be, for example, 0.01 to 0.1 %.
+
+Sb: 0.0030 to 0.15 %
+
+Antimony also segregates at grain boundaries and at the surface and acts to improve the texture and to restrain the penetration of oxygen and nitrogen during annealing. When the Sb content is less than 0.0030 %, the effect is insufficient. When the Sb content exceeds 0.15 %, grain growth is excessively inhibited and the steel becomes brittle. The Sb content may be, for example, 0.005 to 0.08 %.
+
+P: 0.0040 to 0.18 %
+
+Phosphorus increases the electrical resistivity and, by segregating at grain boundaries, increases the proportion of grains having orientations favorable to magnetism. When the P content is less than 0.0040 %, the effect is insufficient. When the P content exceeds 0.18 %, grain boundary embrittlement occurs and cold rolling becomes difficult. The P content may be, for example, 0.01 to 0.1 %.
+
+Equation 1
+
+Sn, Sb and P all occupy grain boundaries and surfaces, but they differ in diffusion rate and in the temperature range in which each segregates most actively. P diffuses relatively quickly and reaches grain boundaries at an early stage of heating, whereas Sn and Sb, having larger atomic sizes, move more slowly and act in particular at the surface and at boundaries during the later stage. By controlling the relative amounts of these elements to satisfy Equation 1, the segregation sites can be shared among them so that texture improvement continues over a wide temperature range.
+
+When the value of Equation 1 is less than 0.05, P is present in excess relative to Sn and Sb, so that the steel is liable to be embrittled and the surface protecting effect of Sn and Sb is weak. When the value exceeds 25, Sn and Sb are present in excess relative to P, so that grain growth is suppressed and iron loss deteriorates. In some embodiments, the value of Equation 1 may be 0.2 to 10, and in further embodiments 0.5 to 5.
+
+Ga and Ge: 0.0005 to 0.03 % individually or in total
+
+Gallium and germanium are elements that segregate at grain boundaries in trace amounts and assist the texture improving action of Sn, Sb and P. In particular, when they are present together with Sn, Sb and P, the growth of grains having {111} orientations is further restrained, and the fraction of orientations favorable to magnetization is increased. Ga alone, Ge alone, or both may be added. When the amount of Ga or Ge added alone, or the total amount when both are added, is less than 0.0005 %, no appreciable effect is obtained. When the amount exceeds 0.03 %, grain growth is hindered, iron loss increases, and the cost of the alloy rises without a corresponding benefit. The amount may be, for example, 0.001 to 0.01 %.
+
+Other elements
+
+Carbon causes magnetic aging and combines with Ti, Nb and the like to form carbides that degrade magnetic properties. The C content may be 0.005 % or less, for example 0.003 % or less.
+
+Sulfur forms fine sulfides such as MnS and CuS that hinder domain wall movement and grain growth. The S content may be 0.005 % or less, for example 0.003 % or less.
+
+Nitrogen forms fine nitrides such as AlN and TiN. The N content may be 0.005 % or less, for example 0.003 % or less.
+
+Titanium, niobium and vanadium form fine carbides and nitrides and promote the development of unfavorable textures. Each of them may be limited to 0.005 % or less.
+
+Copper, nickel and chromium may be incorporated from scrap or other raw materials. Each of them may be 0.05 % or less. Zirconium and molybdenum may likewise be unavoidably contained, and each of them may be limited to 0.01 % or less.
+
+Microstructure
+
+The non-oriented electrical steel sheet may have a recrystallized ferrite microstructure. The average grain size may be, for example, 50 to 180 micrometers. When the grains are excessively small, hysteresis loss is large, and when they are excessively large, anomalous eddy current loss increases. The thickness of the steel sheet may be 0.10 to 0.65 mm, for example 0.20 to 0.50 mm. The steel sheet may further have an insulating coating on one or both surfaces.
+
+Magnetic properties
+
+The iron loss W15/50 is the loss measured when a magnetic flux density of 1.5 T is induced at a frequency of 50 Hz. The magnetic flux density B50 is the flux density induced under a magnetizing field of 5000 A/m. In an exemplary embodiment, a steel sheet having a thickness of 0.35 mm may have a W15/50 of 2.30 W/kg or less and a B50 of 1.66 T or more. These values are given as examples and vary with the Si, Al and Mn contents and the sheet thickness.
+
+Method for preparing the steel sheet
+
+First, molten steel is adjusted to the composition described above and continuously cast into a slab. Sn, Sb, P, Ga and Ge may be added as ferroalloys or as metals during secondary refining, after deoxidation, so that their recovery is stable.
+
+The slab is then heated. The heating temperature may be 1050 to 1200 degrees C. When the temperature is too high, precipitates such as AlN and MnS are redissolved and then precipitate finely during hot rolling, which hinders grain growth. When the temperature is too low, the rolling load becomes excessive.
+
+The heated slab is hot rolled to a thickness of, for example, 1.6 to 3.0 mm. The finish rolling temperature may be 800 to 1000 degrees C, and the hot-rolled sheet may be coiled at 700 degrees C or lower to limit surface oxidation and excessive phosphorus segregation during cooling of the coil.
+
+The hot-rolled sheet may be annealed at 850 to 1150 degrees C for 30 seconds to 5 minutes. This annealing coarsens the structure and increases the proportion of orientations favorable to magnetism in the cold-rolled and annealed product. The annealed sheet is then pickled.
+
+The sheet is cold rolled to the final thickness at a reduction of, for example, 70 to 95 %. A single cold rolling may be used, or two or more cold rollings with intermediate annealing may be used. For a composition having high Si and Al contents, warm rolling at a sheet temperature of about 100 to 250 degrees C may be applied to prevent fracture.
+
+The cold-rolled sheet is finally annealed at 850 to 1100 degrees C for 10 seconds to 5 minutes. The annealing atmosphere may be a non-oxidizing atmosphere, for example a mixture of hydrogen and nitrogen with a controlled dew point. During heating, the segregating elements move to grain boundaries and to the surface, restraining the nucleation and growth of unfavorable orientations while recrystallization proceeds. After final annealing, an organic, inorganic or composite organic-inorganic insulating coating may be applied and baked.
+
+Examples
+
+The following illustrative examples describe how embodiments may be carried out and evaluated. They are provided for explanation only, and the values stated are representative values that do not limit the scope of the invention.
+
+Slabs may be prepared by vacuum melting steels containing about 2.9 % Si, 0.8 % Al and 1.0 % Mn, with C, S, N and Ti each at 0.003 % or less, while varying the contents of Sn, Sb, P, Ga and Ge. Each slab is heated to 1150 degrees C, hot rolled to 2.3 mm, annealed at 1030 degrees C for 100 seconds, pickled, cold rolled to 0.35 mm and finally annealed at 1000 degrees C for 60 seconds in an atmosphere of 30 % hydrogen and 70 % nitrogen. Specimens are cut in the rolling direction and in the transverse direction, and the average values of W15/50 and B50 are determined with a single sheet tester.
+
+In a first inventive example, the steel contains 0.04 % Sn, 0.02 % Sb, 0.03 % P and 0.003 % Ga, giving a value of Equation 1 of 2.0. A W15/50 of about 2.10 W/kg and a B50 of about 1.69 T are representative for this composition. In a second inventive example, Ga is replaced with 0.003 % Ge, and in a third inventive example 0.002 % Ga and 0.002 % Ge are added together. Both are expected to show properties comparable to those of the first inventive example.
+
+In a first comparative example, the same base steel contains neither Ga nor Ge. The iron loss is expected to be higher and the magnetic flux density lower than in the inventive examples, for example about 2.25 W/kg and 1.67 T. In a second comparative example, 0.05 % Ga is added, which exceeds the upper limit; grain growth is hindered and iron loss increases. In a third comparative example, 0.005 % Sn, 0.003 % Sb and 0.17 % P give a value of Equation 1 of about 0.047, below the lower limit; edge cracking or fracture is liable to occur during cold rolling. In a fourth comparative example, 0.15 % Sn, 0.10 % Sb and 0.008 % P give a value of about 31, above the upper limit; grain growth is suppressed and iron loss deteriorates.
+
+These examples illustrate that favorable magnetic properties are obtained when the individual contents of Sn, Sb and P, their relation expressed by Equation 1, and the content of Ga and/or Ge are controlled together.
+
+The present invention is not limited to the above embodiments and examples and may be practiced in various other forms. Those skilled in the art will understand that changes can be made without departing from the technical spirit or essential features of the invention. The embodiments described above are therefore to be regarded in all respects as illustrative and not restrictive.
+
+CLAIMS
+
+1. A non-oriented electrical steel sheet comprising, by weight, Si: 2.0 to 3.5 %, Al: 0.3 to 2.5 %, Mn: 0.3 to 3.5 %, Sn: 0.0030 to 0.2 %, Sb: 0.0030 to 0.15 %, P: 0.0040 to 0.18 %, individually or in a total amount of 0.0005 to 0.03 % of at least one of Ga and Ge, and a remainder including Fe and unavoidable impurities, and satisfying Equation 1 below: 0.05≤Sn+Sb/P≤25 ([Sn], [Sb], and [P] respectively represent the content (% by weight) of Sn, Sb, and P.)
+
+2. The non-oriented electrical steel sheet of claim 1, wherein the amount of the at least one of Ga and Ge, individually or in total, is 0.001 to 0.01 % by weight.
+
+3. The non-oriented electrical steel sheet of claim 1, wherein the steel sheet comprises both Ga and Ge.
+
+4. The non-oriented electrical steel sheet of claim 1, wherein the value of Equation 1 is 0.2 to 10.
+
+5. The non-oriented electrical steel sheet of claim 1, comprising, by weight, Sn: 0.01 to 0.1 %, Sb: 0.005 to 0.08 %, and P: 0.01 to 0.1 %.
+
+6. The non-oriented electrical steel sheet of claim 1, further comprising at least one of C, S, N, Ti, Nb and V, each in an amount of 0.005 % by weight or less.
+
+7. The non-oriented electrical steel sheet of claim 1, further comprising at least one of Cu, Ni and Cr, each in an amount of 0.05 % by weight or less.
+
+8. The non-oriented electrical steel sheet of claim 1, wherein the steel sheet has an average grain size of 50 to 180 micrometers.
+
+9. The non-oriented electrical steel sheet of claim 1, wherein the steel sheet has a thickness of 0.10 to 0.65 mm.
+
+10. A method for preparing a non-oriented electrical steel sheet, the method comprising: heating a slab comprising, by weight, Si: 2.0 to 3.5 %, Al: 0.3 to 2.5 %, Mn: 0.3 to 3.5 %, Sn: 0.0030 to 0.2 %, Sb: 0.0030 to 0.15 %, P: 0.0040 to 0.18 %, individually or in a total amount of 0.0005 to 0.03 % of at least one of Ga and Ge, and a remainder including Fe and unavoidable impurities, and satisfying 0.05≤Sn+Sb/P≤25, wherein [Sn], [Sb], and [P] respectively represent the content (% by weight) of Sn, Sb, and P; hot rolling the heated slab to obtain a hot-rolled sheet; cold rolling the hot-rolled sheet to obtain a cold-rolled sheet; and final annealing the cold-rolled sheet.
+
+11. The method of claim 10, wherein the slab is heated at 1050 to 1200 degrees C.
+
+12. The method of claim 10, further comprising annealing the hot-rolled sheet at 850 to 1150 degrees C before the cold rolling.
+
+13. The method of claim 10, wherein the cold rolling is performed at a reduction of 70 to 95 %.
+
+14. The method of claim 10, wherein the final annealing is performed at 850 to 1100 degrees C for 10 seconds to 5 minutes.

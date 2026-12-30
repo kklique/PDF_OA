@@ -1,0 +1,134 @@
+SELF-MOVING APPARATUS, CHARGING STATION, AUTOMATIC WORKING SYSTEM AND INSECT INHIBITION DEVICE
+
+TECHNICAL FIELD
+
+The present invention relates to an insect suppression device, and further relates to a self-moving device, a charging station and an automatic working system on which the insect suppression device is mounted.
+
+BACKGROUND ART
+
+Mosquitoes, flies, midges, ticks and similar insects are a persistent nuisance in gardens, courtyards, lawns, terraces and indoor living spaces. Their bites cause itching and discomfort, and some species carry diseases. During warm and humid seasons, insects often make it unpleasant or unsafe for a user to spend time outdoors.
+
+Known countermeasures include mosquito coils, electrically heated repellent mats and liquids, ultraviolet trap lamps, electric grids and hand-held sprayers. Coils, heaters and lamps are usually placed at a fixed position, so that their effective range is limited to a small region around that position. To protect a large lawn or courtyard, the user has to buy several units and distribute them, and has to lay power cables or replace batteries at many places. Manual spraying can cover a larger area, but it is labor intensive, it exposes the user to the agent being sprayed, and it has to be repeated regularly. Automatic misting systems with fixed nozzles require piping to be installed around the property, and they release agent along fixed lines regardless of where insects actually gather.
+
+Self-moving devices such as robotic lawn mowers and robotic cleaners are now widely used. They travel autonomously within a working area, avoid obstacles and return to a charging station to replenish energy. Such devices already provide a mobile platform, a power supply and a controller, but they are ordinarily limited to tasks such as cutting grass or cleaning floors.
+
+SUMMARY OF THE INVENTION
+
+An object of the present invention is to provide a self-moving device capable of suppressing insects over a large working area with little or no intervention by the user.
+
+To achieve this object, a self-moving device is provided which moves in a working area and performs a working task. The self-moving device comprises a body and a movement module that is mounted on the body and drives the self-moving device to move. The self-moving device further comprises an insect suppression device mounted to the body, and a control module that controls the movement module to move and controls the insect suppression device to work.
+
+The insect suppression device may suppress insects by one or more of repelling, attracting, capturing and killing them. It may, for example, comprise a container holding a repellent or insecticidal agent together with an atomizing, spraying or heating unit for releasing the agent. It may alternatively or additionally comprise an attractant source, such as an ultraviolet lamp, a heat source or a carbon dioxide source, combined with a suction fan, an adhesive surface or an electric grid. It may also comprise an acoustic emitter.
+
+The self-moving device may further comprise an environment detection module that detects at least one of temperature, humidity, illuminance, rainfall, wind, time, the presence of a person or animal, and insect activity. The control module starts, stops or adjusts the insect suppression device according to the detection result.
+
+A charging station for a self-moving device is also provided. The charging station comprises a base, a charging terminal for supplying electric energy to the self-moving device, and an insect suppression device. The charging station may further supply the self-moving device with a consumable agent.
+
+An automatic working system is also provided, comprising the self-moving device and the charging station, wherein at least one of the two is provided with the insect suppression device.
+
+The beneficial effects of the invention include the following. The self-moving device can move autonomously in the working area and perform an insect suppression task. It has a wide coverage area, works flexibly and is highly efficient. Automatic control can be implemented, thereby freeing the user from the harassment of insects. Where the insect suppression device is combined with a device that already mows or cleans, the movement module, power supply and controller are shared, which reduces cost and the number of separate appliances.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a schematic view of an automatic working system according to an embodiment of the invention.
+FIG. 2 is a schematic side view, partly in section, of a self-moving device carrying a spraying type insect suppression device.
+FIG. 3 is a block diagram of the control arrangement of the self-moving device.
+FIG. 4 is a schematic view of an insect suppression device of the attracting and capturing type.
+FIG. 5 is a schematic view of a charging station provided with an insect suppression device.
+FIG. 6 is a flowchart of a method of operating the automatic working system.
+
+DETAILED DESCRIPTION
+
+The invention is described below with reference to the drawings. The embodiments are illustrative, and features of different embodiments may be combined where they are not incompatible.
+
+Automatic working system
+
+Referring to FIG. 1, the automatic working system 100 comprises a self-moving device 1 and a charging station 2, and operates within a working area 3. The working area 3 is, for example, a lawn surrounding a house. It is delimited by a boundary 4, which may be a buried wire carrying a signal, a fence, the visible edge between grass and non-grass surfaces, or a virtual boundary stored as map coordinates. The charging station 2 is arranged on the boundary 4 or inside the working area 3 and is connected to a mains supply or to a solar panel.
+
+The self-moving device 1 may be a dedicated insect suppression robot. It may also be a robotic lawn mower, a floor cleaning robot, a pool-side cleaning robot or a garden watering robot that additionally carries the insect suppression device. In the following, a robotic lawn mower is taken as an example.
+
+Self-moving device
+
+Referring to FIG. 2, the self-moving device 1 comprises a body 10, a movement module 20, a working module 30, an energy module 40, a control module 50 and an insect suppression device 60.
+
+The body 10 includes a chassis and a housing that protects the internal components against rain and dirt. The movement module 20 comprises a pair of driving wheels 21 at the rear of the chassis, each driven by its own drive motor 22, and one or more supporting wheels 23 at the front. By rotating the two driving wheels at equal or different speeds, the self-moving device travels straight, turns or rotates in place. Tracks or other traveling members may be used instead of wheels.
+
+The working module 30 comprises a cutting disc 31 driven by a cutting motor 32 and arranged under the chassis. The energy module 40 comprises a rechargeable battery pack 41 and charging contacts 42 arranged to mate with the charging station 2.
+
+Insect suppression device
+
+In the embodiment of FIG. 2, the insect suppression device 60 is of the spraying type. It comprises a liquid container 61, a pump 62, a delivery pipe 63 and at least one nozzle 64. The container 61 holds a repellent or insecticidal liquid, for example a plant-derived essential oil diluted in water or a water-based pyrethroid preparation. The pump 62 draws liquid from the container 61 and delivers it through the pipe 63 to the nozzle 64. The nozzle 64 may be directed upward or obliquely rearward, so that the mist is dispersed into the space occupied by flying insects, or downward toward the grass, where mosquitoes rest during the day and ticks wait for hosts.
+
+The container 61 is detachably mounted in a recess of the body 10 and is provided with a filling port 65, so that the user can refill or exchange it. A level sensor 66 detects the remaining quantity of liquid. When the quantity falls below a set value, the control module 50 stops the pump 62 and either notifies the user or causes the self-moving device to travel to the charging station 2 for replenishment.
+
+In a variant, the pump and nozzle are replaced by an ultrasonic atomizing element whose fine droplets are carried away by a small fan. In another variant, the agent is a solid mat or a liquid taken up by a wick, which is heated by an electric heating element so that the active substance evaporates. Heating consumes little agent and is suited to long periods of low-intensity repellence. Spraying delivers a larger dose quickly and is suited to treating a particular spot.
+
+Referring to FIG. 4, the insect suppression device 60 may instead be of the attracting and capturing type. A housing 67 mounted on top of the body 10 contains a light source 68 emitting ultraviolet light, a suction fan 69 and a removable collection box 70 with a mesh wall. Insects approaching the light source are drawn into an inlet by the airflow and retained in the collection box, where they dry out in the air stream. A grille over the inlet prevents fingers and leaves from reaching the fan. An electric grid surrounding the light source, or an adhesive sheet behind it, may be used in place of the fan and box. Heat or carbon dioxide released near the inlet increases the attraction for blood-feeding insects. Because this form of the device releases no chemical, it is suitable for areas used by children or pets.
+
+The insect suppression device 60 may be formed as a self-contained unit attached to the body 10 by a snap-fit or a rail. The unit has an electrical connector that mates with a connector on the body, through which it receives power and control signals and reports its type. The user can thus fit the unit during the insect season, remove it in winter, or exchange a spraying unit for a capturing unit.
+
+Control module and sensors
+
+Referring to FIG. 3, the control module 50 is connected to the drive motors 22, the cutting motor 32, the insect suppression device 60, a navigation unit 51, an environment detection module 52, a communication unit 53 and a memory 54. The control module may be implemented as one microcontroller or as several cooperating processors.
+
+The navigation unit 51 determines the position and heading of the self-moving device using one or more of a boundary signal sensor, an odometer, an inertial measurement unit, satellite positioning and a camera. Collision and proximity sensors detect obstacles. The memory 54 stores a map of the working area 3, in which the user can mark sub-areas.
+
+The environment detection module 52 may include a temperature and humidity sensor, a light sensor, a rain sensor, a passive infrared sensor, a camera and a microphone. Insect activity can be estimated from the number of insects appearing in camera images, from the wing-beat sound picked up by the microphone, or from the number of discharge events of the electric grid. The communication unit 53 exchanges data with a mobile terminal of the user, through which the user can set schedules, designate sub-areas, switch the insect suppression device on or off and receive notifications about the agent level or a full collection box.
+
+Operating modes
+
+The control module 50 may operate the insect suppression device 60 together with the working module 30 or separately from it. In a combined mode, the self-moving device suppresses insects while mowing. In a dedicated mode, the cutting motor 32 is stopped and the device travels solely for insect suppression, which saves energy and avoids cutting noise in the evening.
+
+The travel pattern may be a random path, parallel rows, a spiral, or a circuit along the boundary 4. A boundary circuit is useful for laying a repellent band around the working area. The device may also remain for a set dwell time at marked locations such as a seating area, a pond edge, a shrub bed or a drain, where insects tend to gather.
+
+The control module selects the operating time and intensity from the detected conditions. For example, mosquito activity is high around dusk and dawn in warm, humid and still air, so the control module may increase the spray quantity or the running time of the fan under these conditions. When rain is detected, or wind exceeds a threshold, spraying is suspended because the agent would be washed away or blown off. When a person or animal is detected within a set distance, the pump 62 and the electric grid are switched off, and the device moves away or waits. Spraying also stops immediately if the device is lifted or tilted beyond a set angle.
+
+By recording the positions at which high insect activity has been detected, the control module builds up a distribution over the map. On later runs it visits the positions of high activity first and treats them more intensively, while passing through quiet areas with the suppression device idle.
+
+Charging station
+
+Referring to FIG. 5, the charging station 2 comprises a base 80, a charging terminal 81 that contacts the charging contacts 42, and a post 82. An insect suppression device 90 is arranged on the post at a height at which insects fly. It may be of any of the types described above. Since the station is connected to a continuous power supply, it can operate the insect suppression device for long periods, for instance through the night, while the self-moving device is docked. A station controller 83 controls the device 90 and communicates with the control module 50.
+
+The charging station may further comprise a reservoir 84 holding a larger stock of agent, a refill pump 85 and a refill coupling 86. When the self-moving device docks, the coupling 86 engages the filling port 65, and agent is transferred until the level sensor 66 reports that the container is full. The coupling has a self-closing valve to prevent dripping when the device leaves. The charging station may also be provided with an insect suppression device even where the self-moving device has none.
+
+Method of operation
+
+Referring to FIG. 6, in step S1 the control module determines whether a scheduled time has arrived or an activity threshold has been exceeded. In step S2 it checks the battery charge, the agent level and the weather conditions. If these are satisfactory, the self-moving device leaves the charging station in step S3 and travels the planned path while operating the insect suppression device in step S4. In step S5 the control module monitors for persons, animals, rain, low battery and low agent level, and pauses or ends the task accordingly. In step S6 the device returns to the charging station, recharges and, where necessary, takes on agent. While it is docked, the insect suppression device of the station may be operated in step S7, so that protection continues between runs.
+
+Example
+
+In one example, the working area is a lawn of about 400 square meters. The user marks a patio and a pond edge as priority sub-areas and schedules a run beginning half an hour before sunset. The self-moving device first travels once along the boundary while spraying a plant-derived repellent, then moves to the patio and the pond edge and runs its ultraviolet capturing unit there for ten minutes each, provided that no person is detected. It then returns to the charging station, whose own capturing unit continues to operate until midnight. The quantities and durations in this example can be changed to suit the size of the area and the local insect population.
+
+The above embodiments express only several implementations of the invention and are not to be understood as limiting its scope. A person of ordinary skill in the art may make variations and improvements without departing from the concept of the invention, and these fall within the scope of protection defined by the claims.
+
+CLAIMS
+
+1. A self-moving device, moving in a working area and performing a working task, wherein the self-moving device comprises: a body; a movement module, mounted on the body, and driving the self-moving device to move, wherein the self-moving device comprises: an insect suppression device, mounted to the body; and a control module, controlling the movement module to move, and controlling the insect suppression device to work.
+
+2. The self-moving device according to claim 1, wherein the insect suppression device comprises a container for holding a repellent or insecticidal agent and a release unit for releasing the agent by spraying, atomizing or heating.
+
+3. The self-moving device according to claim 2, further comprising a level sensor for detecting a remaining quantity of the agent, wherein the control module stops the release unit or returns the self-moving device to a charging station when the remaining quantity is below a set value.
+
+4. The self-moving device according to claim 1, wherein the insect suppression device comprises an attractant source and at least one of a suction fan with a collection box, an electric grid and an adhesive surface.
+
+5. The self-moving device according to claim 1, wherein the insect suppression device is detachably mounted to the body and is electrically connected to the control module through a connector.
+
+6. The self-moving device according to claim 1, further comprising an environment detection module for detecting at least one of temperature, humidity, illuminance, rainfall, wind and insect activity, wherein the control module starts, stops or adjusts the insect suppression device according to a detection result.
+
+7. The self-moving device according to claim 1, further comprising a sensor for detecting a person or an animal, wherein the control module stops or restricts operation of the insect suppression device when a person or an animal is detected within a set distance.
+
+8. The self-moving device according to claim 1, wherein the control module controls the self-moving device to travel along a boundary of the working area or to dwell at a designated location while the insect suppression device works.
+
+9. The self-moving device according to claim 6, wherein the control module records positions of insect activity and preferentially moves the self-moving device to positions of high insect activity.
+
+10. The self-moving device according to claim 1, further comprising a cutting module mounted to the body, wherein the control module operates the insect suppression device during mowing or separately from mowing.
+
+11. A charging station for a self-moving device, comprising a base, a charging terminal for supplying electric energy to the self-moving device, and an insect suppression device.
+
+12. The charging station according to claim 11, further comprising a reservoir for an agent and a refill coupling for transferring the agent to a container of the self-moving device when the self-moving device is docked.
+
+13. An automatic working system, comprising the self-moving device according to claim 1 and a charging station for supplying electric energy to the self-moving device.
+
+14. The automatic working system according to claim 13, wherein the charging station is provided with a further insect suppression device.
+
+15. The automatic working system according to claim 14, wherein the further insect suppression device is operated while the self-moving device is docked at the charging station.

@@ -1,0 +1,111 @@
+GRAIN-ORIENTED ELECTRICAL STEEL SHEET AND MAGNETIC DOMAIN REFINING METHOD THEREFOR
+
+TECHNICAL FIELD
+
+The present invention relates to a grain-oriented electrical steel sheet and a magnetic domain refining method therefor. More particularly, the present invention relates to a grain-oriented electrical steel sheet in which a groove and a thermal shock portion are formed close to each other on a surface of the sheet, so that iron loss is reduced and the reduction remains useful after further processing, and to a method of refining the magnetic domains of such a sheet.
+
+BACKGROUND ART
+
+A grain-oriented electrical steel sheet is a soft magnetic material in which the crystal grains have the so-called Goss orientation, that is, the {110} plane is parallel to the rolled surface and the <001> axis is parallel to the rolling direction. Because the axis of easy magnetization is aligned with the rolling direction, the material exhibits high magnetic flux density and low iron loss when magnetized in that direction, and it is widely used for iron cores of transformers, large rotating machines and other electromagnetic equipment.
+
+The iron loss of such a sheet consists mainly of hysteresis loss and eddy current loss. Hysteresis loss can be reduced by improving the degree of orientation and the purity of the steel. Eddy current loss, and in particular the anomalous eddy current loss associated with domain wall motion, increases with the width of the 180 degree magnetic domains. Since highly oriented material tends to have coarse grains and wide domains, various techniques have been proposed for narrowing the domains artificially. These techniques are generally referred to as magnetic domain refining.
+
+Magnetic domain refining is broadly divided into a temporary type and a permanent type according to whether the effect survives stress relief annealing. In temporary refining, local thermal stress is applied to the surface by a laser beam, a plasma jet or an electron beam. The stress creates closure domains which, in turn, reduce the spacing of the 180 degree domain walls. The method is productive and gives a large improvement in iron loss, but the effect largely disappears when the sheet is heated to a temperature at which the stress is relieved, as happens in the manufacture of wound cores.
+
+In permanent refining, grooves are formed in the surface by etching, by mechanical pressing with a toothed roll, or by laser or electron beam irradiation at high energy density. The free magnetic poles generated at the groove walls refine the domains, and the effect is maintained after stress relief annealing. However, the improvement obtained from grooves alone is usually smaller than that obtained by thermal treatment, and the removal of metal lowers the magnetic flux density as the grooves are made deeper.
+
+It has been considered to apply both kinds of treatment to one sheet. When the groove lines and the thermal shock lines are placed without regard to each other, however, the two effects do not combine efficiently. A region between a groove and a distant thermal shock line behaves as though two independent disturbances were present, each contributing its own increase in hysteresis loss and its own decrease in flux density, while the benefit to domain width saturates. There is therefore a need for an arrangement in which the two treatments cooperate.
+
+SUMMARY OF THE INVENTION
+
+Technical Problem
+
+An object of the present invention is to provide a grain-oriented electrical steel sheet having low iron loss and a small loss of magnetic flux density, by controlling the positional relationship between a groove and a thermal shock portion.
+
+Technical Solution
+
+A grain-oriented electrical steel sheet according to an embodiment of the present invention includes a groove on a line formed on one surface of an electrical steel sheet in a direction crossing a rolling direction, and a thermal shock portion on a line formed on one surface of the electrical steel sheet in the direction crossing the rolling direction, wherein a distance between the groove and the thermal shock portion is 1 mm or less.
+
+The groove and the thermal shock portion may be formed on the same surface of the sheet, or on opposite surfaces. The distance may be 0.05 mm to 1 mm. The thermal shock portion may also overlap the groove, in which case the distance is taken to be zero. A plurality of grooves and a plurality of thermal shock portions may be arranged at intervals along the rolling direction.
+
+A magnetic domain refining method according to another embodiment includes preparing a grain-oriented electrical steel sheet, forming a linear groove on one surface of the sheet in a direction crossing the rolling direction, and forming a linear thermal shock portion on one surface of the sheet in that direction at a position within 1 mm of the groove.
+
+Advantageous Effects
+
+According to the embodiments, the domain refining actions of the groove and of the thermal shock portion are concentrated in a narrow band of the sheet. Iron loss is therefore lowered further than with either treatment alone, while the area affected by processing is kept small and the reduction in magnetic flux density is limited. Even if the stress of the thermal shock portion is later relaxed by annealing, the groove remains and continues to provide a domain refining effect.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a schematic perspective view of a grain-oriented electrical steel sheet according to an embodiment of the present invention.
+
+FIG. 2 is a schematic cross-sectional view, taken along the rolling direction, showing a groove and a thermal shock portion formed on the same surface.
+
+FIG. 3 is a schematic cross-sectional view showing an embodiment in which the groove and the thermal shock portion are formed on opposite surfaces.
+
+FIG. 4 is a flowchart of a magnetic domain refining method according to an embodiment of the present invention.
+
+DETAILED DESCRIPTION
+
+Referring to FIG. 1, a grain-oriented electrical steel sheet according to an embodiment has a rolling direction (RD), a transverse direction (TD) and a thickness direction (ND). On one surface of the sheet, a groove extends as a line in a direction crossing the rolling direction, and a thermal shock portion likewise extends as a line in a direction crossing the rolling direction.
+
+The groove is a region from which a part of the base steel has been removed or displaced so that the surface is recessed relative to its surroundings. The thermal shock portion is a region that has been rapidly heated and cooled, or otherwise locally excited, so that residual stress and an associated closure domain structure exist in it without substantial removal of metal. The thermal shock portion can be identified by observing the magnetic domains, for example with a magnetic domain viewer using a magnetic colloid, or by measuring the distribution of residual strain by X-ray diffraction or electron backscatter diffraction.
+
+The direction of each line may make an angle of 75 to 105 degrees with the rolling direction. When the angle departs greatly from a right angle, the component of the magnetic pole density effective for dividing the 180 degree domains decreases. The groove line and the thermal shock line are preferably substantially parallel to each other, for example with a difference in direction of 5 degrees or less.
+
+The distance between the groove and the thermal shock portion is measured along the rolling direction between the center of the width of the groove and the center of the width of the thermal shock portion. Where the two lines are formed on opposite surfaces, the distance is measured between the positions obtained by projecting both centers onto a single plane parallel to the sheet surface.
+
+In the present embodiment, the distance is 1 mm or less. Within this range, the closure domains induced by the thermal stress and the magnetic poles generated at the walls of the groove act on substantially the same part of each 180 degree domain. Nucleation of new domain walls is thereby promoted where the two disturbances reinforce one another. When the distance exceeds 1 mm, the two portions act as separate sources of disturbance, so that hysteresis loss and magnetizing current increase without a corresponding further decrease in eddy current loss.
+
+The distance may preferably be 0.05 mm to 0.7 mm, and more preferably 0.1 mm to 0.5 mm. A distance of zero, in which the thermal shock is applied directly on the groove, is also within the scope of the invention. In that case, however, the thinned steel at the bottom of the groove receives additional heat, and the irradiation energy is preferably lowered so that remelting does not damage the underlying orientation. A small offset is therefore advantageous when high energy density is used for the thermal shock.
+
+The groove may have a depth of 3 to 40 micrometers. A depth of less than 3 micrometers produces too few magnetic poles to refine the domains, whereas a depth exceeding 40 micrometers reduces the effective cross section of the magnetic path and lowers the flux density. The depth may also be expressed as 2 to 15 percent of the sheet thickness. The width of the groove may be 10 to 200 micrometers. A solidified layer formed by resolidification of molten steel may be present under the bottom of a groove formed by a beam, and the thickness of this layer is preferably 3 micrometers or less.
+
+The width of the thermal shock portion, measured in the rolling direction, may be 20 to 500 micrometers. Grooves may be repeated along the rolling direction at a pitch of 2 to 10 mm, and thermal shock portions may be repeated at the same pitch so that every groove has a neighboring thermal shock portion within 1 mm.
+
+Referring to FIG. 2, the groove and the thermal shock portion are both provided on the upper surface of the sheet. This arrangement allows both treatments to be applied from one side, and the relative position is readily controlled. Referring to FIG. 3, the groove is provided on one surface and the thermal shock portion on the opposite surface. In this arrangement, the thermal treatment does not strike the groove even when the projected distance is very small, and damage to the coating near the groove is avoided. In either case, the wording "formed on one surface" identifies the surface on which the respective portion is provided and does not require the two surfaces so identified to be different or the same.
+
+Referring to FIG. 4, a magnetic domain refining method is described. First, a grain-oriented electrical steel sheet is prepared. The sheet may be produced by a known route in which a slab containing, by weight, 2.0 to 4.5 percent silicon, together with carbon, manganese, acid-soluble aluminum, nitrogen and the balance iron and unavoidable impurities, is reheated, hot rolled, annealed, cold rolled to a final thickness of 0.15 to 0.35 mm, subjected to decarburization and nitriding annealing, coated with an annealing separator mainly composed of MgO, and subjected to secondary recrystallization annealing.
+
+Next, a groove is formed. The groove may be formed after cold rolling and before decarburization annealing, after secondary recrystallization annealing, or after the insulating coating has been applied. Laser irradiation, electron beam irradiation, electrolytic etching through a patterned resist, or pressing with a toothed roll may be used. When a laser is used, a continuous wave fiber laser with a power of 500 W to 10 kW may be scanned across the sheet, and an assist gas may be blown onto the irradiated spot to remove molten metal. When the groove is formed after coating, a further coating may be applied to restore insulation and corrosion resistance.
+
+Then a thermal shock portion is formed. A continuous wave or pulsed laser, an electron beam, or a plasma jet may be used. The energy density is selected so that residual stress is introduced without forming a groove and preferably without breaking the insulating coating. For example, a continuous wave laser may be applied with a linear energy of 5 to 50 J/m and an elongated beam spot whose long axis is aligned with the scanning direction.
+
+To keep the distance at 1 mm or less, the position of the previously formed groove may be detected by an optical sensor, such as a line camera or a laser displacement meter, placed upstream of the thermal shock device. The detected position and the line speed are fed to a controller, which adjusts the timing and inclination of the scan.
+
+EXAMPLES
+
+A grain-oriented electrical steel sheet having a thickness of 0.23 mm, which had completed secondary recrystallization annealing and insulation coating, was prepared. Grooves having a depth of about 15 micrometers and a width of about 50 micrometers were formed with a continuous wave laser at a pitch of 4 mm in a direction at 90 degrees to the rolling direction, and the surface was recoated. Thermal shock lines were then formed on the same surface with a continuous wave laser at the same pitch, while the offset from each groove was varied. Iron loss W17/50 and magnetic flux density B8 were measured with a single sheet tester.
+
+The untreated sheet had a W17/50 of 0.92 W/kg and a B8 of 1.91 T. A comparative sample having only grooves had a W17/50 of 0.80 W/kg and a B8 of 1.89 T, and a comparative sample having only thermal shock lines had a W17/50 of 0.78 W/kg and a B8 of 1.91 T.
+
+The samples having both treatments at offsets of 0, 0.3, 0.6 and 1.0 mm had W17/50 values of 0.73, 0.70, 0.72 and 0.74 W/kg, respectively, and each had a B8 of about 1.89 T. Comparative samples with offsets of 1.5 mm and 2.0 mm had W17/50 values of 0.78 and 0.79 W/kg and B8 values of 1.88 T.
+
+These results show that placing the thermal shock portion within 1 mm of the groove gives a lower iron loss than either single treatment and than combined treatment at a larger separation. The lowest value was obtained at an intermediate offset, which is consistent with the preference for a small but nonzero distance when both portions are on the same surface.
+
+While preferred embodiments have been described above, the invention is not limited thereto. Various modifications can be made within the scope of the claims, the detailed description and the accompanying drawings, and such modifications also belong to the scope of the invention.
+
+CLAIMS
+
+1. A grain-oriented electrical steel sheet, comprising: a groove on a line formed on one surface of an electrical steel sheet in a direction crossing a rolling direction; and a thermal shock portion on a line formed on one surface of the electrical steel sheet in the direction crossing the rolling direction, wherein a distance between the groove and the thermal shock portion is 1 mm or less.
+
+2. The grain-oriented electrical steel sheet of claim 1, wherein the distance between the groove and the thermal shock portion is 0.05 mm to 0.7 mm.
+
+3. The grain-oriented electrical steel sheet of claim 1, wherein the groove and the thermal shock portion are formed on the same surface of the electrical steel sheet.
+
+4. The grain-oriented electrical steel sheet of claim 1, wherein the groove is formed on a first surface of the electrical steel sheet and the thermal shock portion is formed on a second surface opposite to the first surface.
+
+5. The grain-oriented electrical steel sheet of claim 1, wherein the groove has a depth of 3 to 40 micrometers and a width of 10 to 200 micrometers.
+
+6. The grain-oriented electrical steel sheet of claim 1, wherein each of the line of the groove and the line of the thermal shock portion makes an angle of 75 to 105 degrees with the rolling direction.
+
+7. The grain-oriented electrical steel sheet of claim 1, wherein a plurality of grooves and a plurality of thermal shock portions are arranged along the rolling direction at a pitch of 2 to 10 mm.
+
+8. A magnetic domain refining method for a grain-oriented electrical steel sheet, the method comprising: preparing a grain-oriented electrical steel sheet; forming a groove on a line on one surface of the electrical steel sheet in a direction crossing a rolling direction; and forming a thermal shock portion on a line on one surface of the electrical steel sheet in the direction crossing the rolling direction, wherein a distance between the groove and the thermal shock portion is 1 mm or less.
+
+9. The method of claim 8, wherein the groove is formed by laser irradiation, electron beam irradiation, electrolytic etching, or pressing with a toothed roll.
+
+10. The method of claim 8, wherein the thermal shock portion is formed by irradiation with a laser, an electron beam, or a plasma jet.
+
+11. The method of claim 8, wherein forming the thermal shock portion comprises detecting a position of the groove and adjusting an irradiation position according to the detected position.
+
+12. The method of claim 8, wherein the groove is formed before secondary recrystallization annealing and the thermal shock portion is formed after the secondary recrystallization annealing.

@@ -1,0 +1,135 @@
+WATER-SOLUBLE CELLULOSE ETHER AND METHOD FOR PRODUCING THE SAME
+
+TECHNICAL FIELD
+
+The present invention relates to a method for producing a sieved water-soluble cellulose ether, and to a water-soluble cellulose ether. More particularly, the invention relates to a production method in which a pulverized water-soluble cellulose ether is classified on a sieve whose mesh surface carries a coating of an inorganic metal compound.
+
+BACKGROUND ART
+
+Water-soluble cellulose ethers, such as methyl cellulose, hydroxypropyl methyl cellulose and hydroxyethyl cellulose, are obtained by etherifying pulp-derived cellulose. They are used as thickeners, binders, film formers, water retention agents and dispersion stabilizers in building materials, pharmaceuticals, foods, cosmetics and polymerization processes. In many of these uses the cellulose ether is supplied as a powder, and the particle size of the powder strongly affects how it performs. A finer powder generally dissolves faster, mixes more uniformly with other powders such as active ingredients or excipients, and gives tablets or films with fewer defects.
+
+A water-soluble cellulose ether after etherification, washing and drying is normally pulverized and then passed through a sieve to remove coarse particles. The pulverized product, however, often contains elongated, fibrous particles that originate from the fiber structure of the pulp. These particles tend to lie across the openings of a sieve, to become entangled with one another and to form a mat on the mesh. The powder also tends to become electrostatically charged during pulverization and sieving, so that fine particles adhere to the wires of the mesh. As a result the openings become blocked, the amount passing per unit time falls, and the operation has to be interrupted to clean the sieve.
+
+Several measures have been proposed against this problem. Ultrasonic vibration may be applied to the mesh, balls or sliders may be placed beneath the screen to knock off adhering particles, or compressed air may be blown against the mesh from below. Air-jet sieves and air classifiers may also be used. Each of these measures requires additional equipment or a dedicated apparatus, increases the investment and maintenance cost, and in some cases causes wear of the mesh or contamination of the product with fragments. Lowering the feed rate or enlarging the sieving area reduces the frequency of blocking but sacrifices productivity.
+
+There is therefore a demand for a method that allows a water-soluble cellulose ether having a small particle size to be obtained efficiently with ordinary sieving equipment.
+
+SUMMARY OF THE INVENTION
+
+Problem to be Solved
+
+An object of the present invention is to provide a method for efficiently producing a water-soluble cellulose ether without using a special apparatus. Another object is to provide a novel water-soluble cellulose ether that has good powder properties and dissolves well.
+
+Means for Solving the Problem
+
+The present inventors have made intensive studies and have found that when a pulverized water-soluble cellulose ether is sieved on a sieve whose mesh surface is coated with an inorganic metal compound, blocking of the openings is markedly suppressed and the amount of powder passing through the sieve per unit area and unit time increases. The present invention has been completed on the basis of this finding.
+
+Accordingly, the invention provides a method for producing a sieved water-soluble cellulose ether, comprising a first pulverization step of pulverizing a water-soluble cellulose ether to obtain a first pulverization product, and a first sieving step of sieving the first pulverization product by using a first sieve whose mesh surface is coated with an inorganic metal compound to obtain a first-sieve-passed water-soluble cellulose ether.
+
+The invention also provides a water-soluble cellulose ether obtainable by the above method, the particles of which have a reduced content of coarse and elongated particles.
+
+Effects of the Invention
+
+According to the invention, a water-soluble cellulose ether of controlled particle size can be produced with high throughput using a conventional sieving machine, merely by replacing an uncoated screen with a coated one. Interruptions for cleaning are reduced, and the yield of the passed fraction is improved. The obtained powder is suitable for applications requiring rapid dissolution and uniform mixing.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a flow diagram showing an embodiment of the production method, including a first pulverization step, a first sieving step and optional steps of re-pulverizing and re-sieving the material retained on the first sieve.
+
+FIG. 2 is a schematic enlarged cross-sectional view of a wire of the mesh of the first sieve, showing a base wire and a coating layer of an inorganic metal compound formed on its surface.
+
+DETAILED DESCRIPTION OF THE EMBODIMENTS
+
+Water-soluble cellulose ether
+
+The water-soluble cellulose ether used as a starting material is not particularly limited, and may be a nonionic or ionic cellulose ether. Examples of nonionic cellulose ethers include alkyl celluloses such as methyl cellulose; hydroxyalkyl celluloses such as hydroxyethyl cellulose and hydroxypropyl cellulose; and hydroxyalkyl alkyl celluloses such as hydroxypropyl methyl cellulose, hydroxyethyl methyl cellulose and hydroxyethyl ethyl cellulose. An example of an ionic cellulose ether is a salt of carboxymethyl cellulose. Nonionic cellulose ethers are preferred, and methyl cellulose and hydroxypropyl methyl cellulose are particularly preferred.
+
+For methyl cellulose, the degree of substitution with methoxy groups is preferably from 1.00 to 2.20, more preferably from 1.20 to 2.00. For hydroxypropyl methyl cellulose, the degree of substitution with methoxy groups is preferably from 1.00 to 2.20, and the molar substitution with hydroxypropoxy groups is preferably from 0.10 to 0.60. These values can be determined by the method for hypromellose described in the Japanese Pharmacopoeia.
+
+The viscosity of a 2 percent by mass aqueous solution of the cellulose ether at 20 degrees Celsius is not particularly limited, and may be, for example, from 2 to 200,000 mPa s. The invention is particularly effective for grades of relatively high viscosity, which are difficult to pulverize and tend to yield fibrous particles.
+
+The water-soluble cellulose ether fed to the first pulverization step may be a dried product in the form of granules, lumps or coarse powder, obtained by a known process in which pulp is treated with an alkali, reacted with an etherifying agent, washed, and then dewatered and dried. A commercially available product may also be used. The water content of the material at the time of pulverization is preferably from 0.5 to 10 percent by mass. A water content within this range suppresses excessive static charging while avoiding softening and sticking of the particles. A hydrated material having a higher water content may also be used when pulverization and drying are carried out simultaneously.
+
+First pulverization step
+
+In the first pulverization step, the water-soluble cellulose ether is pulverized to obtain the first pulverization product. A known pulverizer may be used, for example a hammer mill, an impact mill, a pin mill, a ball mill, a vibration mill, a roller mill, a jet mill or a cutter mill. An impact mill equipped with a screen or a classifying mechanism is convenient because it can be operated continuously and has a high capacity.
+
+The pulverization conditions may be chosen according to the grade and the target particle size. In the case of an impact mill, the peripheral speed of the rotor is preferably from 30 to 120 m/s. The temperature of the material during pulverization is preferably kept at 120 degrees Celsius or lower, in order to suppress discoloration and a decrease in viscosity. Where necessary, the mill may be supplied with cooled air or an inert gas such as nitrogen.
+
+The first pulverization product preferably has an average particle size of from 20 to 500 micrometers, more preferably from 30 to 300 micrometers.
+
+First sieving step
+
+In the first sieving step, the first pulverization product is sieved by using the first sieve, whose mesh surface is coated with an inorganic metal compound. The fraction passing through the first sieve is collected as the first-sieve-passed water-soluble cellulose ether.
+
+The mesh surface means the surface of the sieving member with which the powder comes into contact and which defines the openings, including the surfaces of the wires of a woven mesh and the surface and inner walls of the holes of a perforated plate. It is sufficient that at least the surface on the side onto which the powder is fed is coated, and it is preferable that the entire surface of the wires, including the portions facing the openings, is coated.
+
+The base material of the sieve is not particularly limited, and may be a metal such as stainless steel, brass, bronze or nickel, or a synthetic resin such as nylon or polyester. Stainless steel is preferred from the viewpoints of strength, corrosion resistance and hygiene. The mesh may be of plain weave, twill weave or another weave, or may be an electroformed or perforated sheet.
+
+Examples of the inorganic metal compound include metal oxides, metal nitrides, metal carbides, metal carbonitrides and composites of these with each other or with carbon. Specific examples include titanium oxide, aluminum oxide, zirconium oxide, chromium oxide, silicon oxide, titanium nitride, chromium nitride, titanium aluminum nitride, titanium carbonitride, titanium carbide and tungsten carbide. In this specification, compounds of silicon are included in the inorganic metal compound. Among these, titanium compounds and chromium compounds are preferred, and titanium nitride, titanium carbonitride, chromium nitride and titanium oxide are more preferred, because they give a hard and smooth surface that resists wear and to which cellulose ether particles do not readily adhere.
+
+The method of forming the coating is not particularly limited. Physical vapor deposition such as sputtering or ion plating, chemical vapor deposition, thermal spraying, a sol-gel method or plating followed by a surface treatment may be employed. Physical vapor deposition is preferred because a thin, uniform and strongly adhering film can be formed at a relatively low temperature without substantially changing the size of the openings.
+
+The thickness of the coating is preferably from 0.01 to 20 micrometers, more preferably from 0.1 to 10 micrometers, and still more preferably from 0.5 to 5 micrometers. If the coating is too thin, the base material may be exposed by wear during long operation. If it is too thick, the openings are narrowed and the coating may crack when the mesh flexes.
+
+The aperture of the first sieve is preferably from 30 to 400 micrometers, more preferably from 38 to 250 micrometers, and may be selected according to the particle size required of the product. The effect of the coating becomes particularly pronounced at apertures of 200 micrometers or less, where uncoated sieves are most prone to blocking.
+
+The sieving apparatus may be of any ordinary type, such as a vibrating sieve, a gyratory sifter, an in-plane rotating sieve, a tapping sieve shaker or a centrifugal sifter having a cylindrical screen. No special cleaning device is required, although tapping balls or an ultrasonic vibrator may be used in combination if desired. The sieving may be carried out batchwise or continuously. In continuous operation, the feed rate per unit sieving area is preferably from 10 to 2000 kg per square meter per hour, and may be adjusted so that the layer of powder on the sieve does not become excessively thick.
+
+Re-pulverization and further sieving
+
+The material retained on the first sieve may be discarded or used for other purposes, but it is preferably recovered and utilized. Thus, the method may further comprise a second pulverization step of pulverizing the fraction retained on the first sieve to obtain a second pulverization product, and a second sieving step of sieving the second pulverization product by using a second sieve to obtain a second-sieve-passed water-soluble cellulose ether.
+
+The pulverizer used in the second pulverization step may be of the same type as, or of a different type from, that used in the first pulverization step. The retained fraction may alternatively be returned to the first pulverizer and circulated in a closed circuit. The mesh surface of the second sieve is preferably also coated with an inorganic metal compound. The aperture of the second sieve may be the same as or different from that of the first sieve. The second-sieve-passed fraction may be blended with the first-sieve-passed fraction, whereby the overall yield is increased.
+
+Water-soluble cellulose ether obtained
+
+The sieved water-soluble cellulose ether obtained by the method preferably has a volume-based average particle size of from 20 to 200 micrometers, more preferably from 30 to 150 micrometers, as measured by a dry laser diffraction method. It preferably has a loose bulk density of from 0.20 to 0.60 g/mL.
+
+Particle shape may be evaluated by image analysis, in which the major axis length and the minor axis length of individual particles are measured and the ratio of the former to the latter is calculated. In the product of the invention, the proportion of elongated particles having a ratio of 4 or more is preferably 30 percent by number or less. Such a powder has good flowability, is easily dispersed in water without forming lumps, and can be uniformly blended with other powders.
+
+The cellulose ether obtained may be used, for example, as a binder or a film coating agent for pharmaceutical solid preparations, as a base for sustained release matrix tablets, as a thickener or shape retaining agent for foods, and as a water retention agent for cement-based and gypsum-based materials.
+
+EXAMPLES
+
+The invention is described more specifically below by way of examples and comparative examples. The invention is not limited to these examples.
+
+Example 1
+
+A dried hydroxypropyl methyl cellulose having a degree of substitution with methoxy groups of 1.40, a molar substitution with hydroxypropoxy groups of 0.20, a viscosity of 4,000 mPa s as a 2 percent by mass aqueous solution at 20 degrees Celsius and a water content of 2 percent by mass was used as the starting material. It was pulverized in an impact mill at a rotor peripheral speed of 80 m/s to obtain a first pulverization product having an average particle size of 120 micrometers.
+
+A first sieve having a diameter of 200 mm was prepared by forming a titanium nitride coating about 2 micrometers thick by ion plating on a plain-woven stainless steel mesh having an aperture of 75 micrometers. A 100 g portion of the first pulverization product was placed on the sieve, which was then vibrated on a sieve shaker for 5 minutes. The mass of the fraction passing through the sieve was 41 g. On visual inspection after the operation, only slight adhesion of powder to the mesh was observed.
+
+Comparative Example 1
+
+The procedure of Example 1 was repeated, except that an uncoated stainless steel sieve having the same aperture was used. The mass of the passed fraction was 27 g, and many of the openings were blocked with fibrous particles and adhering fine powder.
+
+Example 2
+
+The procedure of Example 1 was repeated, except that the coating was formed of chromium nitride. The mass of the passed fraction was 39 g.
+
+Example 3
+
+The procedure of Example 1 was repeated, except that methyl cellulose having a degree of substitution with methoxy groups of 1.80 and a viscosity of 4,000 mPa s was used as the starting material. The mass of the passed fraction was 37 g. When an uncoated sieve was used for the same material, the mass of the passed fraction was 23 g.
+
+Example 4
+
+The fraction retained on the first sieve in Example 1 was recovered and pulverized again in the same impact mill under the same conditions. The second pulverization product was sieved for 5 minutes on a second sieve identical to the first sieve. A second-sieve-passed fraction was obtained and was blended with the first-sieve-passed fraction. The total amount of passed product relative to the starting material was greater than in Example 1, and the blended powder had an average particle size of 48 micrometers.
+
+The comparison between Example 1 and Comparative Example 1 shows that coating the mesh surface with an inorganic metal compound increased the amount passing under otherwise identical conditions by about one and a half times. A similar tendency was observed for a different coating material and a different cellulose ether. These results confirm that a water-soluble cellulose ether of small particle size can be produced efficiently without a special apparatus.
+
+CLAIMS
+
+1. A method for producing a sieved water-soluble cellulose ether, comprising: a first pulverization step of pulverizing a water-soluble cellulose ether to obtain a first pulverization product, and a first sieving step of sieving the first pulverization product by using a first sieve whose mesh surface is coated with an inorganic metal compound to obtain a first-sieve-passed water-soluble cellulose ether.
+
+2. The method according to claim 1, wherein the inorganic metal compound is at least one selected from the group consisting of a metal oxide, a metal nitride, a metal carbide and a metal carbonitride.
+
+3. The method according to claim 2, wherein the inorganic metal compound is at least one selected from the group consisting of titanium nitride, titanium carbonitride, chromium nitride and titanium oxide.
+
+4. The method according to any one of claims 1 to 3, wherein the first sieve has an aperture of from 30 to 400 micrometers.
+
+5. The method according to any one of claims 1 to 4, further comprising a second pulverization step of pulverizing a fraction retained on the first sieve to obtain a second pulverization product, and a second sieving step of sieving the second pulverization product by using a second sieve to obtain a second-sieve-passed water-soluble cellulose ether.
+
+6. The method according to any one of claims 1 to 5, wherein the water-soluble cellulose ether is methyl cellulose or hydroxypropyl methyl cellulose.
+
+7. A sieved water-soluble cellulose ether obtainable by the method according to any one of claims 1 to 6.

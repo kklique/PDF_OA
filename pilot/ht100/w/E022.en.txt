@@ -1,0 +1,122 @@
+MANUFACTURING THIN-WALLED CASTINGS UTILIZING ADAPTIVE MACHINING
+
+TECHNICAL FIELD
+
+The present disclosure relates generally to the manufacture of cast components and, more particularly, to a method of manufacturing thin-walled castings in which each casting is machined along toolpaths derived from its own measured geometry in order to bring it toward the dimensions of a nominal design.
+
+BACKGROUND ART
+
+Casting is widely used to produce components having complex shapes that would be costly or impractical to form from wrought stock. Investment casting, sand casting, die casting and related processes can produce near-net-shape parts with internal passages, curved surfaces, ribs, bosses and flanges in a single pouring operation. Such components are found in gas turbine engines, aircraft structures, pumps, compressors and automotive powertrains, among other applications.
+
+Many of these components are thin-walled. A turbine frame, a diffuser case, an exhaust structure or an airfoil may include walls whose thickness is small relative to the overall size of the part. Thin walls reduce weight and can improve thermal response, but they also make a casting susceptible to dimensional variation. During solidification and cooling, differences in cooling rate between thin and thick sections generate residual stresses that can bow, twist or otherwise distort the part. Shrinkage of the metal, movement of cores, deformation of wax patterns, variation in mold or shell thickness and differences in pouring temperature add further variation. Subsequent operations such as shell removal, gate cutting and heat treatment may relieve stresses and change the shape again. As a result, two castings produced from the same tooling in the same foundry can differ measurably from one another, and each can differ from the design intent.
+
+Castings are commonly finished by machining on computer numerically controlled equipment. In a conventional arrangement, a part program is prepared once from a model of the nominal design and is then executed identically on every casting. The part is located in a fixture by a small number of datum features, and the cutting tool follows predetermined coordinates. Where the actual casting deviates from the nominal design, the programmed path may remove too much material in one region, producing an undersized wall, and too little or none in another region, leaving excess stock or an unfinished surface. For a thin wall, a positional error of even a few tenths of a millimeter can represent a large fraction of the permitted thickness.
+
+Adding generous machining stock, straightening distorted parts, blending surfaces by hand and rejecting parts each add cost. There accordingly remains a need for a manufacturing method that accommodates casting-to-casting variation while delivering finished parts that conform closely to the desired dimensions.
+
+SUMMARY OF THE INVENTION
+
+According to one aspect, a method of manufacturing a casting is provided. The method includes establishing desired dimensions of a nominal casting, executing a casting process to produce multiple actual castings, each having respective dimensions that differ from those of the others and from the desired dimensions, and engaging one or more tools to adaptively machine each of the actual castings, without rigidly-programmed toolpaths, so as to reduce the respective differences between the actual dimensions of each casting and the desired dimensions.
+
+In some embodiments, establishing the desired dimensions includes generating a three-dimensional computer model of the nominal casting together with tolerance data for selected features. In some embodiments, the actual dimensions of each casting are acquired by a non-contact scanner, a touch probe, an ultrasonic thickness gauge, a computed tomography system or a combination of these. The acquired data are aligned with the model, a deviation between the two is computed over the surface of the casting, and a toolpath specific to that casting is generated from the deviation.
+
+In further embodiments, material is removed in several passes with measurement between passes, and the toolpath is updated to account for distortion released by the preceding pass. In still further embodiments, a process force, a spindle load, a vibration signal or an in-process wall thickness reading is monitored, and the motion of the tool is adjusted while cutting is under way.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a flow diagram illustrating a method of manufacturing a casting in accordance with embodiments.
+
+FIG. 2 is a schematic perspective view of a thin-walled nominal casting and an actual casting produced from the casting process, with deviations shown in exaggerated form.
+
+FIG. 3 is a schematic diagram of a system for measuring and adaptively machining actual castings.
+
+FIG. 4 is a flow diagram illustrating an adaptive machining operation in which measurement and material removal are repeated.
+
+FIG. 5 is a sectional view of a thin wall showing a nominal profile, an actual as-cast profile and a target machined profile.
+
+DETAILED DESCRIPTION
+
+Overview of the method
+
+Referring to FIG. 1, a method of manufacturing a casting includes establishing desired dimensions of a nominal casting at block 101, executing a casting process to produce multiple actual castings at block 102 and adaptively machining each of the actual castings at block 103. The nominal casting is an idealized representation of the component as the designer intends it to be. The actual castings are the physical articles that emerge from the foundry, each of which departs from the nominal casting in its own way.
+
+The term adaptive machining, as used herein, refers to machining in which the path, orientation, depth or feed of a tool is determined at least in part from information about the particular workpiece being machined. A toolpath is rigidly programmed when its coordinates are fixed in advance from the nominal design and repeated without regard to the geometry of the individual part. In the present method the tool is not constrained to such a fixed path. Programs, algorithms and rules may still govern how a path is calculated and may place limits on it, but the path actually followed on a given casting responds to that casting.
+
+Establishing the desired dimensions
+
+The desired dimensions may be established as a solid or surface model prepared with computer-aided design software. The model may define outer and inner surfaces, wall thicknesses, flange positions, bore diameters, hole locations, airfoil section profiles, leading and trailing edge radii and the positions of datum features. Tolerances may be associated with individual features or zones. A wall exposed to pressure loading may, for example, carry a minimum thickness requirement that takes precedence over its surface position, while a sealing face may carry a tight flatness and position requirement. The model may also identify regions that must remain in the as-cast condition and regions from which material may be removed.
+
+Executing the casting process
+
+In one example, the casting process is an investment casting process. Wax patterns are injected in a die, assembled with gating, and repeatedly dipped in ceramic slurry and stuccoed to build a shell. The wax is removed, the shell is fired, and molten metal is poured into the shell in air or in vacuum. After solidification the shell is removed and the gates and risers are cut away. The alloy may be, for example, a nickel-based superalloy, a cobalt-based alloy, a titanium alloy, an aluminum alloy, a magnesium alloy or a steel. Sand casting, permanent mold casting, die casting, centrifugal casting and lost foam casting may also be used. The castings may be subjected to hot isostatic pressing, solution treatment or aging before machining.
+
+FIG. 2 illustrates a nominal casting 201, here represented as an annular case with a thin wall 202 extending between a forward flange 203 and an aft flange 204, with several bosses 205 on the outer surface. An actual casting 206 produced by the process is shown beside it. The actual casting 206 is out of round, the wall 202 bulges outward in one sector and inward in another, the aft flange 204 is tilted relative to the forward flange 203, and one boss 205 is displaced circumferentially. A second actual casting from the same tooling would be expected to show deviations of a similar kind but of different magnitudes and locations.
+
+Measuring each actual casting
+
+Referring to FIG. 3, a system 300 includes a measurement device 310, a controller 320, a machine tool 330 and a data store 340. The measurement device 310 acquires the dimensions of an actual casting 206. It may be a structured light scanner or a laser line scanner that produces a dense point cloud of the exterior surfaces, a touch probe mounted in the spindle of the machine tool 330 or on a coordinate measuring machine, or a computed tomography apparatus that captures internal as well as external surfaces. Ultrasonic or eddy current probes may be used to measure wall thickness at locations where the inner surface cannot be seen, such as over a cored passage.
+
+The casting may be measured while held in the same fixture in which it will be machined, which avoids errors introduced by transferring the part. Alternatively, it may be measured at a separate station, with fiducial features or a fixture-mounted reference used to relate the measurement coordinates to the machine coordinates. An identifier, such as a serial number or a data matrix mark, associates the measurement data with the individual casting.
+
+Aligning the data and determining deviations
+
+The controller 320 includes one or more processors and memory storing instructions. It receives the measurement data and aligns them with the model of the nominal casting 201. A least-squares best fit may be used for a first alignment. A constrained fit may then be applied in which greater weight is given to features that interface with mating hardware, and in which the position of the casting is adjusted within its six degrees of freedom until every surface to be machined has sufficient stock and every finished wall can satisfy its minimum thickness. A casting that appears to be out of tolerance when located by three fixed datum points may be found to contain an acceptable finished part when the alignment is optimized in this way.
+
+After alignment the controller 320 computes, for points distributed over the surfaces of interest, the signed distance between the measured surface and the corresponding nominal surface, and combines this with thickness readings where available. The result is a deviation map. The controller 320 may classify each region as acceptable as cast, correctable by material removal or not correctable. A casting having a region that is not correctable may be diverted for weld repair or other disposition before machine time is spent on it.
+
+Generating casting-specific toolpaths
+
+The controller 320 then derives a target surface for the particular casting. Where the nominal surface lies entirely within the material of the casting and yields an adequate wall, the target may coincide with the nominal surface. Where it does not, the target may be a modified surface obtained by deforming the nominal surface toward the measured geometry within the tolerance zone. FIG. 5 shows a nominal profile 501, an as-cast profile 502 that has bowed away from it and a target profile 503 that follows the bow in part. Machining to the target profile 503 keeps the remaining wall above a minimum thickness t while bringing the surface closer to the nominal profile 501 than the as-cast profile 502. Transitions between adapted and unadapted zones may be blended so that no step or sharp ridge is formed.
+
+A toolpath is generated on the target surface. In one approach, a template path defined on the nominal model, which specifies cutting strategy, tool, step-over and lead angle, is morphed by applying the same spatial transformation that maps the nominal surface to the target surface. In another approach, the path is computed afresh from the target surface for each casting. In a third approach, the machine tool follows the measured surface at a commanded depth, for instance to remove a uniform skin from an airfoil whose position varies from part to part.
+
+The machine tool 330 may be a multi-axis milling machine, a turning center, a grinding machine, a robotic arm carrying a compliant spindle or belt, or an electrical discharge or electrochemical machining apparatus. The tools engaged may include end mills, ball-nose cutters, grinding wheels, abrasive belts, drills and electrodes. A compliant or force-controlled tool can follow local surface irregularities while holding a substantially constant contact force, which is useful for blending thin airfoil edges.
+
+Iterative and in-process adaptation
+
+Removing material from a thin-walled casting can release residual stress and change its shape. FIG. 4 accordingly illustrates an operation in which the casting is measured at block 401, a deviation map is computed at block 402, a toolpath is generated at block 403 and a pass removing only part of the excess material is performed at block 404. At decision block 405 the controller 320 determines whether the measured dimensions satisfy the tolerances. If they do not, the casting is measured again and the sequence is repeated, so that movement caused by the preceding pass is taken into account. The clamps may be relaxed before remeasurement so that the casting is measured in an unrestrained state. When the tolerances are met, the casting is released at block 406.
+
+Adaptation may also occur during a pass. Sensors on the machine tool 330 may report spindle power, cutting force, vibration or acoustic emission. A rise in force may indicate more stock than expected, whereupon the controller 320 reduces the feed rate or depth. A change in vibration may indicate chatter of an unsupported wall, whereupon spindle speed is altered or an adjustable support is moved against the wall. An ultrasonic sensor travelling ahead of or with the tool may report remaining thickness, and the depth of cut may be limited accordingly.
+
+Learning across multiple castings
+
+The data store 340 may retain, for each casting, the as-cast measurements, the alignment, the toolpaths executed and the final inspection results. The controller 320 may analyze the accumulated records to predict the springback that follows a given pass in a given region and to compensate in advance. Such analysis may employ statistical regression or a trained machine learning model. The same records may be returned to the foundry to guide adjustment of pattern dies, gating or cooling arrangements. A persistent bias common to many castings can thereby be corrected at its source, while the adaptive machining continues to absorb the random part of the variation.
+
+Example
+
+In one illustrative example, a set of annular cases of a nickel-based alloy is investment cast, each having a diameter of about 800 mm, a desired finished wall thickness of 2.0 mm with a minimum of 1.8 mm, and machining stock of 0.8 mm on the outer wall. Scanning shows that the walls of the individual castings depart from round by amounts ranging from 0.4 mm to 1.5 mm, at differing angular positions. A fixed program cutting at the nominal radius would leave unmachined patches on some cases and walls thinner than 1.8 mm on others. Using the method, each case is scanned, thickness is read ultrasonically at a grid of locations, the case is aligned to distribute stock, and an individual toolpath is generated. A first pass removes about 0.5 mm, the clamps are released, the case is scanned again, and a second pass is computed from the new shape. The expected result is that each case finishes with a wall at or above the minimum thickness and with a profile closer to nominal than in the as-cast state. The figures in this example are given only to illustrate the operation of the method and are not limiting.
+
+CLAIMS
+
+1. A method of manufacturing a casting, the method comprising:
+establishing desired dimensions of a nominal casting;
+executing a casting process to produce multiple actual castings with each of the multiple actual castings having respective dimensions that differ from each other and from the desired dimensions of the nominal casting; and
+engaging one or more tools to adaptively machine, without rigidly-programmed toolpaths, each of the multiple actual castings to reduce the respective differences between the actual dimensions of each of the multiple actual castings and the desired dimensions.
+
+2. The method according to claim 1, wherein establishing the desired dimensions comprises generating a three-dimensional model of the nominal casting and associating tolerances with features of the model.
+
+3. The method according to claim 1, wherein the casting process comprises an investment casting process.
+
+4. The method according to claim 1, wherein each of the multiple actual castings comprises a thin wall formed of a nickel-based alloy, a cobalt-based alloy or a titanium alloy.
+
+5. The method according to claim 1, further comprising measuring the respective dimensions of each of the multiple actual castings with at least one of an optical scanner, a touch probe, an ultrasonic thickness gauge and a computed tomography apparatus.
+
+6. The method according to claim 5, further comprising aligning measurement data of each actual casting with a model of the nominal casting and determining a deviation map for that actual casting.
+
+7. The method according to claim 6, wherein the aligning comprises adjusting a position of the measurement data relative to the model such that surfaces to be machined have machining stock and finished walls satisfy a minimum thickness.
+
+8. The method according to claim 6, further comprising generating, for each actual casting, a respective toolpath based on the deviation map of that actual casting.
+
+9. The method according to claim 8, wherein generating the respective toolpath comprises morphing a template toolpath defined on the model according to a transformation between a surface of the model and a target surface derived for that actual casting.
+
+10. The method according to claim 1, wherein adaptively machining comprises removing material in a plurality of passes and measuring the actual casting between successive passes.
+
+11. The method according to claim 10, further comprising at least partially releasing a clamping force on the actual casting before measuring the actual casting between the successive passes.
+
+12. The method according to claim 1, wherein adaptively machining comprises monitoring at least one of a cutting force, a spindle load, a vibration and a remaining wall thickness and adjusting motion of the one or more tools in response.
+
+13. The method according to claim 1, wherein the one or more tools comprise at least one of a milling cutter, a grinding wheel, an abrasive belt and a force-controlled compliant tool.
+
+14. The method according to claim 1, further comprising storing measurement data and machining results for the multiple actual castings and using the stored data to adjust the adaptive machining of a subsequent actual casting.
+
+15. The method according to claim 14, further comprising modifying a parameter of the casting process based on the stored data.

@@ -1,0 +1,125 @@
+POUCH TYPE SECONDARY BATTERY
+
+TECHNICAL FIELD
+
+The present invention relates to a pouch type secondary battery, and more particularly, to a pouch type secondary battery in which an electrode lead is divided into two members joined to each other, so that a current path can be interrupted when the internal pressure of the battery case increases abnormally.
+
+BACKGROUND ART
+
+Secondary batteries, which can be repeatedly charged and discharged, are widely used as energy sources for mobile devices, electric vehicles, hybrid electric vehicles and energy storage systems. According to the shape of the case, secondary batteries are generally classified into cylindrical batteries, prismatic batteries and pouch type batteries. Among these, the pouch type battery, which accommodates an electrode assembly in a case made of a flexible laminate sheet, has attracted attention because of its low weight, high energy density per unit volume and high degree of freedom in shape.
+
+In a pouch type secondary battery, a plurality of electrode tabs extending from the electrode assembly are joined to an electrode lead, and a part of the electrode lead is drawn out of the battery case. Because the case is sealed by thermally fusing the inner resin layers of the laminate sheet, an insulating film is usually interposed between the electrode lead and the case. The insulating film improves the sealing property around the lead and prevents electrical contact between the lead and the metal layer of the laminate sheet.
+
+When a secondary battery is overcharged, exposed to high temperature or short-circuited, the electrolyte may decompose and generate gas. The gas raises the internal pressure of the case, and the pouch swells. If charging current continues to flow in this state, heat generation and further gas generation may follow, which may lead to rupture or ignition.
+
+Cylindrical and prismatic batteries often include a current interrupt device that uses the deformation of a metal member under pressure. A pouch type battery, however, has little internal space and a soft case, so it is difficult to install such a device.
+
+It has been considered to form a notch or a weakened portion in the electrode lead so that the lead breaks when the case swells. A notch, however, increases electrical resistance in normal use, and the lead may be damaged by vibration or impact. In addition, when the lead is firmly fused to the insulating film over its whole overlapping area, the force produced by swelling is distributed over the fused area and is not effectively concentrated on the portion that is intended to separate. As a result, the current may be interrupted late or not at all. There is thus a need for a structure that interrupts the current reliably at an intended pressure while maintaining the sealing property and mechanical stability in normal use.
+
+SUMMARY OF THE INVENTION
+
+An object of the present invention is to provide a pouch type secondary battery capable of blocking a flow of current by separating parts of an electrode lead from each other when gas is generated inside the battery case.
+
+Another object of the present invention is to provide a pouch type secondary battery in which a region of the electrode lead is not fused to the insulation part, so that the force caused by expansion of the battery case is transmitted effectively to the joint between the divided lead members.
+
+To solve the above problem, a pouch type secondary battery according to an embodiment of the present invention includes: an electrode assembly in which an electrode including a positive electrode and a negative electrode and a separator are alternately laminated; a battery case accommodating the electrode assembly; an electrode tab connected to the electrode and protruding from one side of the electrode assembly; a first electrode lead having one end connected to the electrode tab; a second electrode lead having one end connected to the other end of the first electrode lead and the other end protruding to an outside of the battery case; a connection part connecting the first and second electrode leads to each other; an insulation part fused to surround a portion of each of the first and second electrode leads and bond the first and second electrode leads to the battery case; and a fusion prevention part disposed at a specific position on one surface of the first electrode lead to prevent the first electrode lead from being fused to the insulation part.
+
+According to the invention, the second electrode lead is held by the insulation part and the sealed portion of the case, while the first electrode lead, which is connected to the electrode tab, can move relative to the insulation part in the region covered by the fusion prevention part. When the case expands, a separating force is therefore concentrated on the connection part, and the first and second electrode leads are disconnected from each other. The current path between the electrode assembly and the outside is thereby cut off. Since the structure is provided in the lead itself, no separate interrupt device or control circuit is required.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is an exploded perspective view of a pouch type secondary battery according to an embodiment of the present invention.
+
+FIG. 2 is a plan view of the pouch type secondary battery in an assembled state.
+
+FIG. 3 is an enlarged cross-sectional view of a lead region taken along line A-A' of FIG. 2.
+
+FIG. 4 is a plan view illustrating a first electrode lead, a second electrode lead, a connection part and a fusion prevention part.
+
+FIG. 5 is a cross-sectional view illustrating a state in which the battery case has expanded and the first and second electrode leads have been separated.
+
+FIG. 6 is a cross-sectional view of a lead region according to another embodiment of the present invention.
+
+DETAILED DESCRIPTION OF THE EMBODIMENTS
+
+Hereinafter, embodiments of the present invention will be described in detail with reference to the accompanying drawings so that those of ordinary skill in the art can easily carry them out. The present invention may be implemented in various different forms and is not limited to the embodiments described herein. Parts irrelevant to the description are omitted, and the same or similar components are denoted by the same reference numerals.
+
+Overall structure
+
+Referring to FIGS. 1 and 2, the pouch type secondary battery 100 includes an electrode assembly 110, a battery case 120, electrode tabs 130, an electrode lead 140, an insulation part 170 and a fusion prevention part 180. The electrode lead 140 includes a first electrode lead 141 and a second electrode lead 142 connected to each other by a connection part 150.
+
+The electrode assembly 110 is formed by alternately laminating electrodes and separators. The electrodes include positive electrodes and negative electrodes. The separator is a porous film, for example of polyethylene or polypropylene, which may carry a ceramic coating. The electrode assembly 110 may be of a stack type, a stack-and-folding type or a lamination-and-stack type.
+
+The battery case 120 accommodates the electrode assembly 110 together with an electrolyte. The battery case 120 may be made of a laminate sheet including an outer resin layer, a metal layer and an inner resin layer. The case 120 may include an upper case and a lower case, at least one of which has a cup portion for receiving the electrode assembly 110. After the electrode assembly is placed in the cup portion, the outer peripheries of the upper and lower cases are fused to form a sealing portion 121.
+
+The electrode tabs 130 extend from the current collectors and protrude from one side of the electrode assembly 110. Positive electrode tabs and negative electrode tabs may protrude from the same side or from opposite sides. A plurality of tabs of the same polarity are gathered and welded to one end of the corresponding first electrode lead 141, for example by ultrasonic welding or laser welding.
+
+Electrode lead and connection part
+
+Referring to FIGS. 3 and 4, one end of the first electrode lead 141 is connected to the electrode tab 130, and the other end is connected to one end of the second electrode lead 142. The other end of the second electrode lead 142 protrudes to the outside of the battery case 120 and serves as a terminal for electrical connection with an external device or an adjacent cell.
+
+The first and second electrode leads 141 and 142 may be made of the same metal or different metals. A positive electrode lead may be made of aluminum or an aluminum alloy. A negative electrode lead may be made of copper, nickel or nickel-plated copper. The thickness of each lead member may be, for example, 0.1 mm to 0.6 mm, although it may be changed according to the capacity and rated current of the cell.
+
+The connection part 150 mechanically and electrically connects the first and second electrode leads 141 and 142. The end portions of the two leads may overlap each other in the thickness direction, and the connection part 150 may be formed in the overlapping region. The connection part 150 may be formed by spot welding, laser welding or ultrasonic welding, or may be formed of a conductive adhesive or a low-melting-point metal. Its joining strength is set such that the connection is maintained against the loads that arise in ordinary handling, vibration and normal swelling, but is broken when the internal pressure reaches a predetermined level. The joining strength can be adjusted by changing the number, size and arrangement of weld points, the welding energy or the area of the joining material.
+
+The connection part 150 may consist of a row of weld points in the width direction, which allows the points to be peeled one after another from the side on which the separating force acts first, so that separation proceeds at a force lower than the shear strength of the whole joint. The overlapping length may be about 1 mm to 5 mm.
+
+Insulation part
+
+The insulation part 170 surrounds a portion of each of the first and second electrode leads 141 and 142, including the region where the connection part 150 is located, and is fused to the battery case 120. The insulation part 170 may include an upper insulating film and a lower insulating film disposed on the two surfaces of the electrode lead 140. The films are fused to the leads and to each other at the lateral sides of the leads, and their outer surfaces are fused to the inner resin layer of the case 120.
+
+The insulation part 170 may be made of a thermoplastic resin having good compatibility with the inner resin layer, such as polypropylene, acid-modified polypropylene or polyethylene. The insulation part 170 may extend slightly beyond the sealing portion 121 toward both the inside and the outside of the case, which prevents a short circuit between the lead and the exposed metal layer at the cut edge of the laminate sheet.
+
+Fusion prevention part
+
+The fusion prevention part 180 is disposed at a specific position on one surface of the first electrode lead 141, between that surface and the insulation part 170. It prevents the corresponding area of the first electrode lead 141 from being fused to the insulation part 170 when heat and pressure are applied to form the sealing portion 121. The insulation part may still be fused to the case and to the other areas of the leads.
+
+The fusion prevention part 180 may be a coating layer, a film or a tape made of a material that does not melt at the sealing temperature or that has low adhesion to the resin of the insulation part 170. Examples of such materials include polytetrafluoroethylene and other fluorine resins, silicone-based release agents, polyimide and ceramic coatings. A material that is stable against the electrolyte is preferable. The fusion prevention part may be formed by spraying, printing or attaching the material to the first electrode lead before the insulating films are placed.
+
+The position of the fusion prevention part 180 is preferably adjacent to the connection part 150, on the side toward the electrode assembly. It may extend from a position next to the connection part 150 to the inner edge of the insulation part 170. In this case, the unfused interface is open toward the inside of the case, so that the gas can act on the interface and the first electrode lead 141 can be drawn away without resistance from a fused area. The width of the fusion prevention part 180 may be equal to or greater than the width of the connection part 150 and may be equal to the full width of the first electrode lead 141.
+
+The sealing property of the case is maintained because the fusion prevention part 180 does not extend across the whole fused width of the sealing portion in the direction from the inside to the outside. A continuous fused region remains around the second electrode lead 142 on the outer side of the connection part, and the lateral portions of the upper and lower insulating films remain fused to each other.
+
+Operation
+
+Referring to FIG. 5, when gas is generated inside the battery case 120, the case swells in the thickness direction. The portions of the upper and lower cases near the sealing portion 121 are pulled apart, and this pulling force is transmitted to the insulation part 170. At the same time, the first electrode lead 141 is restrained by the electrode tabs 130 and the electrode assembly 110, while the second electrode lead 142 is fixed by its fused interface with the insulation part 170. Because the fusion prevention part 180 leaves the first electrode lead 141 unbonded, the insulation film on that side can lift away from the first lead, and the difference in displacement between the two leads is concentrated on the connection part 150. When the force exceeds the joining strength, the connection part 150 breaks and the first electrode lead 141 is separated from the second electrode lead 142. The current flow is then blocked, so that further charging and the accompanying heat and gas generation are suppressed. The separation can occur while the outer part of the sealing portion is still closed, which reduces the possibility that the electrolyte or gas is released suddenly.
+
+Other embodiments
+
+Referring to FIG. 6, the fusion prevention part 180 may be disposed on the surface of the first electrode lead 141 that faces away from the second electrode lead 142, so that the insulating film on that surface is free to deform. In another modification, fusion prevention parts may be provided on both surfaces of the first electrode lead. A surface of the fusion prevention part may also have low friction so that the first lead can slide in its longitudinal direction.
+
+The structure may be applied to only one of the positive and negative electrode leads, since separation of either lead opens the circuit. Alternatively, it may be applied to both, in which case the current can be interrupted even if one side does not separate. When it is applied to one lead, the positive electrode lead may be selected, for example, because aluminum members can readily be joined with a controlled strength.
+
+The preferred embodiments of the present invention have been described above, but the scope of the invention is not limited thereto. Various modifications and improvements made by those skilled in the art using the basic concept of the invention defined in the following claims also fall within the scope of the invention.
+
+CLAIMS
+
+1. A pouch type secondary battery comprising: an electrode assembly in which an electrode comprising a positive electrode and a negative electrode and a separator are alternately laminated; a battery case accommodating the electrode assembly; an electrode tab connected to the electrode and protruding from one side of the electrode assembly; a first electrode lead having one end connected to the electrode tab; a second electrode lead having one end connected to the other end of the first electrode lead and the other end protruding to an outside of the battery case; a connection part connecting the first and second electrode leads to each other; an insulation part fused to surround a portion of each of the first and second electrode leads and bond the first and second electrode leads to the battery case; and a fusion prevention part disposed at a specific position on one surface of the first electrode lead to prevent the first electrode lead from being fused to the insulation part.
+
+2. The pouch type secondary battery of claim 1, wherein the connection part is configured to be broken by expansion of the battery case so that the first electrode lead and the second electrode lead are separated from each other.
+
+3. The pouch type secondary battery of claim 1, wherein an end portion of the first electrode lead and an end portion of the second electrode lead overlap each other, and the connection part is located in the overlapping region.
+
+4. The pouch type secondary battery of claim 3, wherein the connection part comprises a welded portion.
+
+5. The pouch type secondary battery of claim 4, wherein the welded portion comprises a plurality of weld points arranged in a width direction of the first and second electrode leads.
+
+6. The pouch type secondary battery of claim 1, wherein the connection part comprises a conductive adhesive or a low-melting-point metal.
+
+7. The pouch type secondary battery of claim 1, wherein the fusion prevention part is disposed adjacent to the connection part on a side toward the electrode assembly.
+
+8. The pouch type secondary battery of claim 7, wherein the fusion prevention part extends to an edge of the insulation part facing an inside of the battery case.
+
+9. The pouch type secondary battery of claim 1, wherein a width of the fusion prevention part is equal to or greater than a width of the connection part.
+
+10. The pouch type secondary battery of claim 1, wherein the fusion prevention part comprises a coating layer, a film or a tape.
+
+11. The pouch type secondary battery of claim 10, wherein the fusion prevention part comprises at least one selected from the group consisting of a fluorine resin, a silicone-based release agent, polyimide and a ceramic.
+
+12. The pouch type secondary battery of claim 1, wherein the insulation part comprises an upper insulating film and a lower insulating film disposed on opposite surfaces of the first and second electrode leads.
+
+13. The pouch type secondary battery of claim 1, wherein the fusion prevention part is further disposed on the other surface of the first electrode lead.
+
+14. The pouch type secondary battery of claim 1, wherein the first electrode lead and the second electrode lead are positive electrode leads comprising aluminum or an aluminum alloy.
+
+15. A battery module comprising a plurality of the pouch type secondary batteries of claim 1.

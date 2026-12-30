@@ -1,0 +1,149 @@
+POLYCARBONATE-POLYORGANOSILOXANE COPOLYMER
+
+TECHNICAL FIELD
+
+The present invention relates to a polycarbonate-polyorganosiloxane copolymer, and more particularly to a copolymer that contains a large proportion of polyorganosiloxane blocks while having a controlled, comparatively low viscosity-average molecular weight. The invention also relates to a resin composition containing the copolymer, to a molded article obtained from the copolymer or the composition, and to a method of producing the copolymer.
+
+BACKGROUND ART
+
+A polycarbonate resin derived from 2,2-bis(4-hydroxyphenyl)propane, commonly called bisphenol A, is excellent in transparency, heat resistance, dimensional stability and mechanical strength. It is therefore used widely in housings for electrical and electronic equipment, automotive parts, optical members and building materials. Its impact strength, however, falls markedly at low temperatures and in thick-walled sections, and its chemical resistance and melt fluidity are not always adequate for thin-walled or intricately shaped parts.
+
+Copolymerizing a polyorganosiloxane into the polycarbonate main chain is known to improve low-temperature impact resistance, flame retardancy, slidability and releasability. Commercially known polycarbonate-polyorganosiloxane copolymers usually contain from several percent to about 20 mass% of siloxane units. In that range the copolymer keeps much of the rigidity of the polycarbonate, while the siloxane domains dispersed in the polycarbonate matrix act as a toughening component.
+
+In recent years there has been a demand for materials that are far more flexible than these, for example for wearable devices, cable coverings, sealing members, soft-touch exterior parts and modifiers to be blended into other resins. A copolymer having a siloxane content above 40 mass% can meet part of this demand, since the siloxane phase then contributes substantially to, or forms, the continuous phase. Such a copolymer is nevertheless difficult to handle. When its molecular weight is high, the melt viscosity is large, molding and compounding require high temperatures and high shear, and dispersion into a partner resin tends to be uneven. Purification is also difficult during production, because a solution of a siloxane-rich copolymer of high molecular weight forms a stable emulsion on washing with water, so that catalyst residues and inorganic salts are not readily removed. Residual impurities in turn cause discoloration and a decrease in molecular weight during heating.
+
+On the other hand, simply lowering the molecular weight of a copolymer of high siloxane content is liable to yield a tacky material of poor strength, from which oligomeric components bleed out. A copolymer is therefore desired in which a high siloxane content, good fluidity and handleability, and practically sufficient properties are obtained together.
+
+SUMMARY OF THE INVENTION
+
+Technical Problem
+
+An object of the present invention is to provide a polycarbonate-polyorganosiloxane copolymer that has a high content of a polyorganosiloxane block, exhibits excellent flexibility and melt fluidity, and can be purified and handled industrially without difficulty.
+
+Solution to Problem
+
+The present inventors have found that the above object can be achieved by a polycarbonate-polyorganosiloxane copolymer in which the content of the polyorganosiloxane block and the viscosity-average molecular weight are each set within a specific range, and in which a polycarbonate block derived from bisphenol A is included as the polycarbonate block.
+
+Accordingly, the invention provides a polycarbonate-polyorganosiloxane copolymer (A) comprising a polycarbonate block (A-1) formed of a repeating unit represented by general formula (I) and a polyorganosiloxane block (A-2) containing a repeating unit represented by general formula (II). The content of the block (A-2) in the copolymer (A) is from more than 40 mass% to 70 mass% or less, the viscosity-average molecular weight of the copolymer (A) is from 10,000 or more to 23,000 or less, and the block (A-1) includes a block in which, in general formula (I), "a" and "b" are each 0 and X is an isopropylidene group.
+
+Advantageous Effects of Invention
+
+The copolymer of the invention is soft and highly extensible, flows well in the molten state, retains flexibility and impact absorption at low temperatures, and is readily separated from aqueous washing liquids in its production. It can be molded by itself and is also useful as a modifier for polycarbonate resins and other thermoplastic resins.
+
+DETAILED DESCRIPTION
+
+Embodiments of the invention are described below. In this specification, an expression "from XX to YY" means "XX or more and YY or less". Any preferred lower limit may be combined with any preferred upper limit, and any preferred matter may be combined with any other.
+
+Polycarbonate Block (A-1)
+
+The polycarbonate block (A-1) is formed of a repeating unit represented by general formula (I). That unit has the structure -O-Ar1-X-Ar2-O-C(=O)-, in which Ar1 and Ar2 are each a para-phenylene group, Ar1 optionally carrying "a" substituents R1 and Ar2 optionally carrying "b" substituents R2.
+
+R1 and R2 each independently represent a halogen atom, an alkyl group having 1 to 6 carbon atoms, or an alkoxy group having 1 to 6 carbon atoms. Examples of the halogen atom include fluorine, chlorine, bromine and iodine. Examples of the alkyl group include methyl, ethyl, n-propyl, isopropyl, the various butyl groups, pentyl groups and hexyl groups, and cyclohexyl. Examples of the alkoxy group include those having the above alkyl groups as their alkyl moieties.
+
+X represents a single bond, an alkylene group having 1 to 8 carbon atoms, an alkylidene group having 2 to 8 carbon atoms, a cycloalkylene group having 5 to 15 carbon atoms, an arylene group having 6 to 12 carbon atoms, a cycloalkylidene group having 5 to 15 carbon atoms, a fluorenediyl group, an arylalkylene group having 7 to 15 carbon atoms, an arylalkylidene group having 7 to 15 carbon atoms, -S-, -SO-, -SO2-, -O-, or -CO-. The integers "a" and "b" are each independently from 0 to 4.
+
+The block (A-1) of the copolymer (A) comprises a unit in which "a" and "b" are 0 and X is isopropylidene, that is, a carbonate unit derived from bisphenol A. This unit provides heat resistance and strength to the hard segment and gives good compatibility when the copolymer is blended with a general-purpose bisphenol A polycarbonate. The proportion of this unit in all the units of the block (A-1) is preferably 50 mol% or more, more preferably 80 mol% or more, still more preferably 90 mol% or more, and may be 100 mol%.
+
+When other units are used in combination, they may be derived from, for example, bis(4-hydroxyphenyl)methane, 1,1-bis(4-hydroxyphenyl)ethane, 2,2-bis(4-hydroxy-3-methylphenyl)propane, 1,1-bis(4-hydroxyphenyl)cyclohexane, 9,9-bis(4-hydroxyphenyl)fluorene, 4,4'-dihydroxybiphenyl, bis(4-hydroxyphenyl) sulfide, bis(4-hydroxyphenyl) sulfone or bis(4-hydroxyphenyl) ether. These may be used alone or in combination.
+
+Polyorganosiloxane Block (A-2)
+
+The polyorganosiloxane block (A-2) contains a repeating unit represented by general formula (II), namely -[Si(R3)(R4)-O]-, in which R3 and R4 each independently represent a hydrogen atom, a halogen atom, an alkyl group having 1 to 6 carbon atoms, an alkoxy group having 1 to 6 carbon atoms, or an aryl group having 6 to 12 carbon atoms. Specific examples of the aryl group include phenyl and naphthyl. R3 and R4 are each preferably a methyl group or a phenyl group, and polydimethylsiloxane is particularly preferred in view of low-temperature flexibility and availability. Where an improved refractive index match with the polycarbonate is desired, diphenylsiloxane or methylphenylsiloxane units may be introduced in part.
+
+The average chain length of the polyorganosiloxane block, expressed as the average number of repetitions of the siloxane unit, is preferably from 20 to 120, more preferably from 25 to 90, and still more preferably from 30 to 60. When the chain length is 20 or more, the low-temperature properties and flexibility derived from the siloxane are sufficiently exhibited. When it is 120 or less, the reactivity of the siloxane raw material with the polycarbonate component is high, unreacted siloxane hardly remains, and coarse phase separation is suppressed.
+
+The block (A-2) is preferably introduced by using a polyorganosiloxane having a phenolic hydroxyl group at each of both terminals. Preferred examples are polydimethylsiloxanes end-capped with groups derived from 2-allylphenol or eugenol by hydrosilylation. The linking portion between the siloxane chain and the aromatic ring is thus, for example, a trimethylene group. A block obtained by joining a plurality of such siloxane chains through a diisocyanate compound, a dicarboxylic acid halide or the like may also be used.
+
+Content of the Polyorganosiloxane Block
+
+The content of the block (A-2) in the copolymer (A) is from more than 40 mass% to 70 mass% or less. If the content is 40 mass% or less, the flexibility and elongation required of a soft material are not obtained sufficiently, and the efficiency of the copolymer as a siloxane-supplying modifier is low. If the content exceeds 70 mass%, the polycarbonate segments that serve as physical crosslinking points become too short or too few, so that mechanical strength is lost, the surface becomes tacky, and pelletization becomes difficult. The content is preferably from 41 mass% to 65 mass%, more preferably from 42 mass% to 60 mass%, and still more preferably from 45 mass% to 55 mass%.
+
+The content can be determined by proton nuclear magnetic resonance spectroscopy from the ratio of the integrated intensity of the methyl protons bonded to silicon to that of the aromatic and isopropylidene protons of the bisphenol A units. It is adjusted by the charge ratio of the polyorganosiloxane to the dihydric phenol and phosgene.
+
+Viscosity-Average Molecular Weight
+
+The copolymer (A) has a viscosity-average molecular weight (Mv) of from 10,000 to 23,000. When Mv is less than 10,000, strength and elongation at break are insufficient, and low molecular weight components tend to bleed out. When Mv exceeds 23,000, the melt viscosity is high and molding and blending become difficult; further, the viscosity of the organic phase in the washing step increases, so that separation from the aqueous phase is slow and impurities remain. Mv is preferably from 12,000 to 22,000, more preferably from 13,000 to 21,000, and still more preferably from 14,000 to 20,000.
+
+Mv is calculated from the limiting viscosity [eta] of a methylene chloride solution at 20 degrees C, measured with an Ubbelohde viscometer, according to the Schnell equation [eta] = 1.23 x 10^-5 x Mv^0.83. The molecular weight is controlled mainly by the amount of a terminator relative to the dihydric phenol.
+
+Production Method
+
+The copolymer (A) may be produced by an interfacial polymerization method or by a melt transesterification method, the interfacial method being preferred because it allows the molecular weight and the siloxane content to be controlled accurately.
+
+In a preferred interfacial method, bisphenol A is first dissolved in an aqueous solution of an alkali metal hydroxide, such as sodium hydroxide, to which a small amount of an antioxidant such as sodium dithionite may be added. The solution is brought into contact with phosgene in the presence of methylene chloride to obtain a polycarbonate oligomer having chloroformate end groups. The weight-average molecular weight of the oligomer is preferably about 1,000 to 5,000.
+
+Next, the phenol-terminated polyorganosiloxane, dissolved in methylene chloride, is added to the oligomer solution, together with a polymerization catalyst such as triethylamine and an aqueous alkali solution, and the reaction is allowed to proceed with stirring at about 10 to 35 degrees C. A terminator, for example p-tert-butylphenol, phenol or p-cumylphenol, and an additional alkaline solution of bisphenol A are then added, and polymerization is continued. It is preferable that the polyorganosiloxane be reacted with the chloroformate groups before the bulk of the terminator is added, so that it is incorporated efficiently. The polyorganosiloxane may be added in portions, and static mixers or line mixers may be used to obtain fine and uniform dispersion of the two phases.
+
+After the reaction, the organic phase is separated and washed successively with an aqueous alkali solution, dilute hydrochloric acid and pure water until the electrical conductivity of the washing water becomes sufficiently low. The solvent is then removed, for example by kneading concentration, flushing into warm water or devolatilization in a vented extruder, and the product is dried under reduced pressure.
+
+Resin Composition and Molded Article
+
+The copolymer (A) may be used alone or as a resin composition. For example, a composition may contain the copolymer (A) and an aromatic polycarbonate resin (B) having no polyorganosiloxane block. In this case the amount of the copolymer (A) is selected according to the intended siloxane content of the composition, which is preferably from 0.5 to 30 mass%. Because the copolymer (A) has a high siloxane content, only a small amount of it is needed, so that the properties of the resin (B) are largely preserved. Other partner resins include polyesters, polyamides, styrenic resins and thermoplastic polyurethanes.
+
+Additives such as hindered phenol antioxidants, phosphorus antioxidants, ultraviolet absorbers, release agents, flame retardants, colorants and inorganic fillers may be blended within a range that does not impair the effects of the invention. The composition is obtained by melt-kneading the components with, for example, a single screw or twin screw extruder, preferably at 200 to 300 degrees C. A molded article is obtained by injection molding, extrusion molding, blow molding, press molding or casting from a solution. Suitable articles include bands and belts for wearable terminals, protective covers, grips, gaskets, cable sheaths, flexible films and interior parts of vehicles.
+
+Examples
+
+The invention is described in more detail by the following examples, which do not limit the invention.
+
+Measurement Methods
+
+The siloxane content was determined by proton NMR in deuterated chloroform. Mv was determined by the viscosity method described above. Melt viscosity was measured with a capillary rheometer at 240 degrees C and a shear rate of 100 s^-1. Tensile elongation at break and tensile modulus were measured on press-molded sheets 1 mm thick at 23 degrees C and a crosshead speed of 50 mm/min. For washability, the washed mixture was allowed to stand, and the time until a clear interface appeared was recorded.
+
+Preparation of Polycarbonate Oligomer
+
+Bisphenol A was dissolved in a 6.4 mass% aqueous sodium hydroxide solution containing sodium dithionite in an amount of 0.2 mass% based on the bisphenol A, to give a bisphenol A concentration of 13.5 mass%. This solution was fed at 40 L/h, together with methylene chloride at 15 L/h and phosgene at 4.0 kg/h, into a tubular reactor cooled with a jacket. The effluent was introduced into a stirred vessel, further aqueous alkali and a small amount of triethylamine were added, and the reaction was completed. The mixture was allowed to stand, and the aqueous phase was removed to give a methylene chloride solution of the oligomer having a concentration of 325 g/L and a chloroformate group concentration of 0.75 mol/L.
+
+Example A
+
+In a stirred vessel equipped with baffles and a cooling jacket were placed the oligomer solution, methylene chloride, and an allylphenol-terminated polydimethylsiloxane having an average chain length of 40, in an amount corresponding to 50 mass% of siloxane block in the final polymer. Triethylamine was added, followed with stirring by a 6.4 mass% aqueous sodium hydroxide solution, and the reaction was carried out for 20 minutes. Then p-tert-butylphenol in methylene chloride and an aqueous sodium hydroxide solution of bisphenol A were added, and polymerization was continued for 40 minutes. The mixture was diluted with methylene chloride, the organic phase was separated and washed with 0.03 mol/L aqueous sodium hydroxide, with 0.2 mol/L hydrochloric acid and repeatedly with pure water. After concentration and drying at 100 degrees C under reduced pressure, a copolymer having a siloxane content of 50.1 mass% and an Mv of 17,500 was obtained.
+
+Example B
+
+A copolymer was produced in the same manner as in Example A except that the amounts of the polydimethylsiloxane and bisphenol A were changed. The siloxane content was 43.2 mass% and Mv was 19,800.
+
+Example C
+
+A copolymer was produced in the same manner as in Example A except that the amount of the polydimethylsiloxane was increased and the amount of p-tert-butylphenol was adjusted. The siloxane content was 62.4 mass% and Mv was 14,200.
+
+Comparative Example A
+
+A copolymer was produced in the same manner as in Example A except that the amount of p-tert-butylphenol was reduced. The siloxane content was 50.3 mass% and Mv was 31,000.
+
+Comparative Example B
+
+A copolymer was produced in the same manner as in Example A except that the amount of p-tert-butylphenol was greatly increased. The siloxane content was 49.8 mass% and Mv was 8,200.
+
+Results
+
+The copolymers of Examples A, B and C had melt viscosities of 620, 910 and 310 Pa·s, respectively, and elongations at break of 340%, 310% and 290%. Their tensile moduli were 95, 180 and 38 MPa, showing that flexibility increases with the siloxane content. In each of these examples a clear interface appeared within 20 minutes in every washing stage.
+
+The copolymer of Comparative Example A showed an elongation at break of 360%, but its melt viscosity was as high as 2,900 Pa·s, and more than 2 hours were required for phase separation in the water washing stage, where an emulsion layer remained. The copolymer of Comparative Example B flowed readily, with a melt viscosity of 90 Pa·s, but its elongation at break was only 60%, and the surface of the molded sheet was tacky.
+
+These results show that a copolymer satisfying both the specified siloxane content and the specified viscosity-average molecular weight combines flexibility, extensibility, fluidity and ease of production.
+
+INDUSTRIAL APPLICABILITY
+
+The polycarbonate-polyorganosiloxane copolymer of the invention can be used as a soft molding material and as a modifier that efficiently imparts impact resistance, slidability and flame retardancy to other resins, in the electrical, electronic, automotive and daily goods fields.
+
+CLAIMS
+
+1. A polycarbonate-polyorganosiloxane copolymer (A), comprising: a polycarbonate block (A-1) formed of a repeating unit represented by the following general formula (I); and a polyorganosiloxane block (A-2) containing a repeating unit represented by the following general formula (II), wherein the polycarbonate-polyorganosiloxane copolymer satisfies the following requirements (1) to (3): (1) a content of the polyorganosiloxane block (A-2) in the polycarbonate-polyorganosiloxane copolymer (A) is from more than 40 mass% to 70 mass% or less; (2) the polycarbonate-polyorganosiloxane copolymer has a viscosity-average molecular weight of from 10,000 or more to 23,000 or less; and (3) the polycarbonate-polyorganosiloxane copolymer comprises, as the polycarbonate block (A-1), such a polycarbonate block that in the following general formula (I), "a" and "b" each represent 0, and X represents an isopropylidene group: wherein R1 and R2 each independently represent a halogen atom, an alkyl group having 1 to 6 carbon atoms, or an alkoxy group having 1 to 6 carbon atoms, X represents a single bond, an alkylene group having 1 to 8 carbon atoms, an alkylidene group having 2 to 8 carbon atoms, a cycloalkylene group having 5 to 15 carbon atoms, an arylene group having 6 to 12 carbon atoms, a cycloalkylidene group having 5 to 15 carbon atoms, a fluorenediyl group, an arylalkylene group having 7 to 15 carbon atoms, an arylalkylidene group having 7 to 15 carbon atoms, -S-, -SO-, -SO2-, -O-, or -CO-, R3 and R4 each independently represent a hydrogen atom, a halogen atom, an alkyl group having 1 to 6 carbon atoms, an alkoxy group having 1 to 6 carbon atoms, or an aryl group having 6 to 12 carbon atoms, and "a" and "b" each independently represent an integer of from 0 to 4.
+
+2. The polycarbonate-polyorganosiloxane copolymer according to claim 1, wherein the content of the polyorganosiloxane block (A-2) is from 42 mass% to 60 mass%.
+
+3. The polycarbonate-polyorganosiloxane copolymer according to claim 1 or 2, wherein the viscosity-average molecular weight is from 13,000 to 21,000.
+
+4. The polycarbonate-polyorganosiloxane copolymer according to any one of claims 1 to 3, wherein an average chain length of the repeating unit represented by general formula (II) in the polyorganosiloxane block (A-2) is from 20 to 120.
+
+5. The polycarbonate-polyorganosiloxane copolymer according to any one of claims 1 to 4, wherein R3 and R4 each represent a methyl group.
+
+6. The polycarbonate-polyorganosiloxane copolymer according to any one of claims 1 to 5, wherein a proportion of the unit in which "a" and "b" each represent 0 and X represents an isopropylidene group is 90 mol% or more of all repeating units of the polycarbonate block (A-1).
+
+7. A polycarbonate resin composition comprising the polycarbonate-polyorganosiloxane copolymer (A) according to any one of claims 1 to 6 and an aromatic polycarbonate resin (B) having no polyorganosiloxane block.
+
+8. The polycarbonate resin composition according to claim 7, wherein a content of polyorganosiloxane blocks in the composition is from 0.5 mass% to 30 mass%.
+
+9. A molded article comprising the polycarbonate-polyorganosiloxane copolymer according to any one of claims 1 to 6 or the polycarbonate resin composition according to claim 7 or 8.
+
+10. A method of producing the polycarbonate-polyorganosiloxane copolymer according to any one of claims 1 to 6, comprising reacting a polycarbonate oligomer having a chloroformate group with a polyorganosiloxane having phenolic hydroxyl groups at both terminals by interfacial polymerization in the presence of an organic solvent, an aqueous alkali solution and a terminator.

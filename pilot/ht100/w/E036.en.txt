@@ -1,0 +1,121 @@
+DELIVERY SYSTEM FOR PROVIDING SELF-HARDENING CALCIUM SILICATE BASED COMPOSITIONS USED IN MEDICAL APPLICATIONS
+
+TECHNICAL FIELD
+
+The present invention relates to the field of delivery and injection systems, preferably for medical applications and in particular for dentistry. More specifically, it relates to a kit of parts for providing a calcium silicate based cement able to self-harden, in which an anhydrous calcium silicate semi-solid and an aqueous semi-solid are stored separately and are brought together at the time of use. The invention further relates to the hardened material obtained from the kit and to delivery and injection systems comprising the kit.
+
+BACKGROUND ART
+
+Calcium silicate based cements have become established materials in restorative dentistry and endodontics. They are used for pulp capping, pulpotomy, repair of root and furcation perforations, apexification, retrograde filling, root canal obturation and dentine replacement. Their main constituent, tricalcium silicate, reacts with water to form a calcium silicate hydrate gel and calcium hydroxide. The reaction gives a strongly alkaline environment, releases calcium ions and allows the material to set in the presence of moisture, including blood and tissue fluids.
+
+Many commercial products are supplied as a powder and a liquid. The practitioner either mixes them by hand on a slab or doses the liquid into a capsule that is then vibrated in a mixing device. Hand mixing is sensitive to the operator. The proportion of powder to liquid varies from one preparation to the next, air is entrapped, and part of the powder may remain unwetted. These variations affect the consistency, setting time, porosity and mechanical strength of the set cement. The mixed mass is often sandy and difficult to carry into a narrow root canal or a small retrograde cavity, and a large part of each preparation is wasted.
+
+Premixed single-paste materials have been proposed to overcome some of these drawbacks. In such materials the calcium silicate is dispersed in a water-free liquid, and setting depends on water diffusing into the paste from the surrounding tissues after placement. The depth and rate of hydration then depend on the moisture available at the site, which the practitioner can neither measure nor control. Setting may take many hours, the material may be washed out in the meantime, and the core of a thick filling may remain soft. A premixed paste is also liable to stiffen in its container once the container has been opened.
+
+Two-paste systems offer a further route. However, a paste containing hydraulic particles is very sensitive to traces of water passing through the walls of ordinary plastic packaging, and two pastes of different rheology tend to be extruded at unequal rates, so that the composition leaving the nozzle is not homogeneous. In addition, several known formulations contain calcium phosphates or other phosphorus compounds. Such compounds can react with the calcium ions and calcium hydroxide released during hydration, form precipitates on the surface of the silicate grains and modify the setting kinetics.
+
+There is therefore a need for a system that stores a calcium silicate based material stably over a long period, delivers it as a homogeneous composition in a reproducible proportion without manual dosing, and provides a cement that sets rapidly and independently of the moisture present at the application site.
+
+SUMMARY OF THE INVENTION
+
+The invention addresses this need by providing a kit of parts for providing a calcium silicate based cement. The kit comprises a first container and a second container. The first container is waterproof and comprises an anhydrous calcium silicate semi-solid comprising tricalcium silicate particles, a non-aqueous carrier and, optionally, a radiopacifier. The second container comprises an aqueous semi-solid comprising purified water, a radiopacifier and a set accelerator. The volume ratio between the anhydrous calcium silicate semi-solid and the aqueous semi-solid ranges from 1 to 10, preferably from 1 to 5, and is more preferably about 1. Neither the first container nor the second container comprises any phosphorus compound.
+
+Because both components are semi-solids, they can be extruded from their containers through a common mixing element and combined without any weighing, counting of drops or trituration. The water needed for hydration is brought by the second semi-solid and is distributed throughout the mass at the moment of mixing, so that setting proceeds uniformly in the bulk of the material. The waterproof first container protects the tricalcium silicate from premature hydration during storage. The set accelerator, which is kept on the aqueous side, shortens the setting time without affecting the storage stability of the reactive phase. The absence of phosphorus compounds avoids competing precipitation reactions.
+
+The invention also provides a hardened material obtained by mixing the two semi-solids of the kit and allowing the mixture to set, and a delivery or injection system, such as a double-barrel syringe fitted with a static mixer, that comprises the kit.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Figure 1 is a schematic longitudinal section of a delivery system according to one embodiment, comprising a double-barrel syringe, a static mixer and an intraoral tip.
+
+Figure 2 is a schematic view of an alternative embodiment in which the first and second containers are individual syringes joined by a connector for mixing by reciprocal transfer.
+
+Figure 3 is a flow diagram of the steps from dispensing of the two semi-solids to formation of the hardened material.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Definitions
+
+In the present description, a semi-solid is a material that keeps its shape at rest or flows only very slowly under its own weight, but flows when a moderate force is applied, for example on the plunger of a syringe. Pastes, gels and creams are examples. An anhydrous semi-solid is one to which no water has been intentionally added and whose residual water content is preferably less than 1% by weight, more preferably less than 0.5% by weight. A container is waterproof when it substantially prevents the ingress of liquid water and water vapour under normal storage conditions for the intended shelf life. The term about, applied to a volume ratio, includes the variations that result from the manufacturing tolerances of the containers and plungers, typically plus or minus 10%.
+
+The anhydrous calcium silicate semi-solid
+
+The reactive phase comprises tricalcium silicate particles. The tricalcium silicate is preferably synthetic and of high purity, so that the content of aluminates, sulfates and heavy metals associated with Portland-type clinkers is low or negligible. Minor amounts of dicalcium silicate may be present. The particles preferably have a median diameter from 0.5 to 15 micrometres, more preferably from 1 to 8 micrometres. Fine particles hydrate quickly and pass easily through narrow tips, whereas an excessive proportion of very fine particles increases the demand for carrier and makes the paste stiff. The tricalcium silicate may represent from 30% to 85% by weight of the anhydrous semi-solid.
+
+The non-aqueous carrier is a biocompatible liquid, or mixture of liquids, that does not react appreciably with tricalcium silicate and is preferably miscible with water, so that the aqueous semi-solid can penetrate it on mixing and reach the particle surfaces. Suitable carriers include polyethylene glycols having a low average molecular weight, such as PEG 200 to PEG 600, propylene glycol, anhydrous glycerol, N-methyl-2-pyrrolidone, dimethyl sulfoxide and vegetable or synthetic oils combined with a surfactant. Polyethylene glycol and propylene glycol are preferred. The carrier should be dried before use, for example over a molecular sieve or under reduced pressure. A rheology modifier, such as fumed silica or a high molecular weight polyethylene glycol, may be added to prevent the particles from settling and to adjust the extrusion force.
+
+A radiopacifier may be included in the anhydrous semi-solid. It allows the clinician to distinguish the material from dentine and bone on a radiograph. Examples are zirconium oxide, tantalum oxide, calcium tungstate, barium sulfate and ytterbium fluoride. Zirconium oxide is preferred because it is chemically inert in the alkaline medium and does not discolour the tooth. The radiopacifier may represent up to 50% by weight of the anhydrous semi-solid.
+
+The aqueous semi-solid
+
+The second component comprises purified water, a radiopacifier and a set accelerator. The purified water may be distilled, deionised or obtained by reverse osmosis. It preferably represents from 15% to 60% by weight of the aqueous semi-solid.
+
+The radiopacifier may be the same as or different from that of the first component. Its presence serves two purposes. It maintains the radiopacity of the mixed material, which would otherwise be diluted by the aqueous component, and it provides a solid charge that gives the water-based component a consistency close to that of the anhydrous paste. Matching the viscosities in this way is important for even extrusion from a multi-barrel device. Preferably, the apparent viscosities of the two semi-solids, measured at the same temperature and shear rate, differ by a factor of no more than three.
+
+The set accelerator increases the rate of hydration of tricalcium silicate. Calcium chloride is preferred. Calcium formate, calcium nitrate, calcium lactate and combinations of these may also be used. The accelerator may represent from 1% to 20% by weight of the aqueous semi-solid, preferably from 3% to 15%.
+
+The aqueous semi-solid further preferably comprises a thickening or gelling agent that retains the water and prevents phase separation during storage. Examples are hydroxyethyl cellulose, hydroxypropyl methylcellulose, polyvinyl alcohol, polyvinylpyrrolidone and water-soluble polycarboxylate polymers, typically in an amount from 0.1% to 5% by weight. Clays or fumed silica may be used for the same purpose.
+
+Exclusion of phosphorus compounds
+
+Neither semi-solid contains a phosphorus compound. In particular, calcium phosphates, hydroxyapatite, sodium or potassium phosphates, phosphate buffers, phosphoric acid esters and phosphorus-containing surfactants or polymers are not used. Raw materials are selected accordingly, and phosphorus is at most present as an unavoidable trace impurity that has no technical effect. The calcium released on hydration therefore remains available for the formation of calcium hydroxide and for exchange with the surrounding tissues.
+
+Containers and delivery systems
+
+The first container may be a syringe barrel, cartridge, capsule or sachet made of a material having a low water vapour transmission rate, such as glass, aluminium, a cyclic olefin copolymer or a multilayer laminate including a metal foil. A polypropylene or polycarbonate barrel may also be used if it is sealed in an aluminium pouch containing a desiccant. Caps and plunger seals are preferably made of an elastomer of low permeability, such as bromobutyl rubber. The second container is preferably also tight, to prevent loss of water by evaporation.
+
+In the embodiment of Figure 1, the first and second containers are the two parallel barrels of a double syringe. A common plunger drives two pistons, and the outlets of the barrels lead to a static mixer having a series of helical elements that divide and recombine the streams. A fine, bendable tip at the end of the mixer places the material directly in the cavity or canal. A volume ratio of 1 is obtained with barrels of equal cross-section. Other ratios within the claimed range are obtained with barrels of different cross-section. The mixer may be discarded after each use and the barrels capped, so that the remaining material is used on a later occasion.
+
+In the embodiment of Figure 2, each semi-solid is held in its own syringe. The syringes are connected by a female-to-female connector and the contents are passed back and forth, for example ten to thirty times, until a uniform colour and texture are obtained. A coloured marker may be added to one of the semi-solids to make incomplete mixing visible. Unit-dose sachets or a two-compartment capsule with a frangible partition may also be used.
+
+Use and hardened material
+
+As shown in Figure 3, the two semi-solids are dispensed in the fixed volume ratio, mixed, applied to the site and left to set. The mixture is cohesive, can be shaped with dental instruments and resists washout. Setting begins within the bulk without awaiting diffusion of tissue fluids. The hardened material comprises calcium silicate hydrate, calcium hydroxide, residual unreacted silicate and the radiopacifier, the carrier being partly leached out and partly retained in the porosity. It may serve as a dentine substitute, pulp capping material, repair material, root-end filling or root canal filling. Outside dentistry, the kit may be adapted for filling bone defects.
+
+The proportion between the two semi-solids can be chosen according to the indication. A ratio close to 1 supplies ample water and gives a fluid mixture suited to injection into canals. A higher proportion of the anhydrous semi-solid gives a denser mass with a higher final strength, suited to the restoration of dentine, in which case part of the water required for complete hydration may also be taken up from the surroundings.
+
+EXAMPLES
+
+The following examples illustrate the invention without limiting it. Percentages are by weight.
+
+Example 1
+
+An anhydrous semi-solid was prepared by dispersing 55% tricalcium silicate (median diameter about 4 micrometres) and 22% zirconium oxide in 22% dried polyethylene glycol 400, with 1% fumed silica. Mixing was carried out in a planetary mixer under reduced pressure and in dry conditions. An aqueous semi-solid was prepared by dissolving 8% calcium chloride in 36% purified water, dispersing 1.5% hydroxyethyl cellulose in the solution and incorporating 54.5% zirconium oxide. The two pastes were filled into the barrels of a 1:1 double syringe, which was capped and sealed in an aluminium pouch with a desiccant.
+
+Example 2
+
+The pastes of Example 1 are extruded through a static mixer into moulds held at 37 degrees Celsius and high relative humidity. Initial and final setting times are determined with Gillmore-type needles, compressive strength is measured after storage in water for 24 hours and 28 days, and radiopacity is expressed as equivalent aluminium thickness according to ISO 6876. The pH and calcium content of the immersion water are followed over the same period. A comparison may be made with the anhydrous semi-solid alone exposed only to external moisture, and with a mixture prepared without calcium chloride, to assess the contribution of internally supplied water and of the accelerator.
+
+Example 3
+
+Storage stability is assessed by keeping pouched syringes at 40 degrees Celsius and 75% relative humidity for several months. At intervals, the extrusion force of each paste, the delivered volume ratio and the setting time of the mixture are measured and compared with the initial values. Hardening or a marked increase in extrusion force of the anhydrous paste indicates ingress of water.
+
+Modifications of the embodiments described above that are apparent to a person skilled in the art are intended to fall within the scope of the appended claims.
+
+CLAIMS
+
+1. A kit of parts for providing a calcium-silicate based cement, said kit of parts comprising a first container and a second container, wherein: the first container is waterproof and comprises an anhydrous calcium silicate semi-solid comprising tricalcium silicate particles, a non-aqueous carrier and optionally a radiopacifier; the second container comprises an aqueous semi-solid comprising purified water, a radiopacifier and a set accelerator; the volume ratio between the anhydrous calcium silicate semi-solid and the aqueous semi-solid ranges from 1 to 10; and provided that said first and second containers do not comprise any phosphorus compounds.
+
+2. The kit of parts according to claim 1, wherein the volume ratio between the anhydrous calcium silicate semi-solid and the aqueous semi-solid ranges from 1 to 5.
+
+3. The kit of parts according to claim 2, wherein the volume ratio is about 1.
+
+4. The kit of parts according to any one of claims 1 to 3, wherein the non-aqueous carrier is selected from polyethylene glycol, propylene glycol, anhydrous glycerol, N-methyl-2-pyrrolidone, dimethyl sulfoxide, oils and mixtures thereof.
+
+5. The kit of parts according to any one of claims 1 to 4, wherein the set accelerator is selected from calcium chloride, calcium formate, calcium nitrate, calcium lactate and mixtures thereof.
+
+6. The kit of parts according to claim 5, wherein the set accelerator is calcium chloride and represents from 1% to 20% by weight of the aqueous semi-solid.
+
+7. The kit of parts according to any one of claims 1 to 6, wherein the radiopacifier is selected from zirconium oxide, tantalum oxide, calcium tungstate, barium sulfate, ytterbium fluoride and mixtures thereof.
+
+8. The kit of parts according to any one of claims 1 to 7, wherein the aqueous semi-solid further comprises a thickening agent.
+
+9. The kit of parts according to any one of claims 1 to 8, wherein the tricalcium silicate particles have a median diameter from 0.5 to 15 micrometres.
+
+10. A hardened material obtained by mixing the anhydrous calcium silicate semi-solid and the aqueous semi-solid of the kit of parts according to any one of claims 1 to 9 and allowing the resulting mixture to set.
+
+11. A delivery or injection system comprising the kit of parts according to any one of claims 1 to 9.
+
+12. The delivery or injection system according to claim 11, comprising a double-barrel syringe, one barrel forming the first container and the other barrel forming the second container, and a static mixer connectable to outlets of both barrels.
+
+13. The kit of parts according to any one of claims 1 to 9, for use in a dental treatment selected from pulp capping, pulpotomy, perforation repair, apexification, retrograde filling, root canal filling and dentine replacement.

@@ -1,0 +1,131 @@
+VEHICLE TRANSMISSION, POWERTRAIN AND VEHICLE
+
+TECHNICAL FIELD
+
+The present disclosure relates to a vehicle transmission having a plurality of forward gear trains arranged between parallel shafts, and further relates to a powertrain including such a transmission and to a vehicle in which the powertrain is mounted.
+
+BACKGROUND ART
+
+A transmission of the parallel-shaft type is widely used in vehicles. Such a transmission typically has an input shaft that receives a driving force from a driving source, such as an internal combustion engine or an electric motor, and an output shaft disposed in parallel with the input shaft. A plurality of gear trains having mutually different gear ratios are provided between the two shafts. Each gear train consists of a gear fixed to one shaft and a meshing gear rotatably fitted on the other shaft. A synchronizer disposed next to the rotatably fitted gear selectively couples that gear to its shaft, whereby one of the gear ratios is established. The driving force is taken out from the output shaft through a final drive gear, which meshes with a final driven gear of a differential gear and thereby drives the left and right wheels.
+
+In a vehicle having a transversely installed transmission, the space in the width direction is severely limited, and an increase in the number of forward speeds tends to lengthen the transmission. In a conventional arrangement, the final drive gear occupies its own dedicated region on the output shaft. The gear trains and synchronizers are placed side by side, and the final drive gear is placed further along the shaft, beyond them. The axial length of the transmission is then approximately the sum of the widths of all the gears, all the synchronizers and the final drive gear, together with the clearances between them. There is accordingly a demand for an arrangement that reduces the axial length of the transmission without reducing the number of forward speeds and without requiring narrower gear teeth that would lower the torque capacity.
+
+SUMMARY OF THE INVENTION
+
+An object of the present disclosure is to provide a vehicle transmission whose dimension in the axial direction can be reduced, and to provide a powertrain and a vehicle that include such a transmission.
+
+According to one aspect, a vehicle transmission comprises an input shaft into which a driving force from a driving source is to be input, an output shaft disposed in parallel with the input shaft, and a plurality of gear trains for forward gears provided between the input shaft and the output shaft. The output shaft is equipped with a final drive gear configured to drive a differential gear. Each of the gear trains comprises a fixed gear fixed to one of the input shaft and the output shaft, and a fitted gear rotatably fitted on the other of the two shafts. The fitted gear of each gear train is capable of being fixed to its shaft via a synchronizer provided adjacent to the fitted gear on the same axis. A predetermined gear train among the gear trains includes its fixed gear in a position adjacent to the final drive gear on the output shaft, and the final drive gear is disposed in a region that overlaps, in the axial direction, with a predetermined synchronizer for the predetermined gear train.
+
+With this arrangement, the predetermined synchronizer and the final drive gear are located on different shafts but share a common range in the axial direction. The axial space that the synchronizer necessarily occupies beside the fitted gear of the predetermined gear train on the input shaft is mirrored on the output shaft by a space that would otherwise remain empty next to the fixed gear. By placing the final drive gear in that space, the width of the final drive gear no longer has to be added separately to the overall length. The axial length of the transmission can thus be reduced while the face widths of the gear trains and of the final drive gear are maintained.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a skeleton diagram showing a powertrain that includes a transmission according to a first embodiment.
+
+FIG. 2 is an enlarged sectional view showing the final drive gear, a predetermined gear train and a predetermined synchronizer of the first embodiment.
+
+FIG. 3 is a side view, seen in the axial direction, showing a positional relationship among the input shaft, the output shaft and the differential gear.
+
+FIG. 4 is a skeleton diagram showing a powertrain that includes a transmission according to a second embodiment.
+
+FIG. 5 is a schematic plan view of a vehicle in which the powertrain is mounted.
+
+DETAILED DESCRIPTION
+
+Embodiments are described below with reference to the drawings. The same reference signs denote the same or corresponding parts, and repeated description of them is omitted. In the following description, the term "axial direction" means the direction along the rotation axes of the input shaft and the output shaft, and the term "radial direction" means a direction perpendicular to a rotation axis. The side on which the driving source is located is referred to as the first side, and the opposite side as the second side.
+
+First Embodiment
+
+Overall configuration
+
+As shown in FIG. 1, a powertrain includes a driving source 2, a clutch 3, a transmission 1 and a differential gear 6. In this embodiment, the driving source 2 is an internal combustion engine. The clutch 3 is interposed between a crankshaft of the engine and an input shaft 10 of the transmission 1, and connects or interrupts transmission of the driving force. The clutch 3 may be a dry single-plate clutch operated by a clutch pedal, or may be operated by an actuator so that the transmission 1 functions as an automated manual transmission.
+
+The transmission 1 includes the input shaft 10, an output shaft 20, and six gear trains G1 to G6 for forward gears. The input shaft 10 and the output shaft 20 are housed in a transmission case and are supported by bearings so as to be rotatable about mutually parallel axes. The gear trains G1, G2, G3, G4, G5 and G6 respectively establish first to sixth forward speeds, the gear ratio (input rotational speed divided by output rotational speed) decreasing in this order.
+
+In the illustrated example, the gear trains are arranged, from the first side toward the second side, in the order of the first speed, the second speed, the third speed, the fourth speed, the fifth speed and the sixth speed, and the final drive gear 28 is located between the fixed gears 25 and 26 as described later. It should be understood that this order is one example, and that other orders may be adopted so long as the relationship between the final drive gear and the predetermined synchronizer described below is satisfied.
+
+Gear trains
+
+The first-speed gear train G1 includes a fixed gear 11 fixed to the input shaft 10 and a loosely fitted gear 21 rotatably fitted on the output shaft 20. The second-speed gear train G2 includes a fixed gear 12 fixed to the input shaft 10 and a loosely fitted gear 22 rotatably fitted on the output shaft 20. The third-speed gear train G3 includes a loosely fitted gear 13 on the input shaft 10 and a fixed gear 23 on the output shaft 20. Likewise, the fourth-speed, fifth-speed and sixth-speed gear trains G4 to G6 include loosely fitted gears 14, 15 and 16 on the input shaft 10 and fixed gears 24, 25 and 26 on the output shaft 20, respectively.
+
+The loosely fitted gears correspond to the "fitted gears" recited in the claims. Each loosely fitted gear is supported on its shaft through, for example, a needle roller bearing, and is restricted from moving in the axial direction by a step portion, a collar or a thrust washer. Each fixed gear is integrally formed with its shaft or is joined to the shaft by spline fitting, press fitting or welding. The fixed gear and the loosely fitted gear of each gear train constantly mesh with each other. Helical gears are preferably used in order to reduce meshing noise.
+
+Synchronizers
+
+Three synchronizers 40, 50 and 60 are provided. The synchronizer 40 is disposed on the output shaft 20 between the loosely fitted gears 21 and 22 and is shared by the first and second speeds. The synchronizer 50 is disposed on the input shaft 10 between the loosely fitted gears 13 and 14 and is shared by the third and fourth speeds. The synchronizer 60 is disposed on the input shaft 10 between the loosely fitted gears 15 and 16 and is shared by the fifth and sixth speeds. In this embodiment, the sixth-speed gear train G6 is the predetermined gear train and the synchronizer 60 is the predetermined synchronizer.
+
+Each synchronizer has a hub that rotates together with the shaft, a sleeve spline-fitted on the hub so as to be slidable in the axial direction, synchronizer rings, and clutch gears provided on the adjacent loosely fitted gears. When a shift fork moves the sleeve toward one loosely fitted gear, the synchronizer ring frictionally equalizes the rotational speeds, after which the sleeve engages the clutch gear and the loosely fitted gear is fixed to the shaft. In a neutral position, both loosely fitted gears are free to rotate relative to the shaft.
+
+Final drive gear and differential gear
+
+The final drive gear 28 is fixed to the output shaft 20 and meshes with a final driven gear 61 attached to a differential case of the differential gear 6. The differential gear 6 distributes the driving force to left and right drive shafts 62.
+
+As shown in FIG. 2, along the axial direction the fifth-speed gear train G5, the synchronizer 60 and the sixth-speed gear train G6 occupy successive positions. On the output shaft 20, the final drive gear 28 is disposed in the range corresponding to the synchronizer 60, between the fixed gear 25 and the fixed gear 26, with no other gear or synchronizer between the final drive gear 28 and the fixed gear 26. The fixed gear 26 is thus adjacent to the final drive gear 28, and the final drive gear 28 overlaps the synchronizer 60 in the axial direction.
+
+Here, "overlaps in the axial direction" means that, when the final drive gear 28 and the synchronizer 60 are projected onto a plane containing the rotation axis, their ranges along the axis at least partly coincide. It suffices that the tooth portion of the final drive gear 28 overlaps a part of the sleeve, the hub or the synchronizer rings of the synchronizer 60. From the viewpoint of shortening the transmission, the overlap is preferably at least half of the face width of the final drive gear 28, and more preferably the entire face width of the final drive gear 28 lies within the axial range occupied by the synchronizer 60, including the stroke range of the sleeve.
+
+Radial relationship
+
+The synchronizer 60 and the final drive gear 28 face each other across the space between the two shafts. Interference between them is avoided by setting their radii so that the sum of the maximum outer radius of the synchronizer 60, including the shift fork where the fork enters that space, and the tip radius of the final drive gear 28 is smaller than the distance between the axis of the input shaft 10 and the axis of the output shaft 20.
+
+The final drive gear 28 generally has a small number of teeth in order to obtain a large final reduction ratio, and so has a small diameter. In the sixth-speed gear train, which has the smallest gear ratio, the loosely fitted gear 16 on the input shaft has a large diameter and the fixed gear 26 on the output shaft has a relatively small diameter. The small diameters on the output shaft side leave room between the shafts for the synchronizer 60 and the final drive gear 28 to face each other. The shift fork for the synchronizer 60 is preferably disposed on the side of the input shaft 10 opposite to the output shaft 20, or at a circumferential position away from the plane containing both shaft axes, as shown in FIG. 3.
+
+Arrangement seen in the axial direction
+
+As shown in FIG. 3, the axis of the input shaft 10, the axis of the output shaft 20 and the axis of the differential gear 6 are arranged at the vertices of a triangle when seen in the axial direction. The final driven gear 61 has a large diameter and overlaps the input shaft assembly in this view. Its axial position coincides with that of the final drive gear 28, and therefore with that of the synchronizer 60. The radial dimensions are selected so that the tip circle of the final driven gear 61 clears the outer periphery of the synchronizer 60. Because the synchronizer 60 is smaller in diameter than a typical loosely fitted gear at the same position, this clearance is readily secured, and the input shaft 10 can be placed close to the axis of the differential gear 6.
+
+Operation
+
+When the sleeve of the synchronizer 60 is moved to the loosely fitted gear 16 and the clutch 3 is engaged, the driving force flows from the input shaft 10 through the loosely fitted gear 16, the fixed gear 26, the output shaft 20, the final drive gear 28 and the final driven gear 61 to the differential gear 6, so that the sixth speed is established. The other speeds are established in the same manner by the corresponding synchronizers. Because the fixed gear 26 and the final drive gear 28 are close to each other, the portion of the output shaft 20 that carries torque between them is short, and its torsional and bending deformation are small.
+
+Effects
+
+In a comparative example in which the final drive gear is placed outside all of the gear trains and synchronizers, the overall length includes the face width of the final drive gear and an associated clearance in addition to the widths of the gear trains and synchronizers. In the present embodiment, this portion is absorbed within the range that the synchronizer 60 occupies. As a purely illustrative design example, if the final drive gear 28 has a face width of 30 mm and the axial range of the synchronizer 60 is 34 mm, the final drive gear 28 can be accommodated entirely within that range, and the length of the gear arrangement can be shortened by an amount approaching the face width of the final drive gear 28, less any additional clearance needed for assembly. The actual amount depends on the torque capacity, the bearing layout and the shift mechanism.
+
+Second Embodiment
+
+FIG. 4 shows a transmission 200 according to a second embodiment. The transmission 200 includes six gear trains G201 to G206 for forward gears. Fixed gears 211 and 212 are fixed to the input shaft 10 and mesh with loosely fitted gears 221 and 222 on the output shaft 20. Loosely fitted gears 213 to 216 on the input shaft 10 mesh with fixed gears 223 to 226 on the output shaft 20. The gear train G206 is the predetermined gear train, and its fixed gear 226 is adjacent to the final drive gear 28.
+
+The second embodiment differs from the first embodiment in the order of the gear trains along the shafts. The pair formed by the fifth and sixth speeds is located at the first side, near the driving source 2, and the final drive gear 28 is correspondingly located near the first side. The final drive gear 28 again overlaps the synchronizer 60 in the axial direction. This arrangement places the differential gear 6 close to the driving source side, which may be advantageous for equalizing the lengths of the left and right drive shafts 62 in a transversely mounted powertrain.
+
+Modifications
+
+The number of forward gear trains is not limited to six and may be, for example, four, five, seven or eight. A reverse gear train may additionally be provided, for example by means of a reverse idler gear that is slidable along an idler shaft, or by a gear train having its own synchronizer.
+
+The predetermined synchronizer need not be shared by two speeds; it may serve the predetermined gear train alone. The predetermined gear train need not be the highest speed. Another gear train whose loosely fitted gear is on the input shaft and whose fixed gear is small enough to permit the described arrangement may be chosen. The synchronizers may be of the single-cone, double-cone or triple-cone type. The driving source may be an electric motor, or a combination of an engine and a motor, in which case the clutch may be omitted or additional clutches may be provided.
+
+Vehicle
+
+As shown in FIG. 5, a vehicle 100 includes the powertrain described above mounted in a front compartment, with the input shaft 10 and the output shaft 20 extending in the vehicle width direction. The drive shafts 62 are connected to front wheels 101. Since the axial length of the transmission 1 or 200 is reduced, the powertrain is readily accommodated between the frame members, leaving room for auxiliary devices or for a structure that absorbs collision energy. The powertrain may also be applied to a rear-engine or mid-engine vehicle.
+
+CLAIMS
+
+1. A vehicle transmission, comprising: an input shaft into which a driving force from a driving source is to be input; an output shaft disposed in parallel with the input shaft; and a plurality of gear trains for forward gears provided between the input shaft and the output shaft, wherein: the output shaft is equipped with a final drive gear configured to drive a differential gear; each of the plurality of gear trains comprises a fixed gear fixed to one of the input shaft and the output shaft, and a fitted gear rotatably fitted on the other of the input shaft and the output shaft; the fitted gear of each of the plurality of gear trains is provided to be capable of being fixed to the input shaft or the output shaft via a synchronizer that is provided adjacent to the fitted gear on the same axis as the fitted gear; a predetermined gear train among the plurality of gear trains includes the fixed gear in a position adjacent to the final drive gear on the output shaft; and the final drive gear is disposed in a region that overlaps, in an axial direction, with a predetermined synchronizer for the predetermined gear train.
+
+2. The vehicle transmission according to claim 1, wherein the fitted gear of the predetermined gear train is rotatably fitted on the input shaft, and the predetermined synchronizer is provided on the input shaft.
+
+3. The vehicle transmission according to claim 1 or 2, wherein the predetermined gear train is a gear train that has the smallest gear ratio among the plurality of gear trains.
+
+4. The vehicle transmission according to any one of claims 1 to 3, wherein the predetermined synchronizer is shared by the predetermined gear train and another gear train among the plurality of gear trains, and is disposed between the fitted gears of these two gear trains.
+
+5. The vehicle transmission according to claim 4, wherein the final drive gear is disposed on the output shaft between the fixed gear of the predetermined gear train and the fixed gear of the other gear train.
+
+6. The vehicle transmission according to any one of claims 1 to 5, wherein an entire face width of the final drive gear lies within an axial range occupied by the predetermined synchronizer.
+
+7. The vehicle transmission according to any one of claims 1 to 6, wherein a sum of a maximum outer radius of the predetermined synchronizer and a tip radius of the final drive gear is smaller than a distance between a rotation axis of the input shaft and a rotation axis of the output shaft.
+
+8. The vehicle transmission according to any one of claims 1 to 7, wherein the plurality of gear trains includes at least one gear train whose fitted gear is rotatably fitted on the output shaft and at least one gear train whose fitted gear is rotatably fitted on the input shaft.
+
+9. The vehicle transmission according to claim 8, wherein fitted gears of gear trains for a first speed and a second speed are rotatably fitted on the output shaft, and fitted gears of gear trains for a third speed and higher speeds are rotatably fitted on the input shaft.
+
+10. The vehicle transmission according to any one of claims 1 to 9, wherein the plurality of gear trains includes six gear trains for a first speed to a sixth speed.
+
+11. The vehicle transmission according to any one of claims 1 to 10, further comprising a shift fork that moves a sleeve of the predetermined synchronizer, the shift fork being disposed at a position that avoids interference with the final drive gear.
+
+12. A powertrain comprising: a driving source; the vehicle transmission according to any one of claims 1 to 11; and a differential gear having a final driven gear that meshes with the final drive gear.
+
+13. The powertrain according to claim 12, further comprising a clutch interposed between the driving source and the input shaft.
+
+14. A vehicle comprising the powertrain according to claim 12 or 13 and drive wheels connected to the differential gear.
+
+15. The vehicle according to claim 14, wherein the powertrain is mounted such that the input shaft and the output shaft extend in a width direction of the vehicle.

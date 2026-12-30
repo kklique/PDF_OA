@@ -1,0 +1,147 @@
+GLYCOSAMINOGLYCAN-PRODUCING PROMOTER AND COMPOSITION FOR PROMOTING GLYCOSAMINOGLYCAN PRODUCTION
+
+TECHNICAL FIELD
+
+The present invention relates to a glycosaminoglycan-producing promoter containing, as an active ingredient, an inositol derivative in which a sugar is bound to inositol, and to a composition for promoting glycosaminoglycan production that contains the promoter and a pharmaceutically acceptable carrier.
+
+BACKGROUND ART
+
+Glycosaminoglycans are linear polysaccharides composed of repeating disaccharide units, each unit typically containing an amino sugar and either a uronic acid or galactose. Representative glycosaminoglycans include hyaluronic acid, chondroitin sulfate, dermatan sulfate, heparan sulfate, heparin, and keratan sulfate. Except for hyaluronic acid, these molecules are generally synthesized as side chains covalently bound to core proteins to form proteoglycans, whereas hyaluronic acid is synthesized at the plasma membrane by hyaluronan synthases and extruded directly into the extracellular space.
+
+In the skin, glycosaminoglycans occupy the spaces between collagen and elastin fibers of the dermis, where they retain large amounts of water and thereby contribute to hydration, turgor, and elasticity. In articular cartilage, chondroitin sulfate and hyaluronic acid are important for resistance to compressive load and for lubrication. Glycosaminoglycans also participate in cell adhesion, cell migration, the storage and presentation of growth factors, and wound repair.
+
+The amount of glycosaminoglycans in tissue is known to decrease with aging. It also decreases as a result of ultraviolet irradiation, inflammation, and other stresses. Such a decrease is associated with dryness of the skin, loss of elasticity, the formation of wrinkles and sagging, delayed wound healing, and deterioration of joint function.
+
+To compensate for this decrease, glycosaminoglycans themselves have been applied to the skin, administered orally, or injected. However, high-molecular-weight glycosaminoglycans penetrate the stratum corneum poorly, are degraded in the digestive tract, and, when injected, are removed from the tissue over time. Accordingly, there is a demand for a material that acts on the cells of the living body and enhances their own ability to produce glycosaminoglycans. Various substances, such as retinoids and certain growth factors, have been reported to increase glycosaminoglycan synthesis, but some of them cause irritation, are unstable in formulations, or are expensive to produce. A material that is highly water-soluble, stable, and suitable for long-term use is therefore desired.
+
+Inositol is a cyclic polyol having six hydroxyl groups and is found widely in animals, plants, and microorganisms. Derivatives in which a sugar is bound to inositol are found in various natural sources, including plant seeds and fermented products, and can also be prepared by enzymatic transglycosylation. It has not been sufficiently clarified, however, what effect such derivatives have on the production of glycosaminoglycans.
+
+SUMMARY OF THE INVENTION
+
+An object of the present invention is to provide a glycosaminoglycan-producing promoter that effectively promotes the production of glycosaminoglycans and that can be used safely in various product forms. Another object is to provide a composition for promoting glycosaminoglycan production that contains such a promoter.
+
+As a result of intensive studies, the present inventors found that an inositol derivative in which a sugar is bound to inositol increases the amount of glycosaminoglycans produced by cultured cells, and completed the present invention on the basis of this finding.
+
+That is, one aspect of the invention is a glycosaminoglycan-producing promoter comprising, as an active ingredient, an inositol derivative in which a sugar binds to inositol. Another aspect is a composition for promoting glycosaminoglycan production comprising the above promoter and a pharmaceutically acceptable carrier. The sugar may be a monosaccharide or an oligosaccharide, for example galactose, glucose, mannose, or fructose, or an oligosaccharide composed of these units. The glycosaminoglycan whose production is promoted may be, for example, hyaluronic acid or a sulfated glycosaminoglycan.
+
+According to the invention, the production of glycosaminoglycans by cells such as dermal fibroblasts, epidermal keratinocytes, chondrocytes, and synovial cells can be promoted. Because the active ingredient is highly soluble in water and chemically stable, it can readily be incorporated into cosmetics, quasi-drugs, pharmaceuticals, and foods and drinks.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a graph showing the relative amount of hyaluronic acid produced by human dermal fibroblasts cultured in the presence of galactinol at various concentrations.
+
+FIG. 2 is a graph showing the relative amount of sulfated glycosaminoglycans produced by human dermal fibroblasts cultured in the presence of galactinol at various concentrations.
+
+DETAILED DESCRIPTION
+
+Embodiments of the present invention are described below. The invention is not limited to these embodiments, and they may be modified as appropriate within the scope of the claims. In this specification, a numerical range expressed as "A to B" includes both A and B.
+
+Inositol derivative
+
+The glycosaminoglycan-producing promoter of the present embodiment contains, as an active ingredient, an inositol derivative in which a sugar is bound to inositol. The inositol derivative is a compound in which at least one of the hydroxyl groups of inositol forms a glycosidic bond with a sugar.
+
+Inositol has nine stereoisomers, namely myo-inositol, scyllo-inositol, D-chiro-inositol, L-chiro-inositol, muco-inositol, neo-inositol, allo-inositol, epi-inositol, and cis-inositol. Any of these may be used. Among them, myo-inositol, which is abundant in nature and readily available, is preferred.
+
+The sugar bound to inositol is not particularly limited. Examples of monosaccharides include glucose, galactose, mannose, fructose, xylose, arabinose, fucose, and rhamnose. Examples of oligosaccharides include disaccharides to decasaccharides composed of one or more of these monosaccharides. The number of sugar residues is preferably 1 to 5, and more preferably 1 to 3. The sugar may be bound at any position of inositol, and the glycosidic bond may be either an alpha bond or a beta bond. Two or more sugars or sugar chains may be bound to different hydroxyl groups of the same inositol molecule.
+
+Specific examples of the inositol derivative include galactinol (1-O-alpha-D-galactopyranosyl-L-myo-inositol), glucosyl inositol, mannosyl inositol, fructosyl inositol, digalactosyl inositol, and trigalactosyl inositol. Among these, a derivative in which galactose is bound to myo-inositol is preferred, and galactinol is particularly preferred. The inositol derivative may be used in the form of a pharmaceutically acceptable salt, a hydrate, or a solvate. A single inositol derivative may be used, or two or more may be used in combination.
+
+Production of the inositol derivative
+
+The method for obtaining the inositol derivative is not particularly limited. It may be extracted from a natural product, produced enzymatically or by fermentation, or chemically synthesized, and a commercially available product may also be used.
+
+When the derivative is obtained from a plant, examples of the raw material include seeds of legumes such as soybeans, peas, and lentils, sugar beet and molasses obtained therefrom, and leaves or other tissues of various plants. The raw material is, for example, crushed and extracted with water, a lower alcohol such as ethanol, or a mixture thereof. The extract may be filtered, concentrated, and purified by known means such as activated carbon treatment, ion exchange chromatography, size exclusion chromatography, adsorption chromatography, membrane separation, or crystallization. Yeast may be used to remove coexisting fermentable sugars.
+
+In an enzymatic method, a sugar donor and inositol serving as an acceptor are reacted in the presence of a glycosyltransferase or a glycoside hydrolase having transglycosylation activity. For example, galactinol can be produced from UDP-galactose and myo-inositol using galactinol synthase, or from lactose and myo-inositol using a beta- or alpha-galactosidase selected according to the desired linkage. Glucosyl inositol can be produced from starch or a dextrin and inositol using cyclodextrin glucanotransferase.
+
+The inositol derivative need not be isolated to a single component. An extract or a reaction product containing the inositol derivative may be used as the active ingredient, provided that the effect of the invention is obtained.
+
+Glycosaminoglycan-producing promoter
+
+The promoter of the present embodiment may consist of the inositol derivative alone, or may contain other ingredients, such as residual components derived from the production process, in addition to the inositol derivative. Promotion of glycosaminoglycan production means that the amount of at least one glycosaminoglycan produced by cells or tissue to which the promoter is applied is larger than the amount produced without the promoter. The amount may be measured by a known method such as an enzyme-linked binding assay for hyaluronic acid or a dye-binding method using 1,9-dimethylmethylene blue for sulfated glycosaminoglycans.
+
+The glycosaminoglycan is preferably at least one selected from hyaluronic acid, chondroitin sulfate, dermatan sulfate, heparan sulfate, and keratan sulfate. The promoter can be used for maintaining or improving the moisture and elasticity of the skin, preventing or reducing wrinkles and sagging, supporting wound healing, and maintaining or improving the condition of joints. It can also be used as a research reagent, for example as an additive to a culture medium for producing glycosaminoglycans or for preparing cultured tissue.
+
+Composition for promoting glycosaminoglycan production
+
+The composition of the present embodiment contains the above promoter and a pharmaceutically acceptable carrier. Examples of the carrier include water, physiological saline, buffers, lower alcohols, polyhydric alcohols such as glycerin, 1,3-butylene glycol and propylene glycol, oils and fats, waxes, hydrocarbons, esters, surfactants, thickeners, excipients, binders, disintegrants, and lubricants.
+
+The content of the inositol derivative in the composition may be set according to the form of use and is, for example, 0.0001% to 50% by mass, preferably 0.001% to 20% by mass, and more preferably 0.01% to 10% by mass, based on the total mass of the composition.
+
+The composition may further contain other components within a range that does not impair the effect of the invention. Examples include humectants, ultraviolet absorbers, ultraviolet scattering agents, antioxidants such as ascorbic acid and its derivatives and tocopherol, anti-inflammatory agents, whitening agents, blood circulation promoters, amino acids, peptides such as collagen peptides, vitamins, preservatives, pH adjusters, fragrances, and colorants. Other ingredients known to support the extracellular matrix, such as N-acetylglucosamine or glucuronic acid, may also be combined.
+
+When the composition is used as an external preparation for the skin, its form may be, for example, a lotion, an emulsion, a cream, a gel, an essence, a face mask, an ointment, a patch, a cleansing agent, a bath preparation, or a makeup product. When it is used as a pharmaceutical, it may be formulated as a tablet, capsule, granule, powder, syrup, injection, eye drop, or external preparation. When it is used as a food or drink, it may be a beverage, jelly, confectionery, supplement, or functional food.
+
+The route of administration may be oral or parenteral, including transdermal and intra-articular administration. The dose may be adjusted according to the age, body weight, and condition of the subject and the purpose of use. For oral intake by an adult, the amount of the inositol derivative is, for example, 1 mg to 10 g per day, which may be taken at once or in several portions. For application to the skin, an appropriate amount of a preparation having the above content may be applied once to several times a day. The subject is preferably a human, but may be a non-human mammal such as a dog, a cat, or a horse.
+
+EXAMPLES
+
+The invention is described more specifically below with reference to examples. The invention is not limited to these examples.
+
+Test Example 1: Production of hyaluronic acid
+
+Normal human dermal fibroblasts were suspended in Dulbecco's modified Eagle's medium (DMEM) containing 10% fetal bovine serum, seeded in a 96-well plate at 1.0 x 10^4 cells per well, and cultured for 24 hours at 37 degrees C in an atmosphere of 5% carbon dioxide. The medium was then replaced with DMEM containing 0.5% fetal bovine serum and galactinol at a final concentration of 0.01%, 0.1%, or 1% by mass, and culture was continued for 72 hours. A group to which no galactinol was added served as a control. Each group consisted of four wells.
+
+After the culture, the amount of hyaluronic acid in the culture supernatant was measured using a commercially available hyaluronic acid quantification kit based on a hyaluronic acid-binding protein. The number of viable cells in each well was evaluated by a tetrazolium salt reduction assay, and the amount of hyaluronic acid per cell number was calculated. The value of the control was taken as 100. The results are shown in Table 1 and FIG. 1.
+
+Table 1
+Galactinol concentration (% by mass) | Relative amount of hyaluronic acid
+0 (control) | 100
+0.01 | 112
+0.1 | 127
+1 | 146
+
+As shown in Table 1, the production of hyaluronic acid increased in a concentration-dependent manner when galactinol was added. No cytotoxicity was observed at any of the concentrations tested.
+
+Test Example 2: Production of sulfated glycosaminoglycans
+
+Human dermal fibroblasts were cultured in the same manner as in Test Example 1. After the culture, the supernatant and the cell layer were collected together and digested with papain, and the amount of sulfated glycosaminoglycans was measured by the 1,9-dimethylmethylene blue method using chondroitin sulfate as a standard. The amount of DNA in each sample was also measured, and the amount of sulfated glycosaminoglycans per DNA amount was calculated relative to the control value of 100. The results are shown in Table 2 and FIG. 2.
+
+Table 2
+Galactinol concentration (% by mass) | Relative amount of sulfated glycosaminoglycans
+0 (control) | 100
+0.01 | 108
+0.1 | 121
+1 | 134
+
+The addition of galactinol thus also increased the production of sulfated glycosaminoglycans.
+
+Test Example 3: Comparison with inositol and galactose
+
+The amount of hyaluronic acid was measured as in Test Example 1 for cells to which galactinol, myo-inositol, galactose, or a mixture of myo-inositol and galactose was added. Each compound was added at 30 mM, and in the mixture each component was present at 30 mM. The relative amounts, with the control taken as 100, were 141 for galactinol, 104 for myo-inositol, 98 for galactose, and 103 for the mixture. These results indicate that the effect is attributable to the structure in which the sugar is bound to inositol, rather than to the simple presence of the constituent parts.
+
+Formulation Example 1: Lotion
+
+A lotion was prepared by a conventional method from the following components (% by mass): galactinol 1.0, glycerin 3.0, 1,3-butylene glycol 5.0, polyoxyethylene hydrogenated castor oil 0.3, ethanol 5.0, methylparaben 0.1, citric acid and sodium citrate in an amount sufficient to adjust the pH to 6.0, and purified water as the balance.
+
+Formulation Example 2: Cream
+
+A cream was prepared by emulsifying an oil phase and an aqueous phase of the following components (% by mass): galactinol 2.0, squalane 8.0, cetostearyl alcohol 4.0, glyceryl monostearate 3.0, polyoxyethylene sorbitan monostearate 2.0, glycerin 5.0, phenoxyethanol 0.5, and purified water as the balance.
+
+Formulation Example 3: Tablet
+
+Galactinol (100 parts by mass), crystalline cellulose (80 parts by mass), lactose (60 parts by mass), and magnesium stearate (3 parts by mass) were mixed and compressed into tablets of 243 mg each.
+
+CLAIMS
+
+1. A glycosaminoglycan-producing promoter comprising, as an active ingredient, an inositol derivative in which a sugar binds to inositol.
+
+2. The glycosaminoglycan-producing promoter according to claim 1, wherein the inositol is myo-inositol.
+
+3. The glycosaminoglycan-producing promoter according to claim 1 or 2, wherein the sugar is a monosaccharide or an oligosaccharide having 2 to 5 sugar residues.
+
+4. The glycosaminoglycan-producing promoter according to any one of claims 1 to 3, wherein the sugar is at least one selected from the group consisting of galactose, glucose, mannose, and fructose.
+
+5. The glycosaminoglycan-producing promoter according to claim 1, wherein the inositol derivative is galactinol.
+
+6. The glycosaminoglycan-producing promoter according to any one of claims 1 to 5, wherein the glycosaminoglycan is hyaluronic acid.
+
+7. The glycosaminoglycan-producing promoter according to any one of claims 1 to 5, wherein the glycosaminoglycan is a sulfated glycosaminoglycan.
+
+8. A composition for promoting glycosaminoglycan production, comprising the glycosaminoglycan-producing promoter according to any one of claims 1 to 7, and a pharmaceutically acceptable carrier.
+
+9. The composition according to claim 8, wherein a content of the inositol derivative is 0.001% to 20% by mass based on a total mass of the composition.
+
+10. The composition according to claim 8 or 9, which is an external preparation for skin.
+
+11. The composition according to claim 8 or 9, which is an oral composition.

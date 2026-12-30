@@ -1,0 +1,147 @@
+INFORMATION TRANSMISSION METHOD, TERMINAL DEVICE, AND NETWORK DEVICE
+
+TECHNICAL FIELD
+
+This application relates to the field of wireless communications technologies, and in particular, to an information transmission method, a terminal device, and a network device for configuring, sending, and receiving a control channel.
+
+BACKGROUND ART
+
+In a wireless communications system, a network device schedules a terminal device by using control information that is carried on a downlink control channel. The control information may indicate, for example, a time-frequency resource of a downlink data channel, a time-frequency resource of an uplink data channel, a modulation and coding scheme, hybrid automatic repeat request information, or a power control command. Before the terminal device can receive data or send data as scheduled, the terminal device needs to obtain the control information correctly. Reception reliability of the control channel therefore has a direct effect on performance of the whole system.
+
+The terminal device does not search an entire system bandwidth for the control channel. Instead, the network device configures one or more control channel resource sets, and the terminal device monitors candidate control channels only within those resource sets. A control channel resource set occupies a number of time-frequency resource blocks in the frequency domain and one or more symbols in the time domain.
+
+In a conventional arrangement, the frequency resources of a control channel resource set, or of a single control channel transmission within it, are contiguous. A contiguous allocation is simple to signal and allows channel estimation to be performed jointly over adjacent resource blocks. However, a radio channel is usually frequency selective. When all resource blocks that carry one piece of control information are located close together, they tend to experience similar fading. If that portion of the band is in a deep fade or is subject to strong narrowband interference, the whole control information may be lost, and the network device may have to use a larger quantity of resources, or a higher transmit power, to reach a target error rate.
+
+SUMMARY OF THE INVENTION
+
+This application provides an information transmission method, a terminal device, and a network device, so that a control channel can be carried on inconsecutive time-frequency resources, a frequency diversity gain can be obtained, and transmission efficiency can be improved.
+
+According to a first aspect, an information receiving method is provided. The method includes: receiving configuration information of a control channel resource set, where the configuration information is used to indicate the control channel resource set, and the configuration information indicates at least one of a quantity of time-frequency resource blocks of the control channel resource set and an interval between two adjacent time-frequency resource blocks; determining the control channel resource set based on the configuration information; and receiving control information within the control channel resource set.
+
+The control channel resource set may include a plurality of time-frequency resource blocks that are inconsecutive in the frequency domain, with an interval between them. Because different blocks can experience substantially independent fading, control information distributed over the blocks is less likely to be lost in its entirety. Because the resource set is described by a compact parameter such as a quantity of blocks or an interval, the network device does not need to signal the position of every resource block individually.
+
+In a possible implementation, the configuration information indicates both the quantity of time-frequency resource blocks and the interval. In another possible implementation, the configuration information indicates one of the two, and the other is predefined, or is derived by the terminal device from the indicated parameter and a bandwidth over which the resource set is distributed.
+
+According to a second aspect, an information sending method is provided, in which a network device sends the configuration information to a terminal device, determines the control channel resource set, and sends control information within the resource set.
+
+According to further aspects, a terminal device and a network device, each including a transceiver unit and a processing unit, are provided to perform the foregoing methods. A communications apparatus with a processor coupled to a memory, a computer-readable storage medium, and a chip are also provided.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a schematic diagram of a communications system to which an embodiment of this application is applied.
+
+FIG. 2 is a schematic flowchart of an information transmission method according to an embodiment of this application.
+
+FIG. 3 is a schematic diagram of a control channel resource set formed of inconsecutive time-frequency resource blocks.
+
+FIG. 4 is a schematic diagram of a control channel resource set that wraps around a boundary of a bandwidth part.
+
+FIG. 5 is a schematic block diagram of a terminal device according to an embodiment of this application.
+
+FIG. 6 is a schematic block diagram of a network device according to an embodiment of this application.
+
+DETAILED DESCRIPTION OF EMBODIMENTS
+
+The following describes the technical solutions of this application with reference to the accompanying drawings. The described embodiments are some rather than all of the possible embodiments, and features of different embodiments may be combined where they do not conflict.
+
+The technical solutions may be applied to various communications systems, for example, a long term evolution system, a fifth generation new radio system, a later evolved system, or a sidelink system in which one terminal device provides control information to another.
+
+System Architecture
+
+Referring to FIG. 1, a communications system includes a network device and one or more terminal devices within its coverage. The network device may be a base station, a transmission reception point, a relay node, or a distributed unit of a split base station. The terminal device may be a mobile phone, a vehicle-mounted device, an industrial sensor, customer premises equipment, or a module installed in another device.
+
+The following terms are used. A resource element is one subcarrier in one symbol. A resource block is a set of consecutive subcarriers, for example, 12 subcarriers. A resource element group is one resource block in one symbol. A control channel element is a unit formed of several resource element groups, for example, six. A control channel candidate consists of one or more control channel elements, and the quantity of control channel elements in a candidate is referred to as an aggregation level. A search space defines the candidates that the terminal device monitors and the occasions on which it monitors them.
+
+In this application, a time-frequency resource block of a control channel resource set refers to one segment of the resource set that is consecutive in the frequency domain and occupies the symbols of the resource set. One segment may include one or more resource blocks in the frequency domain. Segments are numbered in ascending order of frequency unless otherwise stated.
+
+Overall Procedure
+
+Referring to FIG. 2, the method includes the following steps.
+
+First, the network device determines a control channel resource set for the terminal device. The network device may take into account a system bandwidth, a bandwidth supported by the terminal device, a channel quality report, a measured interference distribution, a quantity of terminal devices to be scheduled, and resources occupied by other signals such as synchronization signals or reference signals.
+
+Second, the network device sends configuration information of the control channel resource set, and the terminal device receives it. The configuration information indicates at least one of a quantity of time-frequency resource blocks of the control channel resource set and an interval between two adjacent time-frequency resource blocks.
+
+Third, the terminal device determines the control channel resource set based on the configuration information, that is, determines which subcarriers in which symbols belong to the resource set.
+
+Fourth, the network device encodes and modulates control information, maps it to a control channel candidate within the resource set, and sends it. The terminal device monitors the candidates of its search space within the resource set, performs channel estimation by using demodulation reference signals, attempts decoding, and checks a cyclic redundancy check that is scrambled with an identifier assigned to the terminal device or to a group of terminal devices. When the check succeeds, the terminal device obtains the control information and acts on it, for example, by receiving a scheduled downlink data channel.
+
+Determining the Resource Set
+
+Referring to FIG. 3, the control channel resource set includes N time-frequency resource blocks, each occupying L consecutive resource blocks in the frequency domain, with an interval G between two adjacent ones. In this description, the interval G is the quantity of resource blocks that lie between the end of one segment and the start of the next. In a variant, the interval is defined as the distance D between the starting positions of adjacent segments, so that D equals L plus G. The definition that applies is predefined so that both devices interpret the indicated value in the same way.
+
+With a starting position S, the k-th segment, where k ranges from 0 to N minus 1, occupies resource blocks S + k(L + G) to S + k(L + G) + L - 1. Positions are counted relative to a reference point, for example, the lowest resource block of an active bandwidth part or a common reference point of a carrier.
+
+Embodiment 1: Quantity and Interval Are Both Indicated
+
+The configuration information includes a field for N and a field for G. Each field may carry the value directly or may carry an index into a predefined table. A table restricts the values to those that are useful and therefore needs fewer bits. For example, a two-bit field may select a quantity of 1, 2, 3, or 4, and another two-bit field may select an interval of 0, 6, 12, or 24 resource blocks. An interval of 0 yields a consecutive allocation, so the same signaling format can express both a localized and a distributed resource set.
+
+As an example, assume that S is 0, L is 6, N is 4, and G is 12. The terminal device determines that the segments occupy resource blocks 0 to 5, 18 to 23, 36 to 41, and 54 to 59. The resource set contains 24 resource blocks but spans 60 resource blocks, so that transmissions in it sample a much wider part of the channel than a consecutive allocation of 24 resource blocks would.
+
+Embodiment 2: Only the Quantity Is Indicated
+
+The configuration information indicates N, and the terminal device derives G from a distribution bandwidth B, such as the width of the active bandwidth part. The total size M of the resource set may be indicated or predefined, with L equal to M divided by N. When N is greater than 1, G equals the floor of (B - M) divided by (N - 1), which places the first and last segments near the two edges of the bandwidth and thus gives the largest spread. When the distribution is to be circular, G may instead equal the floor of B divided by N, minus L. For example, with B equal to 96, M equal to 24, and N equal to 3, L is 8 and the first formula gives G equal to 36, so that the segments occupy resource blocks 0 to 7, 44 to 51, and 88 to 95.
+
+Embodiment 3: Only the Interval Is Indicated
+
+The configuration information indicates G, and N is predefined, or is derived as the largest quantity of segments that fit into the bandwidth. For a segment size L, N equals the floor of (B + G) divided by (L + G). This manner keeps the frequency separation between adjacent segments under direct control of the network device, which is useful when the network device chooses G according to a coherence bandwidth of the channel. Where the total size M is limited, N is the smaller of that floor value and the quantity of segments needed to reach M.
+
+Embodiment 4: Bitmap and Offset
+
+A starting position may be given by a frequency domain resource indication such as a bitmap, in which each bit corresponds to a group of six resource blocks. The bitmap identifies a first segment, and the configuration information further indicates N and G, by which further segments are obtained by repeating the first segment in the frequency domain. Because only one segment is described by the bitmap, the bitmap can be short even when the resource set covers a wide band.
+
+Embodiment 5: Handling of Bandwidth Boundaries
+
+Referring to FIG. 4, the starting position S plus the span of the resource set may exceed the bandwidth B. In one manner, positions are taken modulo B, so that a segment that would fall above the upper edge is placed from the lower edge upward. In another manner, segments or parts of segments that fall outside the bandwidth are discarded, and control channel elements are formed only from the remaining resources. The manner that is used is predefined or indicated. Resources that collide with a synchronization signal block or with a configured reserved resource may be excluded in the same way, or the affected segment may be shifted by a predefined offset.
+
+Embodiment 6: Mapping of Control Channel Elements
+
+The resource element groups of the resource set are numbered first in the time domain and then in increasing frequency order, continuing across segments and skipping the intervals. Resource element groups are bundled, for example, in bundles of two, three, or six, and a control channel element is formed from one or more bundles. With interleaved mapping, the bundles of one control channel element are taken from different segments, so that even a candidate of a low aggregation level obtains frequency diversity. With non-interleaved mapping, a control channel element is confined to one segment, and diversity is obtained by a candidate of a higher aggregation level that includes control channel elements from several segments.
+
+To keep a bundle from being split over two segments, L may be restricted to a multiple of the bundle size divided by the quantity of symbols of the resource set. The interval may likewise be restricted to a multiple of a resource block group size, so that the resources left between segments can be allocated efficiently to data channels.
+
+Embodiment 7: Multiple Configurations
+
+The network device may configure several resource sets with different values of N and G. For instance, a first resource set with consecutive resources may be used when reliable channel information allows frequency selective scheduling, and a second resource set with a large interval may be used when the channel information is outdated or the terminal device is moving quickly. A medium access control element may activate one of the configurations without reconfiguration by radio resource control signaling.
+
+Apparatus Embodiments
+
+Referring to FIG. 5, a terminal device includes a transceiver unit and a processing unit. The transceiver unit receives the configuration information of the control channel resource set and receives control information within the resource set. The processing unit determines the resource set based on the configuration information, for example, by computing the positions of the segments as described above, and performs blind decoding of control channel candidates.
+
+Referring to FIG. 6, a network device includes a processing unit and a transceiver unit. The processing unit selects the quantity of segments and the interval, generates the configuration information, determines the resource set, and maps the control information to a candidate. The transceiver unit sends the configuration information and the control information.
+
+The units may be implemented by hardware, software, or a combination thereof. A communications apparatus may include a processor, a memory that stores program code, and a transceiver. The apparatus may also be a chip, in which case the transceiver unit is an input and output interface of the chip. A terminal device may further report a capability, such as a maximum quantity of segments or a maximum span that it can process, and the network device configures the resource set accordingly.
+
+Software embodiments may be provided as computer instructions stored on a computer-readable storage medium. Sequence numbers of steps do not by themselves limit an order of execution. The foregoing descriptions are merely specific implementations of this application, and variations readily figured out by a person skilled in the art fall within its protection scope, which is defined by the claims.
+
+CLAIMS
+
+1. An information receiving method, comprising: receiving configuration information of a control channel resource set, wherein the configuration information is used to indicate the control channel resource set, and the configuration information indicates at least one of a quantity of time-frequency resource blocks of the control channel resource set and an interval between two adjacent time-frequency resource blocks; determining the control channel resource set based on the configuration information; and receiving control information within the control channel resource set.
+
+2. The method according to claim 1, wherein the control channel resource set comprises a plurality of time-frequency resource blocks that are inconsecutive in a frequency domain.
+
+3. The method according to claim 1 or 2, wherein the configuration information indicates the quantity of time-frequency resource blocks, and the determining comprises deriving the interval based on the quantity and a distribution bandwidth.
+
+4. The method according to claim 1 or 2, wherein the configuration information indicates the interval, and the determining comprises deriving the quantity of time-frequency resource blocks based on the interval, a size of each time-frequency resource block, and a distribution bandwidth.
+
+5. The method according to any one of claims 1 to 4, wherein the configuration information further indicates a starting position of a first time-frequency resource block of the control channel resource set.
+
+6. The method according to any one of claims 1 to 5, wherein, when a position of a time-frequency resource block exceeds a boundary of a bandwidth part, the position is determined by a modulo operation with respect to a width of the bandwidth part.
+
+7. The method according to any one of claims 1 to 6, wherein resource element groups of a same control channel element are mapped to different time-frequency resource blocks of the control channel resource set.
+
+8. The method according to any one of claims 1 to 7, wherein the configuration information is carried in radio resource control signaling, a medium access control element, or a system information block.
+
+9. An information sending method, comprising: sending configuration information of a control channel resource set, wherein the configuration information is used to indicate the control channel resource set, and the configuration information indicates at least one of a quantity of time-frequency resource blocks of the control channel resource set and an interval between two adjacent time-frequency resource blocks; determining the control channel resource set; and sending control information within the control channel resource set.
+
+10. The method according to claim 9, wherein the control channel resource set comprises a plurality of time-frequency resource blocks that are inconsecutive in a frequency domain.
+
+11. The method according to claim 9 or 10, further comprising: receiving capability information of a terminal device, wherein at least one of the quantity and the interval is determined based on the capability information.
+
+12. A terminal device, comprising: a transceiver unit, configured to receive configuration information of a control channel resource set, wherein the configuration information indicates at least one of a quantity of time-frequency resource blocks of the control channel resource set and an interval between two adjacent time-frequency resource blocks; and a processing unit, configured to determine the control channel resource set based on the configuration information, wherein the transceiver unit is further configured to receive control information within the control channel resource set.
+
+13. A network device, comprising: a processing unit, configured to determine a control channel resource set; and a transceiver unit, configured to send configuration information of the control channel resource set and to send control information within the control channel resource set, wherein the configuration information indicates at least one of a quantity of time-frequency resource blocks of the control channel resource set and an interval between two adjacent time-frequency resource blocks.
+
+14. A communications apparatus, comprising at least one processor coupled to a memory, wherein the at least one processor is configured to execute instructions stored in the memory to cause the apparatus to perform the method according to any one of claims 1 to 11.
+
+15. A computer-readable storage medium storing instructions that, when executed by a processor, cause the method according to any one of claims 1 to 11 to be performed.

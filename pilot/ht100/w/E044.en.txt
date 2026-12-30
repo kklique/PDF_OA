@@ -1,0 +1,157 @@
+TRANSAMINASE MUTANT AND APPLICATION THEREOF
+
+TECHNICAL FIELD
+
+The present invention relates to the technical field of biocatalysis and enzyme engineering, and in particular to a transaminase mutant, an immobilized enzyme prepared from the transaminase mutant, a nucleic acid encoding the mutant, a recombinant vector and host cell comprising the nucleic acid, and applications of the mutant and the immobilized enzyme in the asymmetric synthesis of chiral amines, including in continuous flow reactions carried out in a packed bed.
+
+BACKGROUND ART
+
+Chiral amines are important structural units of a large number of pharmaceuticals, agrochemicals and fine chemicals. A considerable fraction of small-molecule drugs on the market contains at least one chiral amine moiety, and the optical purity of the amine frequently determines the efficacy and safety of the final product. The efficient and environmentally friendly production of optically pure amines is therefore of great industrial interest.
+
+Traditional chemical routes to chiral amines include asymmetric hydrogenation of imines or enamides with transition metal catalysts, classical resolution of racemates with chiral acids, and the use of chiral auxiliaries. These routes often require expensive noble metal catalysts, high pressure hydrogen, harsh reaction conditions, or multiple protection and deprotection steps, and they may leave heavy metal residues in the product, which is highly undesirable in pharmaceutical manufacturing.
+
+Transaminases, also called aminotransferases, are pyridoxal 5'-phosphate (PLP) dependent enzymes that catalyze the transfer of an amino group from an amino donor to a prochiral ketone or aldehyde acceptor. Because of their high stereoselectivity, mild reaction conditions, and the absence of the need for expensive cofactors beyond catalytic PLP, transaminases have become one of the most attractive biocatalysts for the asymmetric synthesis of chiral amines. Industrial examples, such as the biocatalytic manufacture of sitagliptin, have demonstrated the commercial value of engineered transaminases.
+
+However, wild-type transaminases often show limited stability under process conditions. Their activity may drop quickly in the presence of organic cosolvents, at elevated temperature, at high substrate concentration, or during storage. When the enzyme is used in free form, it is difficult to recover and reuse, and the product stream may be contaminated by protein, which complicates downstream purification. Immobilization of the enzyme on a solid carrier is a well-known way of enabling recycling and continuous operation. Yet many transaminases lose a large portion of their activity upon immobilization, or leach from the carrier, or inactivate quickly because the dimeric or multimeric quaternary structure dissociates, releasing the PLP cofactor and the subunits. For a packed bed continuous flow reactor, the enzyme must retain high activity and operate stably for a long period under shear and under continuous exposure to substrate, product and solvent.
+
+Therefore, there is a need in the art for a transaminase variant which has improved stability and which, after immobilization, retains high activity, can be recycled many times, and is suitable for continuous flow production in a packed bed.
+
+SUMMARY OF THE INVENTION
+
+The object of the present invention is to provide a transaminase mutant and an application thereof. The inventors have found that introducing a pair of cysteine residues into the transaminase having the amino acid sequence shown in SEQ ID NO: 1, at position 7 and position 47, markedly improves the properties of the enzyme as an immobilized biocatalyst. The mutant carrying the T7C+S47C mutation can be prepared into an immobilized enzyme having relatively high activity and high stability, which can be recycled multiple times and can be used in a continuous flow reaction in a packed bed.
+
+In a first aspect, the present invention provides a transaminase mutant, wherein the amino acid sequence of the transaminase mutant is formed after mutation of the amino acid sequence shown in SEQ ID NO: 1, and the mutated amino acid sites comprise T7C+S47C. That is, the threonine at position 7 of SEQ ID NO: 1 is replaced by cysteine and the serine at position 47 of SEQ ID NO: 1 is replaced by cysteine.
+
+Without wishing to be bound by theory, the two introduced cysteine residues are located at positions that are spatially close to each other in the three-dimensional structure of the enzyme, and they can form an additional disulfide bond within a subunit or between subunits. The additional covalent crosslink is believed to rigidify the local structure, to stabilize the oligomeric assembly of the enzyme, and to reduce subunit dissociation and unfolding, thereby increasing thermal stability, operational stability and resistance to the stress of immobilization.
+
+In some embodiments, the transaminase mutant further comprises one or more additional mutations at other sites of SEQ ID NO: 1, as long as the mutant keeps transaminase activity. In some embodiments, the amino acid sequence of the transaminase mutant has at least 80%, at least 85%, at least 90%, at least 95%, at least 98% or at least 99% sequence identity with the sequence shown in SEQ ID NO: 1, and comprises cysteine at the positions corresponding to positions 7 and 47.
+
+In a second aspect, the present invention provides a nucleic acid encoding the transaminase mutant of the first aspect.
+
+In a third aspect, the present invention provides a recombinant expression vector comprising the nucleic acid of the second aspect, and a recombinant host cell comprising the vector or having the nucleic acid integrated into its genome. The host cell may be Escherichia coli, for example.
+
+In a fourth aspect, the present invention provides an immobilized enzyme comprising the transaminase mutant of the first aspect and a carrier. The carrier may be an epoxy resin, an amino resin, an epoxy-amino resin, a resin functionalized with glutaraldehyde, or another carrier suitable for covalent or adsorptive binding of proteins.
+
+In a fifth aspect, the present invention provides a method for preparing the immobilized enzyme, comprising the steps of culturing the host cell to express the transaminase mutant, preparing an enzyme solution (for example a crude enzyme solution obtained by disrupting the cells and removing debris), and contacting the enzyme solution with the carrier in a buffer for a time sufficient to immobilize the enzyme, followed by washing.
+
+In a sixth aspect, the present invention provides the use of the transaminase mutant or of the immobilized enzyme in catalyzing the transamination of a ketone substrate with an amino donor to produce a chiral amine, and in particular in a continuous flow reaction carried out in a packed bed reactor.
+
+The transaminase mutant according to the invention shows improved stability and, in immobilized form, a higher activity and a longer service life than the parent enzyme, which lowers the cost of the biocatalyst and allows an efficient continuous manufacturing process.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+Fig. 1 is a schematic diagram of the structure of the plasmid used for expression of the transaminase mutant.
+
+Fig. 2 is a SDS-PAGE analysis of the parent transaminase and the T7C+S47C mutant after expression in the host cell.
+
+Fig. 3 is a graph comparing the relative activities of the immobilized parent enzyme and the immobilized mutant.
+
+Fig. 4 is a graph showing the residual activity of the immobilized parent enzyme and the immobilized mutant over successive batch recycling runs.
+
+Fig. 5 is a schematic diagram of a packed bed continuous flow reaction device, and a graph of the conversion rate over the operating time in the packed bed.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Unless otherwise defined, all technical and scientific terms used herein have the meanings commonly understood by a person skilled in the art to which the invention belongs. The embodiments below are described for illustration and are not intended to limit the scope of the invention.
+
+1. Definitions and nomenclature
+
+In the present invention, a mutation is indicated by the original amino acid, the position number and the substituted amino acid. For example, "T7C" represents that the threonine at position 7 of SEQ ID NO: 1 is replaced by cysteine, and "S47C" represents that the serine at position 47 of SEQ ID NO: 1 is replaced by cysteine. The symbol "+" connecting two mutations indicates that the two mutations are present simultaneously in the same polypeptide. Accordingly, "T7C+S47C" denotes a double mutant.
+
+The term "sequence identity" refers to the percentage of identical amino acid residues in an optimal alignment of two sequences. The positions of a variant are numbered with reference to SEQ ID NO: 1; a position "corresponding to" a position of SEQ ID NO: 1 is determined by alignment of the sequence of interest with SEQ ID NO: 1, so that homologous transaminases having insertions or deletions relative to SEQ ID NO: 1 can nevertheless carry the mutations of the invention.
+
+The term "parent enzyme" refers to the transaminase having the sequence shown in SEQ ID NO: 1, which serves as the starting point for the mutation. The term "immobilized enzyme" refers to an enzyme that is physically confined or chemically bound to a solid support while keeping its catalytic activity, so that it can be separated from the reaction mixture and reused.
+
+2. The transaminase mutant
+
+The transaminase mutant of the present invention is obtained by mutating the amino acid sequence shown in SEQ ID NO: 1. The mutated amino acid sites comprise T7C+S47C. The mutant may consist of the SEQ ID NO: 1 sequence containing only these two substitutions, or it may contain further modifications. Such further modifications include conservative substitutions, the addition of a tag sequence such as a hexahistidine tag at the N-terminus or C-terminus to facilitate purification, or the addition of a linker. Furthermore, other beneficial mutations known to increase activity, substrate scope or stereoselectivity may be combined with T7C+S47C.
+
+The two cysteine residues were chosen by analysis of a three-dimensional model of the parent enzyme. Residues located near the subunit interface or in flexible regions, whose side chains were found to be within a distance suitable for disulfide bond formation (typically a distance of about 2.0 to 2.2 angstroms between the sulfur atoms after minimal conformational adjustment, and a distance of about 4 to 6.5 angstroms between the beta carbon atoms) were screened as candidate sites for pairwise cysteine substitution. Among the candidates, the combination of positions 7 and 47 was found to give a variant with superior performance after immobilization.
+
+3. Preparation of the mutant
+
+The gene encoding the mutant can be prepared by site-directed mutagenesis, for example by PCR using a plasmid carrying the gene encoding SEQ ID NO: 1 as a template, and mutagenic primers carrying the codon changes. The codon at position 7 is changed from a threonine codon to a cysteine codon (for example TGC or TGT), and the codon at position 47 is changed from a serine codon to a cysteine codon. After amplification, the template is digested with DpnI, and the product is transformed into competent cells. The sequence of the resulting gene is confirmed by sequencing.
+
+The gene encoding the mutant is cloned into an expression vector, such as a pET series vector, under the control of an inducible promoter such as the T7 promoter. The recombinant vector is then transformed into a host cell. Suitable host cells include Escherichia coli BL21(DE3), and also other bacterial, yeast or fungal cells. The host cell is cultured in a suitable medium, for example LB medium containing the appropriate antibiotic, at 37 degrees Celsius until the optical density at 600 nm reaches 0.6 to 0.8, after which expression is induced with isopropyl beta-D-thiogalactopyranoside (IPTG) at a final concentration of 0.1 to 1.0 mM, at a temperature of 16 to 30 degrees Celsius for 12 to 20 hours. The cells are collected by centrifugation, resuspended in a buffer, and disrupted by ultrasonication or high pressure homogenization. The supernatant after centrifugation contains the transaminase mutant and may be used as a crude enzyme solution, or the enzyme may be further purified by nickel affinity chromatography or ion exchange chromatography.
+
+4. The immobilized enzyme
+
+The transaminase mutant can be made into an immobilized enzyme using immobilization techniques. The carrier can be selected from epoxy-functionalized resins (for example resins with an epoxy group on a methacrylate polymer matrix), amino resins, epoxy-amino mixed resins, ion exchange resins, and adsorption resins; the carrier may also be an inorganic material such as mesoporous silica, or magnetic particles. Where an amino carrier is used, it may be activated by glutaraldehyde in advance.
+
+In a typical immobilization process, the carrier is first equilibrated with a buffer such as 0.1 M potassium phosphate buffer at pH 7.0 to 8.0. The enzyme solution, optionally supplemented with PLP at a concentration of 0.1 to 1 mM, is added to the carrier at a ratio of 5 to 100 mg of protein per gram of carrier, and the mixture is shaken gently at 15 to 30 degrees Celsius for 2 to 24 hours. The immobilized enzyme is then filtered and washed with the buffer to remove unbound protein. Optionally a blocking step with a small amino-containing compound such as glycine or ethanolamine is applied to quench residual reactive groups. The immobilized enzyme can be used wet or after lyophilization.
+
+Because the T7C+S47C mutant has a more stable and more rigid structure, the immobilization yield, the retained activity and the operational stability are improved compared with the parent enzyme. The immobilized mutant enzyme can be recycled for multiple times in batch reactions, and it can also be loaded into a packed bed for continuous flow operation.
+
+5. Application
+
+The transaminase mutant and the immobilized enzyme can be used to convert a prochiral ketone into a chiral amine in the presence of an amino donor. The amino donor may be isopropylamine, alanine, 1-phenylethylamine, or another suitable donor, and the reaction may be supplemented by a system to remove or recycle the by-product, for example the removal of acetone when isopropylamine is used. The reaction is generally carried out in a buffer at a pH of 7.0 to 10.0, in the presence of 0.1 to 1 mM of PLP, at a temperature of 25 to 60 degrees Celsius, and may contain an organic cosolvent such as dimethyl sulfoxide at a content of 5 to 50 percent by volume to dissolve a hydrophobic substrate.
+
+In a continuous flow application, the immobilized enzyme is packed into a column or a packed bed reactor, and a solution comprising the substrate, the amino donor and PLP is pumped through the bed at a controlled flow rate and temperature. The residence time is controlled by adjusting the flow rate so that the desired conversion is reached in a single pass. The effluent comprises the product, from which the product is isolated by extraction, crystallization or other conventional steps. The immobilized enzyme remains in the bed and is not lost with the product, which simplifies downstream purification and increases the productivity of the enzyme per unit mass.
+
+EXAMPLES
+
+The following examples are provided to illustrate the invention in more detail. Unless otherwise stated, the reagents were commercially available and the methods were conventional.
+
+Example 1: Construction of the mutant
+
+A gene encoding the amino acid sequence of SEQ ID NO: 1 was synthesized and cloned into the pET-28a(+) vector between the NdeI and XhoI restriction sites, to yield the parent plasmid. Using this plasmid as a template, a pair of primers carrying the T7C substitution was used to perform whole-plasmid PCR with a high-fidelity DNA polymerase. The reaction program was 95 degrees Celsius for 3 minutes; 25 cycles of 95 degrees Celsius for 15 seconds, 58 degrees Celsius for 15 seconds, and 72 degrees Celsius for 6 minutes; followed by a final extension at 72 degrees Celsius for 10 minutes. The product was treated with DpnI at 37 degrees Celsius for 1 hour and was transformed into E. coli DH5alpha competent cells. Single colonies were picked and the plasmids were sequenced to confirm the T7C mutation. The resulting plasmid was subjected to a second round of mutagenesis with a pair of primers carrying the S47C substitution, to yield the plasmid encoding the T7C+S47C double mutant. The single mutants T7C and S47C were prepared in parallel as controls. All plasmids were confirmed by sequencing.
+
+Example 2: Expression and preparation of the enzyme solution
+
+The plasmids obtained in Example 1 and the parent plasmid were transformed into E. coli BL21(DE3). A single colony was inoculated into 5 mL of LB medium containing 50 micrograms per mL of kanamycin and cultured overnight at 37 degrees Celsius and 220 rpm. The seed culture was transferred at 1 percent (v/v) into 500 mL of fresh LB medium with kanamycin and cultured at 37 degrees Celsius until the OD600 reached about 0.6. IPTG was added to a final concentration of 0.2 mM, and the culture was continued at 25 degrees Celsius for 16 hours. The cells were harvested by centrifugation at 6000 g for 15 minutes, washed once, and resuspended in 50 mM phosphate buffer (pH 7.5) containing 0.2 mM PLP at a ratio of 1 g wet cells to 10 mL buffer. The cells were disrupted by ultrasonication in an ice bath, and the lysate was centrifuged at 12000 g for 30 minutes at 4 degrees Celsius. The supernatant was collected as the crude enzyme solution. SDS-PAGE showed that the parent enzyme and the mutants were expressed in soluble form at comparable levels (Fig. 2).
+
+Example 3: Determination of enzyme activity and stability of free enzyme
+
+The activity was determined using a model ketone substrate at 20 mM, isopropylamine hydrochloride at 500 mM as the amino donor, 1 mM PLP, and 10 percent (v/v) dimethyl sulfoxide in 100 mM phosphate buffer at pH 8.0 and 40 degrees Celsius. The formation of the amine product was measured by HPLC. One unit of activity was defined as the amount of enzyme that produced 1 micromole of product per minute under these conditions.
+
+The enzymes were also incubated at 50 degrees Celsius in the buffer without substrate, and the residual activity was determined at intervals. The half-life of the T7C+S47C mutant at 50 degrees Celsius was significantly longer than that of the parent enzyme, and longer than those of the single mutants T7C and S47C, which indicates that the pair of cysteines acts synergistically and that the combination of the two sites is needed to achieve the greatest improvement. The specific activity of the T7C+S47C mutant in the free state was comparable with that of the parent enzyme, showing that the introduction of the disulfide bond did not impair catalysis.
+
+Example 4: Preparation of the immobilized enzyme
+
+One gram of epoxy resin carrier was washed and equilibrated with 0.1 M potassium phosphate buffer (pH 7.5). The crude enzyme solutions of the parent and of the T7C+S47C mutant, each containing 20 mg of protein per mL, were respectively added in a volume of 10 mL to 1 g of the carrier, together with 0.2 mM PLP. The mixtures were shaken at 25 degrees Celsius and 150 rpm for 16 hours. The resin was then collected by filtration and washed three times with the same buffer. The protein concentration in the supernatant and washing solutions was measured to calculate the immobilization yield. The immobilized enzyme was blocked with 1 M glycine solution for 4 hours, washed, and stored at 4 degrees Celsius.
+
+The activity of the immobilized mutant enzyme per gram of carrier was found to be higher than that of the immobilized parent enzyme, and the retained activity (the ratio of the activity of the immobilized enzyme to the activity of the same amount of free enzyme) was higher for the mutant (Fig. 3). This shows that the mutant is better able to withstand the covalent attachment to the carrier.
+
+Example 5: Recycling of the immobilized enzyme in batch reactions
+
+The immobilized parent enzyme and the immobilized T7C+S47C mutant (each 100 mg) were used in 10 mL reaction systems under the conditions of Example 3. After each batch of 4 hours, the immobilized enzyme was removed by filtration, washed with buffer and then put into a fresh reaction mixture. After 10 successive batches, the immobilized parent enzyme retained only a small part of its initial activity, whereas the immobilized mutant retained more than 80 percent of its initial activity (Fig. 4), and the conversion rate in each batch remained high. The immobilized mutant could therefore be recycled multiple times.
+
+Example 6: Continuous flow reaction in a packed bed
+
+Two grams of the immobilized T7C+S47C mutant were loaded into a stainless steel or glass column having an inner diameter of 10 mm to form a packed bed. A substrate solution comprising the ketone substrate at 50 mM, isopropylamine at 1 M, PLP at 1 mM and 20 percent (v/v) dimethyl sulfoxide in 100 mM phosphate buffer at pH 8.0 was pumped through the bed with a peristaltic or HPLC pump at a flow rate giving a residence time of 30 minutes, while the column was kept at 40 degrees Celsius with a heating jacket (Fig. 5). The effluent was collected at intervals and analyzed by HPLC for conversion and chiral HPLC for enantiomeric excess.
+
+The packed bed operated continuously for more than 200 hours, maintaining a conversion of above 90 percent and an enantiomeric excess of above 99 percent for the product, with no substantial pressure increase and no visible leaching of protein into the effluent. By contrast, under the same conditions, a bed made of the immobilized parent enzyme lost most of its activity within a much shorter time. The results show that the immobilized T7C+S47C mutant is highly suitable for the continuous flow reaction in a packed bed.
+
+The above examples show that the T7C+S47C mutant of SEQ ID NO: 1 has good stability, and that, once immobilized, it has high activity and can be reused several times and used in continuous flow production. Although the invention has been described by way of preferred embodiments, various changes and modifications can be made by a person skilled in the art without departing from the spirit and scope of the invention, and such changes are encompassed by the scope of the claims below.
+
+CLAIMS
+
+1. A transaminase mutant, wherein the transaminase mutant has a sequence shown in SEQ ID NO:1 with amino acid mutation sites comprising T7C+S47C.
+
+2. The transaminase mutant according to claim 1, wherein the amino acid sequence of the transaminase mutant is formed by substituting threonine at position 7 of SEQ ID NO: 1 with cysteine and serine at position 47 of SEQ ID NO: 1 with cysteine.
+
+3. The transaminase mutant according to claim 1, wherein the amino acid sequence of the transaminase mutant has at least 90% sequence identity with SEQ ID NO: 1 and comprises cysteine at the positions corresponding to positions 7 and 47 of SEQ ID NO: 1.
+
+4. The transaminase mutant according to claim 1, wherein the two cysteine residues at positions 7 and 47 form a disulfide bond.
+
+5. The transaminase mutant according to claim 1, further comprising a tag sequence at the N-terminus or the C-terminus.
+
+6. A nucleic acid encoding the transaminase mutant according to any one of claims 1 to 5.
+
+7. A recombinant expression vector comprising the nucleic acid according to claim 6.
+
+8. A recombinant host cell comprising the nucleic acid according to claim 6 or the recombinant expression vector according to claim 7.
+
+9. The recombinant host cell according to claim 8, wherein the host cell is Escherichia coli.
+
+10. An immobilized enzyme, comprising the transaminase mutant according to any one of claims 1 to 5 and a carrier on which the transaminase mutant is immobilized.
+
+11. The immobilized enzyme according to claim 10, wherein the carrier is selected from an epoxy resin, an amino resin, an epoxy-amino resin, and an amino resin activated with glutaraldehyde.
+
+12. A method for preparing the immobilized enzyme according to claim 10, comprising the steps of: culturing the recombinant host cell according to claim 8 to express the transaminase mutant; preparing an enzyme solution containing the transaminase mutant; and contacting the enzyme solution with the carrier in a buffer to immobilize the transaminase mutant on the carrier.
+
+13. Use of the transaminase mutant according to any one of claims 1 to 5 or the immobilized enzyme according to claim 10 in catalyzing the transamination of a ketone substrate with an amino donor to prepare a chiral amine.
+
+14. The use according to claim 13, wherein the immobilized enzyme is used in a continuous flow reaction in a packed bed.
+
+15. A method for producing a chiral amine, comprising contacting a prochiral ketone with an amino donor in the presence of the immobilized enzyme according to claim 10 in a packed bed reactor, wherein a solution comprising the ketone and the amino donor is continuously passed through the packed bed.

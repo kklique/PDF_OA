@@ -1,0 +1,107 @@
+LIGHTING DEVICE
+
+TECHNICAL FIELD
+
+The present disclosure relates to a lighting device, and more particularly to a lighting device which combines a light-emitting module and a wireless communication module on a common carrier substrate. The disclosure is applicable, for example, to retrofit lamps, luminaires, downlights and other connected lighting products in which light output is controlled remotely.
+
+BACKGROUND ART
+
+Lighting devices based on light-emitting diodes (LEDs) offer high efficacy and long service life, and are increasingly equipped with wireless communication functionality so that a user can switch, dim or change the colour of the light from a smartphone, a remote control or a building management system.
+
+Combining these functions in one compact device raises two requirements that tend to work against each other. On the one hand, the LEDs and the associated driver components generate heat, which has to be conducted away in order to maintain efficacy, colour stability and lifetime. This is usually achieved by mounting the LEDs in good thermal contact with a metal heat sink. On the other hand, an antenna of a wireless communication module performs poorly when it is surrounded by, or lies close to, electrically conductive material. A metal heat sink may detune the antenna, absorb radiated energy or shield the antenna in certain directions, which reduces range and reliability.
+
+A known approach is to provide the communication module on a separate circuit board, which is positioned away from the heat sink and connected to the light source board by wires, pins or board-to-board connectors. This increases the number of parts, requires additional assembly steps, occupies space and introduces interconnections that may fail.
+
+There is accordingly a need for a lighting device in which heat from the light-emitting module is removed effectively and in which wireless communication is not unduly impaired, while the construction remains simple, compact and suitable for efficient manufacture.
+
+SUMMARY OF THE INVENTION
+
+According to a first aspect, there is provided a lighting device comprising a carrier substrate including at least a first region comprising a light-emitting module and a second region comprising a communication module configured for wireless communication, and a heat-transferring element connected with the carrier substrate. The carrier substrate partly overlies the heat-transferring element such that at least a part or portion of the first region overlies the heat-transferring element and at least a part or portion of the second region does not overlie the heat-transferring element. The carrier substrate is flexible.
+
+The invention is based on the realisation that a single carrier substrate can serve both the light source and the radio, provided that the substrate extends beyond the thermal structure where the radio is located. The portion of the first region that overlies the heat-transferring element has a short thermal path into that element. The portion of the second region that does not overlie the heat-transferring element is spaced from it in a direction along the substrate, so that the antenna or other radiating structure of the communication module is less affected by the presence of thermally, and typically electrically, conductive material.
+
+Because the carrier substrate is flexible, the second region need not remain in the same plane as the first region. It may be bent, folded or curved relative to the first region, for instance to direct the communication module towards a part of a housing which is transparent to radio waves, to move it further from metal parts, or to fit it into an otherwise unused volume. A single flat substrate can thus be populated using conventional surface-mount equipment and subsequently shaped into a three-dimensional configuration during final assembly, without any separate connector between the light source and the communication circuitry.
+
+According to an embodiment, the second region is bent away from a plane defined by the portion of the first region that overlies the heat-transferring element. The bending angle may be, for example, between 30 and 180 degrees. According to another embodiment, the second region is bent in a direction away from the heat-transferring element, so that the communication module is located on the light-emitting side of the device. In an alternative embodiment, the second region is bent around an edge of the heat-transferring element and extends behind it at a distance from it.
+
+According to an embodiment, the heat-transferring element comprises a metal or a thermally conductive polymer, and a thermal interface material may be arranged between the carrier substrate and the heat-transferring element.
+
+According to an embodiment, the carrier substrate comprises a flexible printed circuit board, and electrically conductive tracks of the board electrically connect the light-emitting module and the communication module. A control unit may be provided on the carrier substrate and configured to control the light-emitting module in response to signals received by the communication module.
+
+According to further aspects, there are provided a lamp or luminaire comprising the lighting device, and a method of assembling a lighting device in which a flexible carrier substrate carrying both modules is connected to a heat-transferring element which it only partly overlies.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a schematic perspective view of a lighting device according to an embodiment, with the carrier substrate in a flat state.
+
+FIG. 2 is a schematic cross-sectional side view of the lighting device of FIG. 1.
+
+FIG. 3 is a schematic cross-sectional side view of a lighting device according to another embodiment, in which the second region is bent away from the heat-transferring element.
+
+FIG. 4 is a schematic cross-sectional side view of a lighting device according to a further embodiment, in which the second region is folded behind an edge of the heat-transferring element.
+
+FIG. 5 is a schematic exploded view of a lamp comprising a lighting device according to an embodiment.
+
+DETAILED DESCRIPTION
+
+Referring to FIG. 1 and FIG. 2, a lighting device 1 comprises a carrier substrate 4 and a heat-transferring element 5. The carrier substrate 4 has a first main surface, on which electronic components are mounted, and an opposite second main surface, which partly faces the heat-transferring element 5. The carrier substrate 4 includes at least a first region 6 and a second region 8. The first region 6 comprises a light-emitting module 7, and the second region 8 comprises a communication module 9 configured for wireless communication.
+
+In the present embodiment, the carrier substrate 4 is a flexible printed circuit board. It comprises a base film of an electrically insulating polymer, such as polyimide, polyethylene naphthalate or polyethylene terephthalate, and at least one layer of patterned copper conductors covered by a protective coverlay or solder mask. Other constructions, such as a rigid-flex board whose flexible section joins the first region 6 to the second region 8, may also provide the required flexibility.
+
+The light-emitting module 7 comprises one or more solid-state light sources, such as LEDs, laser diodes or organic light-emitting diodes. The light sources may be packaged devices or bare dies, arranged in a ring, a matrix or a line, and may include sources of different colour temperatures so that the appearance of the light can be tuned. The light-emitting module 7 may further comprise current-limiting components, a driver integrated circuit or a temperature sensor.
+
+The communication module 9 comprises a radio-frequency transceiver and an antenna. The communication module 9 may operate according to any suitable protocol, such as Zigbee, Thread, Bluetooth Low Energy or a wireless local area network standard, and may for instance operate in the 2.4 GHz band or in a sub-GHz band. The antenna may be a chip antenna, a discrete wire antenna or a trace antenna formed in the copper layer of the carrier substrate 4. The latter option is attractive because the antenna is produced together with the other conductors and adds no component cost. The communication module 9 may be a receiver only, or it may also transmit, for example to report a status or to relay messages in a mesh network. It may also comprise a microcontroller which serves as a control unit for the light-emitting module 7.
+
+Conductive tracks in the carrier substrate 4 extend from the second region 8 to the first region 6 and carry supply voltage and control signals, such as pulse-width modulated dimming signals. Since these tracks are integral with the substrate, no soldered wires or connectors are needed between the two regions.
+
+The heat-transferring element 5 is connected with the carrier substrate 4. In the embodiment of FIG. 1 and FIG. 2, it is a plate of aluminium having a thickness of, for example, 0.5 to 3 mm. Other suitable materials include copper, magnesium alloys, steel, ceramics such as aluminium nitride, graphite and thermally conductive polymer compounds. The element 5 may be flat, cup-shaped or cylindrical, and it may be provided with fins or be in thermal contact with a further heat sink or a metal housing.
+
+The connection between the carrier substrate 4 and the heat-transferring element 5 may be made by a thermally conductive adhesive, a double-sided adhesive tape, soldering, lamination, clamping, screws, rivets or heat-staked pins. A thermal interface material 10 may be arranged between the two to fill air gaps.
+
+As shown in FIG. 2, the carrier substrate 4 only partly overlies the heat-transferring element 5. At least a part or portion of the first region 6 overlies the element 5, so that heat generated by the light-emitting module 7 passes through the small thickness of the substrate into the element 5. At least a part or portion of the second region 8 does not overlie the element 5 and projects beyond an edge 11 thereof. In other words, when viewed in a direction normal to the first region 6, there is a part of the second region 8 which does not coincide with the heat-transferring element 5. The antenna of the communication module 9 is preferably located in this overhanging part.
+
+The extent of the overhang may be selected in view of the operating frequency and the antenna design. For a 2.4 GHz trace antenna, a distance of at least 3 mm, and preferably 5 to 15 mm, between the antenna and the edge 11 of a metal heat-transferring element may give a useful improvement in radiation efficiency. The transceiver circuitry itself may still lie above the element 5, provided that the antenna is clear of it. Likewise, not every part of the first region 6 needs to overlie the element 5, although it is preferred that all the light sources do so.
+
+Turning to FIG. 3, the flexibility of the carrier substrate 4 is used to bend the second region 8 away from the plane of the first region 6, in a direction away from the heat-transferring element 5. A bend zone 12 is located between the two regions. In the illustrated example, the second region 8 stands at an angle of approximately 90 degrees to the first region 6, which places the antenna at a height above the metal surface and allows it to radiate over a wide solid angle. The second region 8 may be made narrow, in the form of a tongue, so that it casts little shadow in the light output.
+
+The bend zone 12 is preferably free of components and solder joints. The bend radius may be chosen as at least about six times the thickness of the substrate for a single-layer flexible board, and larger for multilayer constructions, to avoid cracking of the copper tracks. The tracks crossing the bend zone 12 may run perpendicular to the bend line. The bent shape may be maintained by the inherent plastic deformation of the copper, by a stiffener, by a support post or by abutment against a groove or rib of a housing or optical element.
+
+FIG. 4 shows a further embodiment, in which the second region 8 is folded around the edge 11 and extends behind the heat-transferring element 5, spaced from its rear face. The communication module 9 can then communicate mainly towards the rear of the device, which may be desirable when a metal reflector covers the front. An electrically insulating spacer may hold the second region 8 at the desired distance. Although a portion of the second region 8 is here located behind the element 5, at least a part of the second region 8, such as the portion at the bend or a portion extending laterally beyond the edge 11, does not overlie the element 5. The antenna may be placed in such a portion.
+
+FIG. 5 shows a lamp 20 comprising the lighting device 1. The lamp 20 has a base 21 with electrical contacts, for example an E27 or GU10 base, a driver 22 which converts mains voltage into a supply suitable for the light-emitting module 7 and the communication module 9, a housing 23 and a light-transmissive cover or bulb 24. The heat-transferring element 5 is in thermal contact with the housing 23. The portion of the second region 8 carrying the antenna extends into the space enclosed by the cover 24, which is made of glass or plastic and is substantially transparent to radio waves. The wireless signals can therefore pass through the cover 24 even where the housing 23 is made of metal.
+
+In assembly, the carrier substrate 4 may be populated while flat, placed on the heat-transferring element 5 with the antenna portion outside it, and fixed, whereafter the second region 8 is bent to its intended shape.
+
+In one example, a disc-shaped first region 6 with a diameter of 40 mm carries LEDs with a total input of about 7 W and is taped to an aluminium disc of the same diameter. A second region 8 in the form of a tongue 8 mm wide and 15 mm long carries a meandered 2.4 GHz trace antenna and is bent upwards by about 90 degrees.
+
+The person skilled in the art realizes that the invention is by no means limited to the embodiments described above. Many modifications and variations are possible within the scope of the appended claims. In the claims, the word "comprising" does not exclude other elements, and the indefinite article "a" or "an" does not exclude a plurality.
+
+CLAIMS
+
+1. A lighting device (1) comprising: a carrier substrate (4) including at least a first region (6) comprising a light-emitting module (7) and a second region (8) comprising a communication module (9) configured for wireless communication; and a heat-transferring element (5) connected with the carrier substrate, wherein the carrier substrate partly overlies the heat-transferring element such that at least a part or portion of the first region of the carrier substrate overlies the heat-transferring element and at least a part or portion of the second region of the carrier substrate does not overlie the heat-transferring element, and wherein the carrier substrate is flexible.
+
+2. The lighting device according to claim 1, wherein the second region (8) is bent relative to the portion of the first region (6) that overlies the heat-transferring element (5).
+
+3. The lighting device according to claim 2, wherein the second region (8) is bent in a direction away from the heat-transferring element (5).
+
+4. The lighting device according to claim 2, wherein the second region (8) is bent around an edge (11) of the heat-transferring element (5) and is at least partly spaced apart from the heat-transferring element.
+
+5. The lighting device according to any one of the preceding claims, wherein the communication module (9) comprises an antenna located in the portion of the second region (8) that does not overlie the heat-transferring element (5).
+
+6. The lighting device according to claim 5, wherein the antenna is a trace antenna formed by a conductive layer of the carrier substrate (4).
+
+7. The lighting device according to any one of the preceding claims, wherein the carrier substrate (4) is a flexible printed circuit board comprising conductive tracks which electrically connect the light-emitting module (7) with the communication module (9).
+
+8. The lighting device according to any one of the preceding claims, wherein the light-emitting module (7) comprises at least one light-emitting diode.
+
+9. The lighting device according to any one of the preceding claims, wherein the heat-transferring element (5) comprises a metal.
+
+10. The lighting device according to any one of the preceding claims, further comprising a thermal interface material (10) arranged between the carrier substrate (4) and the heat-transferring element (5).
+
+11. The lighting device according to any one of the preceding claims, further comprising a control unit configured to control the light-emitting module (7) in response to a signal received by the communication module (9).
+
+12. The lighting device according to any one of the preceding claims, wherein the second region (8) is a tongue protruding from the first region (6).
+
+13. A lamp (20) comprising the lighting device (1) according to any one of the preceding claims and a cover (24) which is transmissive to light and to wireless signals, wherein the portion of the second region (8) that does not overlie the heat-transferring element (5) is arranged within a space delimited by the cover.
+
+14. A method of assembling a lighting device (1), comprising: providing a flexible carrier substrate (4) including a first region (6) comprising a light-emitting module (7) and a second region (8) comprising a communication module (9) configured for wireless communication; and connecting the carrier substrate with a heat-transferring element (5) such that at least a part or portion of the first region overlies the heat-transferring element and at least a part or portion of the second region does not overlie the heat-transferring element.

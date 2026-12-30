@@ -1,0 +1,115 @@
+COLLECTION, GENOME EDITING, AND WASHING OF T-CELL LYMPHOCYTES
+
+TECHNICAL FIELD
+
+The present disclosure relates to systems and methods for processing biological fluids. More particularly, the disclosure relates to an integrated fluid processing system that collects blood from a donor or patient, separates a mononuclear cell product, modifies the genome of cells within that product by electroporation, and returns the modified cells to the same individual, optionally with washing steps before and after electroporation.
+
+BACKGROUND ART
+
+Cell-based therapies, and in particular therapies that employ genetically modified T-cell lymphocytes, have emerged as a powerful approach for treating certain cancers and other diseases. In a typical workflow, a patient undergoes leukapheresis, in which whole blood is withdrawn, separated into components, and a mononuclear cell fraction rich in lymphocytes is retained while the remaining blood components are returned to the patient. The collected mononuclear cells are then transported to a manufacturing facility, where T-cells are isolated, activated, genetically modified, expanded, formulated, and eventually shipped back to the clinic for infusion into the patient.
+
+This conventional workflow has several drawbacks. The cells pass through many separate containers, devices, and sites, which requires repeated manual connections and disconnections and increases the risk of contamination, labeling errors, and loss of cells. The elapsed time between collection and reinfusion may be days or weeks, during which the patient's condition may deteriorate. The process is labor intensive and costly, requires highly trained personnel and dedicated clean-room facilities, and is difficult to scale to large numbers of patients. Cryopreservation and shipping can reduce cell viability and function.
+
+There remains a need for a closed, automated system that can perform collection of mononuclear cells, genome modification, and washing at the point of care, and that can return the modified cells to the patient in the same procedure while the patient remains connected to the system.
+
+SUMMARY OF THE INVENTION
+
+The present disclosure provides a fluid processing system and associated methods that integrate blood separation with electroporation-based genome editing in a single fluid flow circuit. In one aspect, a fluid processing system comprises a separation device, an electroporation device, a pump assembly including a plurality of pumps, and a controller. The controller is configured to actuate the pump assembly to convey blood from a blood source into the separation device, actuate the separation device to separate a mononuclear cell product from the blood, actuate the pump assembly to convey at least a portion of the mononuclear cell product into the electroporation device to modify a genome of at least one of the cells of the mononuclear cell product, and actuate the pump assembly to convey at least a portion of the modified mononuclear cell product to the blood source.
+
+In another aspect, a method comprises drawing blood from a blood source into a fluid flow circuit, separating a mononuclear cell product from the blood, conveying at least a portion of the mononuclear cell product into an electroporation device without disconnecting the blood source from the fluid flow circuit, applying electroporation so that pores open in a membrane of at least one cell of the mononuclear cell product and genetic material, which has been added to the mononuclear cell product before electroporation, enters the cell and modifies its genome, and returning at least a portion of the modified mononuclear cell product to the blood source.
+
+In further aspects, the mononuclear cell product may be washed before being conveyed into the electroporation device, so as to remove plasma, platelets, and other components that may interfere with electroporation. The modified mononuclear cell product may be washed after exiting the electroporation device, so as to remove residual genetic material, electroporation buffer, and cellular debris. The system may include a centrifuge-based or membrane-based washing device, a reservoir for genetic material, a source of wash fluid and electroporation buffer, and a reinfusion path to the blood source.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a schematic view of a fluid processing system according to the present disclosure, showing a blood source, a fluid flow circuit, a separation device, an electroporation device, and a controller.
+
+FIG. 2 is a perspective view of a durable reusable hardware component and a disposable fluid flow circuit mounted on the hardware component.
+
+FIG. 3 is a schematic view of an embodiment of the fluid flow circuit including a washing device and a genetic material reservoir.
+
+FIG. 4 is a flowchart illustrating a method of collecting, modifying, and returning mononuclear cells.
+
+FIG. 5 is a schematic view of an electroporation chamber that may be used in the electroporation device.
+
+DETAILED DESCRIPTION
+
+The embodiments disclosed herein are exemplary of the invention, which may be embodied in various forms. Specific details are not to be interpreted as limiting, but merely as a basis for the claims and as a representative basis for teaching one skilled in the art to variously employ the subject matter. Terms such as "first" and "second" are used to distinguish elements and do not imply order unless stated.
+
+Overview of the System
+
+Referring to FIG. 1, a fluid processing system 10 includes a fluid flow circuit 12 and a hardware component 14 that operates upon the circuit. The fluid flow circuit 12 is connected to a blood source 16, which may be a human donor or patient, although in some applications the blood source may be a container of previously collected blood. The fluid flow circuit 12 includes tubing, connectors, containers, and one or more processing chambers that together define pathways for blood, blood components, anticoagulant, wash fluid, electroporation buffer, and genetic material. In preferred embodiments, the fluid flow circuit is a sterile, single-use, disposable assembly, while the hardware component is reusable.
+
+The hardware component includes a separation device 18, an electroporation device 20, a pump assembly 22 having a plurality of pumps, a set of valves or clamps 24, sensors 26, and a controller 28. The controller 28 may be a microprocessor-based unit including a processor, memory, and input and output interfaces, and is programmed with instructions that, when executed, cause the system to carry out the procedures described below. A user interface, such as a touch screen, allows an operator to select a procedure, enter parameters, view progress, and respond to alerts.
+
+Blood Collection and Separation
+
+The fluid flow circuit 12 includes an access line that is connected to the blood source 16 by a venipuncture needle or catheter. The controller 28 actuates a first pump of the pump assembly 22 to draw blood through the access line. Anticoagulant, such as acid citrate dextrose, is metered into the blood by an anticoagulant pump at a selected ratio, typically in the range of about 1:8 to about 1:16 anticoagulant to whole blood, to prevent clotting in the circuit. The anticoagulated blood is conveyed into the separation device 18.
+
+The separation device 18 may be a centrifugal separator, such as a rotating bowl, a continuous-flow channel carried on a rotor, or a spinning membrane separator. In a centrifugal embodiment, the blood is subjected to centrifugal force that stratifies the blood into layers according to density. Red blood cells, being densest, collect at the outermost position, plasma at the innermost position, and a layer of mononuclear cells, including lymphocytes and monocytes, together with platelets, forms at the interface, often called the buffy coat. The controller 28 operates the pumps and valves, and may use an optical sensor that observes the interface, to draw off a mononuclear cell product into a collection container or a processing chamber. Other components, such as red blood cells, plasma, and granulocytes, may be returned to the blood source or diverted to a waste or storage container, according to the selected protocol.
+
+Washing of the Mononuclear Cell Product
+
+Referring to FIG. 3, the fluid flow circuit may include a washing device 30. The washing device may be the same centrifugal separator used for blood separation, operated in a different mode, or a separate device, such as a spinning membrane filter, a counterflow centrifuge, or a hollow fiber cell concentrator. The mononuclear cell product is introduced into the washing device together with a wash fluid, such as saline, phosphate buffered saline, or a low-conductivity electroporation buffer. Supernatant containing plasma, platelets, anticoagulant, and soluble factors is removed to a waste container, while the cells are retained. The controller may repeat the cycle of adding wash fluid and removing supernatant until a target dilution of the original plasma, for example at least about 95 percent or at least about 99 percent removal, is reached.
+
+Washing prior to electroporation provides several benefits. Plasma contains salts and proteins that raise the conductivity of the suspension and can alter the electric field experienced by the cells, resulting in lower transfection efficiency or heating. Residual platelets may also consume genetic material or form aggregates. Washing into a defined electroporation buffer improves reproducibility. The washed cells are resuspended to a predetermined concentration, for example about 1 x 10^7 to about 1 x 10^9 cells per milliliter, as determined by the controller on the basis of cell counts from a sensor or from a sample.
+
+Addition of Genetic Material
+
+Genetic material is added to the mononuclear cell product prior to electroporation. The genetic material is held in a reservoir 32 that is connected to the fluid flow circuit, for example by a sterile connector or by a pre-attached container, and is delivered by a pump of the pump assembly or by gravity through a valve. The genetic material may be added before, during, or after washing, but is preferably added after the final pre-electroporation wash so that it is not removed with the supernatant.
+
+As used herein, "genetic material" or "DNA material" includes deoxyribonucleic acid in any form, such as plasmids, minicircles, linear double-stranded DNA, single-stranded oligonucleotides, and donor templates for homology-directed repair. The term also includes ribonucleic acids, such as messenger RNA and guide RNA, and ribonucleoprotein complexes comprising a nuclease and a guide RNA, to the extent they are delivered for the purpose of modifying the genome. Examples of modifications include knocking out an endogenous gene, such as the gene encoding an endogenous T-cell receptor or an immune checkpoint receptor; inserting a transgene encoding a chimeric antigen receptor or a engineered T-cell receptor at a defined locus; correcting a mutation; or inserting a gene by transposon-mediated integration. Genome editing agents may include CRISPR-associated nucleases, zinc finger nucleases, transcription activator-like effector nucleases, base editors, and transposases.
+
+Electroporation
+
+The electroporation device 20 receives the mononuclear cell product, which has been combined with the genetic material, from the fluid flow circuit. Referring to FIG. 5, the electroporation device includes a chamber 34 defined between at least two electrodes 36, which are connected to a pulse generator 38 controlled by the controller 28. The chamber may be a flow-through chamber, through which the cell suspension passes continuously or in discrete aliquots, or a static chamber that is filled, pulsed, and emptied in batch. The chamber may be part of the disposable fluid flow circuit, with the electrodes contacting the chamber when the circuit is mounted on the hardware component, or the chamber may be a portion of the reusable hardware that is placed in fluid communication with the circuit by sterile connection.
+
+The pulse generator applies one or more electrical pulses to the suspension. Pulse parameters, such as voltage, field strength, pulse width, number of pulses, and pulse interval, are selected on the basis of the cell type and the genetic material. By way of example, a field strength in the range of about 0.5 to about 3 kilovolts per centimeter may be applied in one to several pulses of between about 0.1 and about 20 milliseconds each, using square wave or exponential decay waveforms. The electric field induces a transmembrane potential that exceeds the dielectric threshold of the membrane, creating transient pores in the membrane of at least one, and typically many, of the cells in the product. Through these pores, the genetic material enters the cell by diffusion and electrophoretic movement. After the pulse, the membrane reseals within seconds to minutes, trapping the material inside. Once inside, the genetic material modifies the genome of the cell, for instance by integrating a transgene or by guiding a nuclease to cleave a target sequence.
+
+Importantly, the mononuclear cell product is conveyed into the electroporation device while the blood source remains connected to the fluid flow circuit. The blood source need not be disconnected, and the access line need not be opened or sterile-docked, between collection and electroporation. This allows the same procedure to continue without interruption, preserves the integrity of the closed system, and permits a return of the modified cells in the same session.
+
+Washing of the Modified Mononuclear Cell Product
+
+After the modified mononuclear cell product exits the electroporation device, it may be washed. The washing may be performed in the washing device 30 or in a second washing device. The wash removes residual electroporation buffer, free genetic material, nucleases, dead cells, and debris. Washing may also exchange the cells into a medium suitable for infusion, such as saline containing human serum albumin or autologous plasma. Plasma, which has been set aside during the earlier separation, may be returned to the cells for this purpose. The controller may adjust the final volume and cell concentration to a value compatible with infusion, for example about 1 x 10^6 to about 1 x 10^8 cells per milliliter.
+
+Return of the Modified Cells
+
+The controller 28 actuates the pump assembly to convey at least a portion of the modified mononuclear cell product to the blood source 16, for example through a return line of the access line connected to the same venipuncture site or through a second venous access. The infusion may be performed at a controlled rate, and an air detector and a filter in the return line may be used to protect the patient. The controller may be programmed to return the modified cells in several aliquots, to return the portion that satisfies a viability or cell count threshold, or to return only a portion while diverting the remainder to a storage container for cryopreservation, additional testing, or later infusion. Red blood cells and plasma not used in the product are typically returned to the blood source during the course of the procedure so that the patient's net blood loss is small.
+
+Example 1
+
+A patient with a hematologic malignancy is connected to the fluid processing system through a venous access in one arm. The controller draws blood at about 50 milliliters per minute, with anticoagulant at a ratio of 1:12. Over about two hours, about 5 to 10 liters of blood volume is processed in a centrifugal separator, and a mononuclear cell product of about 100 milliliters containing about 2 x 10^9 mononuclear cells is collected. The product is washed three times with an electroporation buffer, reducing plasma content by more than 99 percent. A plasmid encoding a chimeric antigen receptor, together with a ribonucleoprotein complex comprising a nuclease targeting the endogenous T-cell receptor constant region gene, is added from the reservoir to a final concentration of about 20 micrograms per milliliter and a defined RNP concentration. The suspension is pumped through a flow-through electroporation chamber and subjected to square wave pulses of about 1.5 kilovolts per centimeter. The cells recover for 20 minutes, are washed twice into saline with albumin, and a portion is infused back into the patient through the same venous access. Analysis shows that a significant fraction of the cells carry the intended modification, with viability above about 70 percent.
+
+It will be understood that the embodiments and examples described are for illustration, and that various changes and modifications may be made without departing from the scope of the disclosure as set forth in the claims.
+
+CLAIMS
+
+1. A fluid processing system, comprising: a separation device; an electroporation device; a pump assembly including a plurality of pumps; and a controller configured to actuate the pump assembly to convey blood from a blood source into the separation device, actuate the separation device to separate a mononuclear cell product from the blood, actuate the pump assembly to convey at least a portion of the mononuclear cell product into the electroporation device to modify a genome of at least one of the cells of the mononuclear cell product, and actuate the pump assembly to convey at least a portion of the modified mononuclear cell product to the blood source.
+
+2. The fluid processing system of claim 1, wherein the controller is configured to convey the mononuclear cell product into the electroporation device without disconnecting the blood source from the system.
+
+3. The fluid processing system of claim 1, further comprising a reservoir containing genetic material, wherein the controller is configured to actuate the pump assembly to add the genetic material to the mononuclear cell product before the mononuclear cell product is conveyed into the electroporation device.
+
+4. The fluid processing system of claim 3, wherein the genetic material comprises at least one of a plasmid, a messenger RNA, a guide RNA, a donor template, and a ribonucleoprotein complex.
+
+5. The fluid processing system of claim 1, wherein the electroporation device comprises a chamber, at least two electrodes, and a pulse generator, the controller being configured to cause the pulse generator to open pores in a membrane of at least one cell of the mononuclear cell product.
+
+6. The fluid processing system of claim 5, wherein the chamber is a flow-through chamber.
+
+7. The fluid processing system of claim 1, further comprising a washing device, wherein the controller is configured to actuate the pump assembly and the washing device to wash the mononuclear cell product before the mononuclear cell product is conveyed into the electroporation device.
+
+8. The fluid processing system of claim 7, wherein the controller is configured to wash the mononuclear cell product to remove at least about 95 percent of plasma from the mononuclear cell product.
+
+9. The fluid processing system of claim 7, wherein the controller is configured to actuate the pump assembly and the washing device to wash the modified mononuclear cell product after the modified mononuclear cell product exits the electroporation device and before it is conveyed to the blood source.
+
+10. The fluid processing system of claim 1, wherein the separation device is a centrifugal separator.
+
+11. The fluid processing system of claim 1, wherein the pump assembly, separation device, and electroporation device are connected by a single-use fluid flow circuit comprising tubing and at least one container.
+
+12. The fluid processing system of claim 1, wherein the controller is configured to adjust a concentration of cells in the mononuclear cell product to a predetermined range before the mononuclear cell product is conveyed into the electroporation device.
+
+13. The fluid processing system of claim 1, wherein the electroporation device includes a temperature control element and the controller is configured to maintain the mononuclear cell product within a selected temperature range during electroporation.
+
+14. The fluid processing system of claim 1, wherein the controller is configured to convey only a portion of the modified mononuclear cell product to the blood source and to divert a remaining portion to a storage container.
+
+15. The fluid processing system of claim 1, wherein the modification of the genome comprises insertion of a nucleic acid encoding a chimeric antigen receptor into at least one T-cell lymphocyte of the mononuclear cell product.

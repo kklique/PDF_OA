@@ -1,0 +1,143 @@
+AUSTENITE-BASED HEAT-RESISTANT ALLOY
+
+TECHNICAL FIELD
+
+The present invention relates to an austenitic heat resistant alloy. More particularly, it relates to an austenitic heat resistant alloy suitable for members that are used for long periods at high temperatures, such as tubes, pipes, plates, bars and forgings for power generation boilers, cracking and reforming furnaces in the chemical and petroleum industries, and heat exchangers.
+
+BACKGROUND ART
+
+In thermal power plants and chemical plants, operating temperatures and pressures have been raised in order to improve efficiency and reduce carbon dioxide emissions. As a result, the metallic materials used in these plants are required to have higher creep rupture strength and better corrosion resistance than before. In particular, members exposed to combustion gas, steam or carbon-containing process gas at 700 degrees C. or higher must resist oxidation, steam oxidation and carburization while supporting a sustained stress.
+
+Conventional austenitic stainless steels rely mainly on a Cr2O3 scale for protection against the environment. At temperatures exceeding about 800 degrees C., and especially in atmospheres containing steam or having a high carbon activity, a Cr2O3 scale does not always provide sufficient protection, since chromium oxide may evaporate as a volatile species or may be penetrated by carbon. An Al2O3 scale, by contrast, is dense, grows slowly and is thermodynamically stable in such environments. For this reason, alloys containing several percent of aluminum have been proposed.
+
+The addition of aluminum, however, brings its own difficulties. Aluminum is a strong ferrite-forming element, so that a relatively large amount of nickel is needed to keep the matrix austenitic. Aluminum also combines with nickel to form intermetallic compounds. Although fine precipitation of these compounds can contribute to strength, their excessive or coarse precipitation lowers ductility and toughness after long-term service. Moreover, aluminum readily combines with nitrogen to form coarse AlN, which impairs hot workability and creep ductility.
+
+A further problem arises when such alloys are welded or otherwise subjected to a thermal cycle and then held at a high temperature. Grain boundaries in the heat affected zone may become weakened by the segregation of impurities, while the grain interiors are strengthened by precipitates. Stress relaxation then concentrates deformation at the grain boundaries and cracks may occur. In addition, aluminum-containing alloys are often subject to cracking during solidification of the weld metal. It is therefore desirable to provide an alloy that combines an Al2O3 scale forming ability with high creep strength, adequate workability and good resistance to cracking.
+
+SUMMARY OF THE INVENTION
+
+An object of the present invention is to provide an austenitic heat resistant alloy that exhibits excellent corrosion resistance in a high-temperature environment, has high creep strength, and can be stably manufactured and fabricated into structural members.
+
+The present inventors have considered the balance among the alloying elements in an Ni-Cr-Fe system containing aluminum. When aluminum is contained in an amount of 2.5 to 4.5% together with an appropriate amount of chromium, a continuous Al2O3 scale can be formed on the surface of the alloy. The chromium assists the formation of this scale by lowering the oxygen potential at the alloy surface in the initial stage of oxidation, so that aluminum is oxidized externally and not internally.
+
+Manganese is usually added as a deoxidizing element and as an austenite-forming element. In an alloy intended to form an Al2O3 scale, however, manganese diffuses through the scale and forms oxides that disturb its continuity. The manganese content is therefore restricted to 0.50% or less, while at least 0.10% is retained so that the deoxidizing action and the fixing of sulfur are secured. Niobium forms fine carbides and intermetallic compounds that precipitate during service and contribute to creep strength. Phosphorus, sulfur and nitrogen are limited so as to suppress grain boundary embrittlement and the formation of coarse nitrides.
+
+The present invention has been completed on the basis of these findings. The gist of the invention is an austenitic heat resistant alloy having a chemical composition consisting of, in mass percent: C: 0.03 to 0.25%; Si: 0.01 to 2.0%; Mn: 0.10 to 0.50%; P: 0.030% or less; S: 0.010% or less; Cr: 13.0 to 30.0%; Ni: 25.0 to 45.0%; Al: 2.5 to 4.5%; Nb: 0.05 to 2.00%; N: 0.05% or less; Ti: 0 to 0.20%; W: 0 to 6.0%; Mo: 0 to 4.0%; Zr: 0 to 0.10%; B: 0 to 0.0100%; Cu: 0 to 5.0%; REM: 0 to 0.10%; Ca: 0 to 0.050%; Mg: 0 to 0.050%; and the balance: Fe and impurities.
+
+According to the present invention, an austenitic heat resistant alloy that stably exhibits corrosion resistance and creep strength at high temperatures can be obtained.
+
+DETAILED DESCRIPTION
+
+Embodiments of the present invention are described in detail below. In the following description, the symbol "%" for the content of each element means "mass percent". A numerical range expressed with "to" includes the values at both ends.
+
+Chemical Composition
+
+C: 0.03 to 0.25%
+
+Carbon stabilizes austenite and forms fine carbides that improve creep strength at high temperatures. In order to obtain these effects, the C content is set to 0.03% or more. When carbon is contained excessively, coarse carbides remain undissolved after solution heat treatment or precipitate in large amounts during service, so that ductility and toughness are lowered. Weldability also deteriorates. The C content is therefore 0.25% or less. A preferable lower limit is 0.05%, and a preferable upper limit is 0.20%.
+
+Si: 0.01 to 2.0%
+
+Silicon has a deoxidizing action and also improves oxidation resistance and steam oxidation resistance. The Si content is set to 0.01% or more. When silicon is contained excessively, the stability of austenite is lowered and the susceptibility to solidification cracking during welding is increased. The Si content is therefore 2.0% or less. A preferable lower limit is 0.05%, and a preferable upper limit is 1.0%.
+
+Mn: 0.10 to 0.50%
+
+Manganese has a deoxidizing action, stabilizes austenite, and combines with sulfur to reduce the harm caused by sulfur to hot workability. The Mn content is set to 0.10% or more. In the alloy of the present embodiment, manganese in excess of 0.50% is taken into the oxide scale and impairs the protective property of the Al2O3 scale. Excessive manganese also promotes embrittlement during long-term heating. A preferable lower limit is 0.12%, and a preferable upper limit is 0.40%.
+
+P: 0.030% or less
+
+Phosphorus is an impurity that segregates at grain boundaries during welding and during service at high temperatures, thereby increasing the susceptibility to cracking. The P content is limited to 0.030% or less and is preferably as low as possible. Since an extreme reduction of phosphorus raises the cost of raw materials and refining, a practical lower limit may be 0.0005%.
+
+S: 0.010% or less
+
+Sulfur, like phosphorus, is an impurity that segregates at grain boundaries. It markedly lowers hot workability and creep ductility. The S content is limited to 0.010% or less, preferably 0.005% or less. A practical lower limit may be 0.0001%.
+
+Cr: 13.0 to 30.0%
+
+Chromium is effective for securing oxidation resistance and corrosion resistance, and promotes the formation of a continuous Al2O3 scale. Chromium also forms carbides that contribute to creep strength. The Cr content is set to 13.0% or more. When the content exceeds 30.0%, austenite becomes unstable at high temperatures, alpha-Cr or sigma phase tends to precipitate, and creep strength and toughness are lowered. A preferable lower limit is 14.0%, and a preferable upper limit is 25.0%.
+
+Ni: 25.0 to 45.0%
+
+Nickel is an essential element for obtaining a stable austenitic structure, and it forms intermetallic compounds with aluminum that contribute to strength. In view of the amounts of chromium and aluminum contained, the Ni content is set to 25.0% or more. Since nickel is expensive and an excessive content increases cost without a corresponding improvement in properties, the upper limit is 45.0%. A preferable lower limit is 28.0%, and a preferable upper limit is 40.0%.
+
+Al: 2.5 to 4.5%
+
+Aluminum forms a dense Al2O3 scale on the surface of the alloy and thereby greatly improves resistance to oxidation, steam oxidation and carburization. It also precipitates as fine intermetallic compounds during service. In order to obtain a continuous scale, the Al content is set to 2.5% or more. When the content exceeds 4.5%, intermetallic compounds precipitate excessively, hot workability and toughness decrease, and the austenitic structure becomes unstable. A preferable lower limit is 2.8%, and a preferable upper limit is 3.8%.
+
+Nb: 0.05 to 2.00%
+
+Niobium precipitates as fine MC carbides and as intermetallic compounds such as a Laves phase or a Ni3Nb phase, and improves creep strength. The Nb content is 0.05% or more. When niobium is contained excessively, coarse precipitates are formed, so that toughness and workability are lowered and weld cracking is promoted. The Nb content is therefore 2.00% or less. A preferable lower limit is 0.20%, and a preferable upper limit is 1.50%.
+
+N: 0.05% or less
+
+Nitrogen stabilizes austenite, but in an alloy containing aluminum it forms coarse AlN, which lowers hot workability, creep ductility and toughness and consumes aluminum that would otherwise contribute to the scale. The N content is limited to 0.05% or less, preferably 0.02% or less. A practical lower limit may be 0.0005%.
+
+Balance
+
+The balance of the chemical composition is Fe and impurities. Impurities are elements that are mixed in from ore, scrap or the production environment when the alloy is industrially produced, and that are accepted within a range not adversely affecting the alloy of the present embodiment. Examples include Sn, Sb, As, Pb, Zn and O.
+
+Optional Elements
+
+The alloy may contain one or more of the following elements in place of a part of Fe. Each of these elements may be 0%.
+
+Titanium forms fine carbides and intermetallic compounds and improves creep strength. However, excessive titanium produces coarse precipitates and lowers creep ductility, so that the Ti content is 0.20% or less. When the effect is to be obtained reliably, a content of 0.01% or more is preferable.
+
+Tungsten dissolves in the matrix and also forms a Laves phase, thereby improving creep strength. Since an excessive content lowers the stability of austenite and increases cost, the W content is 6.0% or less, and is preferably 0.1% or more when contained.
+
+Molybdenum acts in the same manner as tungsten. The Mo content is 4.0% or less for the same reasons, and is preferably 0.1% or more when contained.
+
+Zirconium strengthens grain boundaries and promotes the fine dispersion of precipitates. It also improves the adhesion of the oxide scale. Since excessive zirconium increases the susceptibility to cracking, the Zr content is 0.10% or less, and is preferably 0.005% or more when contained.
+
+Boron segregates at grain boundaries and finely disperses grain boundary carbides, improving creep strength. An excessive content increases the susceptibility to weld cracking, so that the B content is 0.0100% or less. A preferable lower limit when contained is 0.0005%.
+
+Copper stabilizes austenite and can precipitate finely to contribute to creep strength. An excessive content lowers ductility and hot workability. The Cu content is 5.0% or less, and is preferably 0.05% or more when contained.
+
+REM has a high affinity for sulfur, and improves hot workability and the adhesion of the Al2O3 scale. Here, REM is a general term for a total of 17 elements consisting of Sc, Y and the lanthanoids, and the REM content means the total content of these elements. Excessive REM increases oxide inclusions. The REM content is 0.10% or less, and is preferably 0.0005% or more when contained.
+
+Calcium and magnesium fix sulfur and improve hot workability. When contained excessively, they form coarse oxides and lower cleanliness. Each of the Ca content and the Mg content is 0.050% or less, and is preferably 0.0005% or more when contained.
+
+Production Method
+
+A preferred method for producing the alloy of the present embodiment is described below. The method is not limited to this example.
+
+First, raw materials are melted in a vacuum induction melting furnace or in an electric furnace followed by secondary refining, and the composition is adjusted to the ranges described above. Since aluminum is readily oxidized, it is preferably added after sufficient deoxidation and in an atmosphere of reduced pressure or inert gas. The molten alloy is cast into an ingot or continuously cast into a slab or billet.
+
+The cast material is then hot worked, for example by hot forging, hot rolling or hot extrusion, into a desired shape. The heating temperature before hot working is preferably 1100 to 1250 degrees C. After hot working, cold working such as cold rolling or cold drawing may be performed as required.
+
+A solution heat treatment is then performed. The heat treatment temperature is preferably 1100 to 1250 degrees C. At a temperature below 1100 degrees C., carbides and other precipitates may remain undissolved, so that the amount available for precipitation during service is reduced. At a temperature above 1250 degrees C., the crystal grains become coarse and ductility is lowered. After holding for a time sufficient according to the thickness of the material, for example 1 to 60 minutes, the material is preferably cooled by water cooling.
+
+The alloy thus obtained may be used as it is, in which case the Al2O3 scale forms during service. Alternatively, a pre-oxidation treatment may be performed before service to form the scale in advance.
+
+Examples
+
+The following prophetic examples illustrate how the alloy of the present embodiment may be prepared and evaluated. They do not report measured results.
+
+In a first example, a 30 kg ingot having a nominal composition of C: 0.10%, Si: 0.20%, Mn: 0.20%, P: 0.015%, S: 0.001%, Cr: 15.0%, Ni: 30.0%, Al: 3.2%, Nb: 0.80%, N: 0.010%, and the balance Fe and impurities is prepared by vacuum induction melting. The ingot is hot forged and hot rolled into a plate having a thickness of 15 mm, held at 1200 degrees C. for 30 minutes and water cooled.
+
+In a second example, a plate is prepared in the same manner from an alloy having a nominal composition of C: 0.08%, Si: 0.15%, Mn: 0.25%, P: 0.012%, S: 0.001%, Cr: 18.0%, Ni: 35.0%, Al: 3.0%, Nb: 0.60%, N: 0.008%, W: 3.0%, B: 0.0040%, Zr: 0.02%, and the balance Fe and impurities.
+
+In a third example, an alloy having a nominal composition of C: 0.15%, Si: 0.30%, Mn: 0.15%, P: 0.010%, S: 0.001%, Cr: 22.0%, Ni: 40.0%, Al: 3.5%, Nb: 1.00%, N: 0.007%, Ti: 0.05%, Mo: 2.0%, Cu: 3.0%, REM: 0.02%, Ca: 0.002%, Mg: 0.003%, and the balance Fe and impurities is processed in the same manner.
+
+For evaluation of creep strength, round bar specimens having a parallel portion diameter of 6 mm and a gauge length of 30 mm are taken along the rolling direction. A creep rupture test is performed, for example at 750 degrees C. under a constant stress, and the rupture time and elongation at rupture are recorded.
+
+For evaluation of corrosion resistance, coupons are ground to a uniform surface finish and exposed to steam or to air containing steam at 800 degrees C. for a predetermined time. The change in mass per unit area is measured, and the cross section of each coupon is observed with a scanning electron microscope. Elemental analysis by energy dispersive X-ray spectroscopy is used to confirm whether a continuous layer mainly composed of Al2O3 is present and whether internal oxidation has occurred.
+
+For evaluation of resistance to cracking in a heat affected zone, a specimen is subjected to a simulated welding thermal cycle with a peak temperature of about 1300 degrees C., and is then held under strain at a temperature in the service range. The presence or absence of intergranular cracks is examined on the cross section.
+
+Comparative alloys in which, for example, the Mn content exceeds 0.50% or the Al content is below 2.5% may be tested under the same conditions, so that the influence of these elements on the continuity of the scale can be compared.
+
+Applications
+
+The alloy of the present embodiment may be formed into a seamless tube, a welded pipe, a plate, a bar, a forged part or a cast and worked article. It is suitably used for superheater tubes and reheater tubes of boilers, reaction tubes of cracking furnaces and reforming furnaces, heat exchanger tubes, and piping that conveys high-temperature gas. A welded structure may be assembled by using a welding material selected according to the service conditions.
+
+The embodiments described above are merely examples for carrying out the present invention. The present invention is not limited to these embodiments, and the embodiments may be appropriately modified within a range not departing from the gist of the invention.
+
+CLAIMS
+
+1. An austenitic heat resistant alloy having a chemical composition consisting of, in mass percent: C: 0.03 to 0.25%; Si: 0.01 to 2.0%; Mn: 0.10 to 0.50%; P: 0.030% or less; S: 0.010% or less; Cr: 13.0 to 30.0%; Ni: 25.0 to 45.0%; Al: 2.5 to 4.5%; Nb: 0.05 to 2.00%; N: 0.05% or less; Ti: 0 to 0.20%; W: 0 to 6.0%; Mo: 0 to 4.0%; Zr: 0 to 0.10%; B: 0 to 0.0100%; Cu: 0 to 5.0%; REM: 0 to 0.10%; Ca: 0 to 0.050%; Mg: 0 to 0.050%; and the balance: Fe and impurities.
+
+2. The austenitic heat resistant alloy according to claim 1, wherein the chemical composition contains, in mass percent, at least one element selected from the group consisting of: Ti: 0.01 to 0.20%; W: 0.1 to 6.0%; Mo: 0.1 to 4.0%; Zr: 0.005 to 0.10%; B: 0.0005 to 0.0100%; and Cu: 0.05 to 5.0%.
+
+3. The austenitic heat resistant alloy according to claim 1 or 2, wherein the chemical composition contains, in mass percent, at least one element selected from the group consisting of: REM: 0.0005 to 0.10%; Ca: 0.0005 to 0.050%; and Mg: 0.0005 to 0.050%.
+
+4. The austenitic heat resistant alloy according to any one of claims 1 to 3, wherein the Al content is 2.8 to 3.8% in mass percent.

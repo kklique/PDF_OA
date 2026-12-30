@@ -1,0 +1,153 @@
+COMPOSITION FOR PREVENTION OR TREATMENT OF SPINOCEREBELLAR ATAXIA TYPE 36
+
+TECHNICAL FIELD
+
+The present invention relates to an oligonucleotide that is complementary to the pre-mRNA of the NOP56 gene and is resistant to RNaseH when hybridized to the pre-mRNA, and to a composition comprising the oligonucleotide for preventing or treating spinocerebellar ataxia type 36 (SCA36). More particularly, the invention relates to an antisense oligonucleotide (ASO) that suppresses the formation of RNA foci in cells carrying the SCA36 mutation without inducing cleavage of the NOP56 pre-mRNA.
+
+BACKGROUND ART
+
+Spinocerebellar ataxia type 36 (SCA36), also called Asidan, is an autosomal dominant neurodegenerative disease. Patients develop progressive cerebellar ataxia, typically in middle age, accompanied by hearing loss and, in many cases, motor neuron involvement such as tongue atrophy and fasciculation. The disease progresses slowly but steadily and substantially impairs the quality of life of patients. No therapy that modifies the course of the disease is currently available, and treatment is limited to symptomatic management and rehabilitation.
+
+The genetic cause of SCA36 is the abnormal expansion of a hexanucleotide repeat located in the first intron of the NOP56 gene. In healthy individuals the repeat is present in a small number of copies, whereas in patients the repeat is expanded to many copies. When the expanded repeat is transcribed, the resulting pre-mRNA contains a long repetitive sequence that tends to form stable secondary structures. These repeat-containing RNAs accumulate in the nucleus of neurons as aggregates called RNA foci. The RNA foci sequester RNA-binding proteins, and this sequestration is believed to disturb RNA metabolism, to impair the function of neurons, and ultimately to cause neurodegeneration. The formation of RNA foci has been observed in patient-derived cells, including neurons differentiated from induced pluripotent stem cells, and in affected tissues.
+
+Antisense oligonucleotides are short, synthetic, single-stranded nucleic acids that bind to a target RNA through Watson-Crick base pairing. Conventional ASOs designed for repeat expansion diseases frequently use the "gapmer" design, in which a central region of DNA-like nucleotides is flanked by chemically modified nucleotides. When a gapmer hybridizes to its target RNA, the resulting DNA-RNA heteroduplex is recognized by RNaseH, an endogenous enzyme that cleaves the RNA strand of the heteroduplex. This mechanism lowers the amount of the target RNA and has been used to reduce toxic RNAs.
+
+However, the cleavage of the NOP56 pre-mRNA by RNaseH has drawbacks. NOP56 is an essential component of the nucleolar ribonucleoprotein complex involved in ribosomal RNA processing, and reduction of its normal expression is undesirable. Furthermore, cleavage of the pre-mRNA within or near the repeat can generate truncated RNA fragments that contain the repeat and that may themselves be toxic or may be difficult to clear. Therefore, a need exists for an agent that can suppress the formation of RNA foci in neurons having the SCA36 mutation without cleaving the NOP56 pre-mRNA, thereby avoiding loss of normal NOP56 function and the generation of aberrant cleavage products.
+
+SUMMARY OF THE INVENTION
+
+Technical problem
+
+An object of the present invention is to provide an ASO that can effectively suppress the formation of RNA foci spontaneously occurring in neurons having the SCA36 mutation, without inducing the cleavage of NOP56 pre-mRNA.
+
+Solution to problem
+
+The inventors have found that an oligonucleotide comprising a nucleotide sequence in which one or more nucleotide sequences represented by SEQ ID NO: 2 are consecutively connected, that is complementary to the pre-mRNA of the NOP56 gene, and that forms with the pre-mRNA a hybridized structure resistant to RNaseH, effectively suppresses the formation of RNA foci in neurons having the SCA36 mutation. Because the hybridized structure is resistant to RNaseH, the oligonucleotide does not induce cleavage of the NOP56 pre-mRNA. The present invention has been completed on this basis.
+
+Accordingly, the present invention provides an oligonucleotide comprising a nucleotide sequence in which one or more nucleotide sequences represented by SEQ ID NO: 2 are consecutively connected, wherein the oligonucleotide is complementary to pre-mRNA of the NOP56 gene, and a structure formed by hybridization of the oligonucleotide to the pre-mRNA is resistant to RNaseH.
+
+In one aspect, the nucleotides of the oligonucleotide are modified so that the RNaseH resistance is conferred. The modification may be a sugar modification such as a 2'-O-methyl, 2'-O-methoxyethyl or 2'-fluoro modification, a bridged nucleic acid such as a locked nucleic acid, a morpholino backbone, a peptide nucleic acid backbone, or a combination thereof. The internucleoside linkage may be a phosphodiester linkage or a phosphorothioate linkage.
+
+In another aspect, the invention provides a pharmaceutical composition for preventing or treating SCA36 comprising the oligonucleotide as an active ingredient and a pharmaceutically acceptable carrier. The invention further provides a method of suppressing RNA foci formation in a cell, a method of preventing or treating SCA36 in a subject, and use of the oligonucleotide for the manufacture of a medicament.
+
+Advantageous effects
+
+The oligonucleotide of the invention suppresses RNA foci formation in neurons having the SCA36 mutation while leaving the NOP56 pre-mRNA uncleaved. The expression of normal NOP56 is thus maintained, and the generation of repeat-containing cleavage fragments is avoided. The oligonucleotide is therefore useful as an active ingredient of a composition for preventing or treating SCA36.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a schematic diagram showing the NOP56 gene, the expanded repeat in intron 1, and the binding of the oligonucleotide of the invention to the repeat-containing pre-mRNA.
+
+FIG. 2 shows fluorescence in situ hybridization images of RNA foci in neurons differentiated from patient-derived induced pluripotent stem cells treated with a control oligonucleotide or the oligonucleotide of the invention.
+
+FIG. 3 is a graph quantifying the number of nuclei containing RNA foci in the cells of FIG. 2 for each treatment.
+
+FIG. 4 is a graph showing the relative amount of NOP56 pre-mRNA and mature mRNA, measured by quantitative reverse transcription PCR, after treatment with a gapmer ASO that induces RNaseH cleavage and after treatment with the oligonucleotide of the invention.
+
+FIG. 5 shows the results of an in vitro RNaseH cleavage assay for the heteroduplexes formed by various oligonucleotides with a repeat-containing RNA.
+
+DETAILED DESCRIPTION OF THE INVENTION
+
+Definitions
+
+Unless otherwise defined, all technical and scientific terms used herein have the meanings commonly understood by a person of ordinary skill in the art. In this specification, "oligonucleotide" means a polymer of nucleotides or nucleotide analogs, whether natural or modified, having a length of from several to several tens of units. "ASO" means an antisense oligonucleotide, that is, an oligonucleotide that is complementary to a target RNA and binds thereto.
+
+The term "complementary" means that the oligonucleotide can form base pairs with the target RNA under physiological conditions. Complementarity need not be perfect, but is preferably at least 90 percent, more preferably at least 95 percent, and most preferably 100 percent over the region of the oligonucleotide that comprises SEQ ID NO: 2.
+
+The phrase "one or more nucleotide sequences represented by SEQ ID NO: 2 are consecutively connected" means that the sequence of SEQ ID NO: 2 is present once, or is present repeatedly in a tandem arrangement without any intervening nucleotides, so as to form a sequence of two, three, four, five, six or more units. The sequence of SEQ ID NO: 2 is designed as a unit that corresponds to the repeat unit of the expanded repeat in the NOP56 pre-mRNA, so that the oligonucleotide binds along the repeat.
+
+The phrase "a structure formed by the hybridization of the oligonucleotide to the pre-mRNA is resistant to RNaseH" means that the double-stranded structure of the oligonucleotide and the pre-mRNA is not substantially cleaved by RNaseH. Resistance may be evaluated by incubating the heteroduplex with RNaseH, for example RNaseH1, in vitro and measuring the amount of intact RNA. A structure is regarded as resistant when the RNA strand remains substantially intact, for example when at least 80 percent, preferably at least 90 percent of the RNA remains after incubation under conditions in which a DNA-RNA heteroduplex of the same length is substantially degraded.
+
+Structure of the oligonucleotide
+
+The oligonucleotide of the present invention comprises a nucleotide sequence in which one or more sequences represented by SEQ ID NO: 2 are consecutively connected. The number of consecutive units is not particularly limited and may be, for example, 1 to 10, preferably 2 to 8, and more preferably 3 to 6. The oligonucleotide may consist only of the consecutively connected sequences, or may comprise additional nucleotides at the 5' end, the 3' end, or both ends. The total length of the oligonucleotide may be, for example, 6 to 50 nucleotides, preferably 12 to 30 nucleotides, and more preferably 15 to 25 nucleotides. When the oligonucleotide is too short, its binding to the repeat may be weak, and when it is too long, delivery and synthesis may be difficult.
+
+Because the repeat of the pre-mRNA is a tandem repeat, the oligonucleotide may bind to the pre-mRNA at a plurality of positions. A plurality of molecules of the oligonucleotide can thereby cover the repeat expansion. Without being bound by theory, such coverage is considered to prevent the repeat RNA from forming the secondary structures and intermolecular interactions necessary for the formation of RNA foci, and to prevent the sequestration of RNA-binding proteins.
+
+Conferring resistance to RNaseH
+
+RNaseH recognizes a heteroduplex in which one strand is RNA and the other strand is DNA, and requires a continuous stretch of DNA-like nucleotides, typically at least four to five nucleotides. The resistance of the hybridized structure to RNaseH can therefore be conferred by using nucleotides that are not recognized by the enzyme throughout the oligonucleotide, i.e. by avoiding a DNA gap.
+
+In one embodiment, all nucleotides of the oligonucleotide are sugar-modified nucleotides. Examples of the sugar modification include 2'-O-methyl (2'-OMe), 2'-O-methoxyethyl (2'-MOE), 2'-fluoro and 2'-O-aminopropyl modifications. In another embodiment, the oligonucleotide contains bridged nucleic acids, such as locked nucleic acid (LNA), 2',4'-constrained ethyl (cEt) nucleic acid, or ethylene-bridged nucleic acid (ENA). In a further embodiment, the oligonucleotide is a phosphorodiamidate morpholino oligomer or a peptide nucleic acid. These modifications generally also increase affinity for RNA and stability against nucleases, which is advantageous in vivo.
+
+In another embodiment, the oligonucleotide is a mixture of the above modified nucleotides and a small number of unmodified DNA nucleotides, provided that no continuous stretch of unmodified DNA nucleotides sufficient to support RNaseH cleavage is present. For example, not more than three consecutive DNA nucleotides are contained.
+
+The internucleoside linkages may be natural phosphodiester linkages or may be modified linkages such as phosphorothioate linkages, phosphorodithioate linkages, or methylphosphonate linkages. Phosphorothioate linkages are preferred in order to improve nuclease resistance and binding to plasma proteins. The 5' end or 3' end may be conjugated with a functional moiety such as a lipid, cholesterol, a peptide for passage through the blood-brain barrier, an antibody fragment, a sugar such as N-acetylgalactosamine, or a fluorescent label.
+
+Pharmaceutical composition
+
+The pharmaceutical composition of the present invention comprises the oligonucleotide as an active ingredient. The composition may further comprise a pharmaceutically acceptable carrier, excipient, diluent, buffer, stabilizer or preservative. Examples include sterile water, physiological saline, phosphate buffered saline, artificial cerebrospinal fluid, and the like. The composition may be formulated as a solution, a suspension, or a lyophilized powder to be reconstituted before use. The oligonucleotide may be encapsulated in or complexed with a delivery vehicle such as a liposome, a lipid nanoparticle, a polymer nanoparticle, or a viral vector.
+
+Because SCA36 mainly affects the central nervous system, the composition is preferably administered by a route that provides access to the brain and spinal cord, such as intrathecal, intracerebroventricular, or intracisternal administration. Other routes such as intravenous, subcutaneous or intranasal administration may be used when the oligonucleotide is conjugated with a moiety facilitating transport across the blood-brain barrier.
+
+The dose depends on the age, body weight and symptoms of the subject and the route of administration. For intrathecal administration to a human subject, a dose of, for example, 0.1 mg to 100 mg of the oligonucleotide per administration may be used, and the administration may be repeated at an interval of, for example, one week to six months. The subject is preferably a human, and particularly a human carrying an expanded repeat in the NOP56 gene, including a person who has not yet developed symptoms. Therefore, the composition may be used for prevention as well as treatment.
+
+Methods
+
+The invention also provides a method for suppressing the formation of RNA foci in a cell having the SCA36 mutation, comprising contacting the cell with the oligonucleotide. The cell is preferably a neuron. The invention further provides a method for preventing or treating SCA36 comprising administering an effective amount of the oligonucleotide to a subject in need thereof.
+
+EXAMPLES
+
+The following examples illustrate the invention and do not limit its scope.
+
+Example 1: Design and synthesis of oligonucleotides
+
+Oligonucleotides comprising two to five consecutive copies of SEQ ID NO: 2 were designed. As test oligonucleotides, oligonucleotides in which every nucleotide was a 2'-O-methyl nucleotide and every linkage was a phosphorothioate linkage were synthesized by solid-phase phosphoramidite chemistry, purified by high performance liquid chromatography, and confirmed by mass spectrometry. A morpholino version and an LNA-containing version were synthesized in the same manner. As a comparative example, a gapmer having a central DNA gap of ten nucleotides flanked on both sides by five 2'-O-methoxyethyl nucleotides and targeting the same repeat was prepared. As a negative control, an oligonucleotide having a scrambled sequence of the same length and the same chemical modification was prepared.
+
+Example 2: Cells
+
+Induced pluripotent stem cells were established from fibroblasts of SCA36 patients carrying an expanded repeat in NOP56 and from healthy donors. The cells were differentiated into neurons by a conventional protocol. RNA foci were found spontaneously in the nuclei of a large proportion of the neurons derived from the patients, but not in those derived from the healthy donors.
+
+Example 3: Suppression of RNA foci formation
+
+The patient-derived neurons were treated with each oligonucleotide at a final concentration of 100 nM to 1 micromolar, using a transfection reagent or by gymnotic delivery, for several days. The cells were then fixed and subjected to fluorescence in situ hybridization using a labeled probe complementary to the repeat, and nuclei were counterstained. The proportion of nuclei containing one or more RNA foci was determined by counting at least 200 nuclei in each condition.
+
+In cells treated with the scrambled control, RNA foci were detected in a high proportion of the nuclei, as in untreated cells. In contrast, in cells treated with the oligonucleotide of the invention, the proportion of nuclei containing RNA foci was markedly decreased in a dose-dependent manner. The oligonucleotides having a larger number of consecutive copies of SEQ ID NO: 2 tended to show stronger suppression. The morpholino and LNA-containing versions also suppressed the foci. The comparative gapmer likewise decreased the foci, as shown in FIG. 2 and FIG. 3.
+
+Example 4: Absence of cleavage of NOP56 pre-mRNA
+
+Total RNA was extracted from the treated cells, and the amount of NOP56 pre-mRNA and mature mRNA was measured by quantitative reverse transcription PCR using primers located in intron 1 and in exons, respectively. Cells treated with the comparative gapmer showed a clear decrease of the pre-mRNA and the mature mRNA, which indicates cleavage by RNaseH. In contrast, cells treated with the oligonucleotide of the invention showed no significant decrease in the amount of either the pre-mRNA or the mature mRNA compared with the scrambled control, as shown in FIG. 4. Therefore, the oligonucleotide of the invention suppresses RNA foci without reducing NOP56 expression.
+
+Example 5: RNaseH resistance in vitro
+
+A synthetic RNA containing the repeat was annealed with each oligonucleotide and incubated with recombinant human RNaseH1 at 37 degrees Celsius. The reaction products were analyzed by denaturing polyacrylamide gel electrophoresis. The RNA annealed with the gapmer was cleaved into fragments, whereas the RNA annealed with the oligonucleotide of the invention remained substantially intact, as shown in FIG. 5. This confirms that the hybridized structure formed by the oligonucleotide of the invention is resistant to RNaseH.
+
+Example 6: Administration to an animal model
+
+An animal model carrying the expanded repeat of the human NOP56 gene may be used. The oligonucleotide dissolved in artificial cerebrospinal fluid is administered intracerebroventricularly or intrathecally. After a predetermined period, the brain and spinal cord are collected, and the RNA foci in the neurons of the cerebellum and the brainstem are quantified by fluorescence in situ hybridization. Motor function can be evaluated by a rotarod test and a gait analysis. It is expected that a decrease of the RNA foci and an improvement of motor function are obtained.
+
+Example 7: Preparation of a formulation
+
+The oligonucleotide was dissolved in sterile physiological saline to a concentration of 10 mg/mL, filtered through a 0.22 micrometer filter, and filled into vials to give an injection for intrathecal administration. Alternatively, the solution was lyophilized and reconstituted with artificial cerebrospinal fluid before use.
+
+Industrial applicability
+
+The oligonucleotide of the invention can be used as a medicine for preventing or treating SCA36, and as a research reagent for studying RNA foci.
+
+The embodiments described above are illustrative, and various modifications and equivalents may be made by a person skilled in the art without departing from the scope of the invention as defined by the claims.
+
+CLAIMS
+
+1. An oligonucleotide comprising a nucleotide sequence in which one or more nucleotide sequences represented by SEQ ID NO: 2 are consecutively connected, wherein the oligonucleotide is complementary to pre-mRNA of NOP56 gene; and a structure formed by the hybridization of the oligonucleotide to the pre-mRNA is resistant to RNaseH.
+
+2. The oligonucleotide according to claim 1, comprising two to eight consecutively connected nucleotide sequences represented by SEQ ID NO: 2.
+
+3. The oligonucleotide according to claim 1, wherein the oligonucleotide has a length of 12 to 30 nucleotides.
+
+4. The oligonucleotide according to claim 1, wherein the oligonucleotide comprises at least one sugar-modified nucleotide selected from the group consisting of a 2'-O-methyl nucleotide, a 2'-O-methoxyethyl nucleotide, a 2'-fluoro nucleotide and a bridged nucleic acid.
+
+5. The oligonucleotide according to claim 1, wherein all nucleotides of the oligonucleotide are modified nucleotides that are not recognized by RNaseH.
+
+6. The oligonucleotide according to claim 1, wherein the oligonucleotide is a morpholino oligomer or a peptide nucleic acid.
+
+7. The oligonucleotide according to claim 1, wherein the oligonucleotide contains no more than three consecutive unmodified DNA nucleotides.
+
+8. The oligonucleotide according to claim 1, wherein at least one internucleoside linkage is a phosphorothioate linkage.
+
+9. The oligonucleotide according to claim 1, wherein the oligonucleotide suppresses formation of RNA foci in a neuron having a SCA36 mutation without inducing cleavage of the pre-mRNA.
+
+10. A pharmaceutical composition for preventing or treating spinocerebellar ataxia type 36, comprising the oligonucleotide according to claim 1 and a pharmaceutically acceptable carrier.
+
+11. A method of suppressing formation of RNA foci in a cell having a SCA36 mutation, comprising contacting the cell with the oligonucleotide according to claim 1.
+
+12. A method of preventing or treating spinocerebellar ataxia type 36, comprising administering an effective amount of the oligonucleotide according to claim 1 to a subject in need thereof.

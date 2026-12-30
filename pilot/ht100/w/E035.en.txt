@@ -1,0 +1,135 @@
+PROCESS FOR THE PRODUCTION OF FURFURAL
+
+TECHNICAL FIELD
+
+The present invention relates to the conversion of biomass into chemical raw materials. More particularly, it relates to a method of producing furfural, and optionally further basic chemicals, by treating biomass material at elevated pressure and temperature in a reaction vessel and withdrawing a furfural containing vapor stream that is collected as condensates. The invention further relates to the condensates and the solid product obtained by the method, and to their use.
+
+BACKGROUND ART
+
+Furfural is a heterocyclic aldehyde that is used as a selective solvent in the refining of lubricating oils, as an extraction agent, and as a starting material for furfuryl alcohol, furan resins, tetrahydrofuran and further furan derivatives. It is produced almost entirely from plant matter rich in pentosans.
+
+In conventional processes, the pentosans of the raw material are hydrolyzed to pentose sugars, mainly xylose, and the pentoses are then dehydrated to furfural. Both reactions are promoted by acid and by heat. Many industrial plants add a mineral acid such as sulfuric acid, while others rely on the organic acids, in particular acetic acid, that are released from the biomass itself. The furfural is commonly stripped from the reactor by passing large quantities of steam through a bed of the raw material.
+
+Such processes suffer from several drawbacks. Furfural that remains in the hot, acidic reaction medium reacts further, both with itself and with intermediates of the pentose dehydration, to form dark polymeric products often referred to as humins. Yields in practice are therefore frequently only about half of the theoretical yield. Steam stripping consumes much energy and gives a dilute condensate whose work-up is costly. The addition of mineral acid causes corrosion, requires expensive construction materials and contaminates the solid residue, which is then often suitable only for combustion. Furthermore, the residence times in stripping reactors are long, so that reaction volumes are large.
+
+Thermal treatments of biomass at elevated pressure, such as steam explosion and hydrothermal carbonization, are also known. These treatments are primarily directed at opening the structure of lignocellulose for subsequent enzymatic digestion, or at producing a carbon-rich solid. Furfural formed in them is often regarded as an unwanted inhibitor or is lost with the flash vapor and the process water.
+
+There is accordingly a need for a method that recovers furfural from biomass in good yield and in a comparatively concentrated form, that can be operated without added mineral acid, and that at the same time leaves a solid product of value.
+
+SUMMARY OF THE INVENTION
+
+It is an object of the invention to provide an improved method of producing furfural from biomass material.
+
+This object is achieved by a method of producing furfural comprising the steps of: (i) providing biomass material in a reaction vessel; (ii) adjusting the pressure in the reaction vessel to an elevated pressure p1 and the temperature in the reaction vessel to an elevated temperature T1; (iii) maintaining the pressure p1 and/or the temperature T1 for a predetermined time span t1; (iv) adjusting the pressure in the reaction vessel to an elevated pressure p2 and/or the temperature in the reaction vessel to an elevated temperature T2; (v) optionally maintaining the pressure p2 and/or the temperature T2 for a predetermined time span t2; (vi) opening the reaction vessel; and (vii) optionally separating solid products from the reaction mixture present in the reaction vessel. The pressure p1 is higher than the pressure p2, and a furfural containing vapor stream is withdrawn during steps (iii), (iv), (v) and/or (vi) and collected in the form of condensates.
+
+Without wishing to be bound by theory, it is believed that the first stage at the higher pressure p1 brings about hydrolysis of the hemicellulose and at least partial dehydration of the liberated pentoses, with water penetrating deeply into the structure of the biomass. When the pressure is subsequently lowered to p2, part of the liquid held within the particles and in the free space of the vessel evaporates. Furfural, which forms a low-boiling azeotrope with water, passes preferentially into the vapor and is thereby removed from the acidic liquid phase before it can undergo extensive secondary reactions. The sudden evaporation within the particles may also disrupt the cell structure and make remaining pentosans more accessible.
+
+The method may be carried out without the addition of any external acid, although a catalyst may be added if desired. Further basic chemicals, such as acetic acid, formic acid, methanol and 5-hydroxymethylfurfural, may be recovered from the condensates. The solid product remaining after the treatment is enriched in cellulose and lignin and, depending on the severity of the treatment, in carbon, and can be put to material or energetic use. The invention also provides the condensates, the solid product and their use.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+The accompanying drawing is a schematic flow diagram of one embodiment of the method, showing a pressure-resistant reaction vessel charged with biomass material, a steam supply, a vapor withdrawal line with a control valve, a condenser, a condensate receiver and a discharge for the solid product.
+
+DETAILED DESCRIPTION
+
+Biomass material
+
+In the context of the invention, biomass material means any material of biological origin that contains pentosans or other precursors of furfural. Lignocellulosic materials are preferred. Examples include agricultural residues such as corn cobs, corn stover, wheat straw, rice husks, oat hulls, sugar cane bagasse, sunflower husks and olive residues; wood and wood residues, in particular from hardwoods such as birch, beech, poplar and eucalyptus, in the form of chips, sawdust or shavings; energy crops such as miscanthus and switchgrass; and residues from the food, beverage and paper industries, such as brewers' spent grain.
+
+Materials with a pentosan content of at least 15 % by weight, based on dry matter, are particularly suitable, and materials with at least 20 % by weight are more preferred. The biomass may be used as received or after comminution. A particle size of from about 2 mm to about 50 mm is convenient, since it allows vapor to pass through the bed while heat and water still reach the interior of the particles quickly.
+
+The water content of the biomass may vary within wide limits. A content of from 10 % to 70 % by weight, based on the total mass of the moist material, is preferred. Dry material may be moistened or soaked before or after it is introduced into the reaction vessel. It is not necessary to suspend the biomass in a large excess of liquid water, which keeps the energy demand low and the condensates concentrated.
+
+Reaction vessel
+
+Any pressure-resistant vessel that permits adjustment of pressure and temperature and controlled withdrawal of vapor may be used. The vessel may be a batch digester, a steam explosion reactor, a stirred or rotating autoclave, or one of several vessels operated in a staggered sequence so that vapor is delivered to the downstream equipment nearly continuously. Continuously operating reactors with pressure locks, in which the biomass is conveyed through zones of different pressure, are also suitable. In that case the time spans t1 and t2 correspond to the residence times in the respective zones, and opening of the vessel corresponds to discharge through an outlet lock.
+
+First pressure stage
+
+The vessel is heated and pressurized, preferably by injecting saturated or slightly superheated steam. A part of the air initially present in the vessel is advantageously purged or evacuated before pressurization, which improves heat transfer and suppresses oxidation.
+
+The temperature T1 is preferably in the range of from 150 °C to 260 °C, more preferably from 170 °C to 230 °C, and particularly from 180 °C to 210 °C. The pressure p1 is preferably from 5 bar to 50 bar absolute, more preferably from 8 bar to 30 bar, and particularly from 10 bar to 20 bar. An inert gas such as nitrogen or carbon dioxide may be introduced if the pressure is to be set independently of the temperature.
+
+The time span t1 is preferably from 1 minute to 120 minutes, more preferably from 5 minutes to 60 minutes. Shorter times are chosen at higher temperatures. The severity of the treatment can be expressed by the usual severity factor log R0, where R0 is the product of the time in minutes and exp((T - 100)/14.75), with T in degrees Celsius. A value of log R0 of from 3.0 to 4.5 for the first stage is preferred when the solid product is intended to retain its cellulose.
+
+During step (iii), vapor may already be withdrawn, for example continuously at a small rate or intermittently in short pulses, while steam is supplied to hold p1 and/or T1.
+
+Lowering to the second pressure
+
+After the time span t1, the pressure is lowered to p2 by opening the control valve of the vapor outlet. The released vapor, which is rich in furfural, is led to the condenser. The pressure p2 is preferably from 2 bar to 25 bar absolute and is lower than p1 by at least 1 bar, more preferably by 3 bar to 15 bar. The temperature T2 is preferably from 120 °C to 220 °C. As evaporation consumes heat, T2 is normally lower than T1, but heat may be supplied so that T2 is kept equal to or even above the temperature that would otherwise result.
+
+The rate of pressure reduction can be chosen according to the material. A rapid reduction, for example within a few seconds, favors disruption of the particle structure. A gradual reduction over several minutes gives a steadier vapor flow, limits entrainment of solids and reduces the size of the condenser.
+
+The pressure p2 may be maintained for the time span t2, preferably from 1 minute to 90 minutes, while further vapor is withdrawn.
+
+In a further embodiment, the sequence of raising the pressure, maintaining it and lowering it is repeated, for example from two to five times. Each repetition removes a further portion of the furfural formed and brings fresh condensing water into the particles. The higher pressure of a later cycle may be the same as p1 or may be increased from cycle to cycle, so that the more resistant pentosans are converted under more severe conditions.
+
+Catalysts and additives
+
+The organic acids set free from the acetyl and formyl groups of the biomass are generally sufficient to catalyze the reactions. If shorter times or lower temperatures are desired, an acid such as sulfuric acid, phosphoric acid, formic acid or acetic acid may be added, typically in an amount of from 0.1 % to 3 % by weight based on the dry biomass. Acidic condensate or liquid from an earlier batch may be recycled for this purpose.
+
+Collection and work-up of the condensates
+
+The vapor withdrawn during steps (iii), (iv), (v) and/or (vi) is cooled in one or more condensers. The fractions from the different steps may be combined or kept separate. It can be advantageous to keep separate a fraction of high furfural content, typically obtained during the lowering of the pressure, and to recycle a lean fraction to a later batch.
+
+On cooling, a condensate whose furfural concentration exceeds the solubility of furfural in water separates into an organic phase rich in furfural and an aqueous phase. The phases may be separated by decanting, and the aqueous phase may be subjected to distillation, solvent extraction or membrane separation to recover dissolved furfural. The organic phase may be purified by vacuum distillation.
+
+Opening the vessel and the solid product
+
+In step (vi), the vessel is opened, which may include letting down the remaining pressure to ambient pressure through the vapor outlet into the condenser, so that the vapor released at this point is also collected. Alternatively, the contents may be discharged under residual pressure into a blow tank fitted with a condenser.
+
+In step (vii), solid products may be separated from the remaining reaction mixture by filtration, pressing or centrifugation, optionally followed by washing with water. The wash liquor, which may contain xylose, xylo-oligosaccharides and organic acids, can be returned to a subsequent batch.
+
+The solid product may be used as a solid fuel, for example after drying and pelletizing. It may be used as a feedstock for enzymatic saccharification and fermentation, for the production of cellulose or lignin, as a binder or filler in composite materials and boards, as a soil conditioner, or as a precursor of activated carbon.
+
+The condensates may be used as a source of furfural and the further chemicals mentioned above, or directly, for example as raw material for hydrogenation to furfuryl alcohol after removal of water.
+
+EXAMPLES
+
+The following examples illustrate how the method can be carried out. They are given as illustrative procedures and do not limit the scope of the invention.
+
+Example of a single pressure reduction
+
+Birch wood chips having a water content of about 45 % by weight are charged into a pressure-resistant reactor equipped as described above. Air is purged with steam. Saturated steam is then admitted until a pressure p1 of about 15 bar and a temperature T1 of about 198 °C are reached, and these conditions are held for a time span t1 of 15 minutes. The control valve is then opened gradually so that the pressure falls over about 5 minutes to a pressure p2 of about 6 bar, corresponding to a temperature T2 of about 159 °C. The pressure p2 is held for 10 minutes while vapor continues to be drawn off and steam is supplied. The vessel is then vented to ambient pressure through the condenser and opened. All condensates are weighed and analyzed for furfural, acetic acid, formic acid, methanol and 5-hydroxymethylfurfural, for instance by high performance liquid chromatography. The solid residue is washed, dried and analyzed for its content of glucan, xylan and lignin.
+
+Example of repeated pressure cycles
+
+Comminuted corn cobs are treated in the same apparatus. The pressure is raised to about 12 bar, held for 10 minutes and lowered to about 5 bar, and this cycle is carried out three times in succession. The vapor released at each reduction is collected as a separate fraction, so that the contribution of each cycle to the total furfural recovery can be determined and the number of cycles can be optimized for the raw material.
+
+Comparative procedure
+
+For comparison, a further charge of the same raw material is held at p1 and T1 for a time equal to the total treatment time, without any intermediate withdrawal of vapor, and vapor is collected only when the vessel is vented at the end. Comparing the furfural recovered and the appearance and composition of the residue with those of the preceding examples shows the effect of removing furfural from the reaction zone during the treatment.
+
+The embodiments described above can be combined with one another. Numerical ranges include their end points, and modifications that are apparent to the person skilled in the art fall within the scope of the invention as defined by the claims.
+
+CLAIMS
+
+1. A method of producing furfural, comprising the steps of: (i) providing biomass material in a reaction vessel, (ii) adjusting the pressure in the reaction vessel to an elevated pressure p1 and the temperature in the reaction vessel to an elevated temperature T1, (iii) maintaining the pressure p1 and/or the temperature T1 for a predetermined time span t1, (iv) adjusting the pressure in the reaction vessel to an elevated pressure p2 and/or the temperature in the reaction vessel to an elevated temperature T2, (v) optionally maintaining the pressure p2 and/or the temperature T2 for a predetermined time span t2, (vi) opening the reaction vessel, and (vii) optionally separating solid products from the reaction mixture present in the reaction vessel, wherein the pressure p1 is higher than the pressure p2, and wherein a furfural containing vapor stream is withdrawn during steps (iii), (iv), (v) and/or (vi) and collected in the form of condensates.
+
+2. The method according to claim 1, wherein the biomass material is a lignocellulosic material selected from wood, straw, corn cobs, corn stover, bagasse, husks, hulls, energy crops and mixtures thereof.
+
+3. The method according to claim 1 or 2, wherein the biomass material has a water content of from 10 % to 70 % by weight based on the total mass of the moist material.
+
+4. The method according to any one of the preceding claims, wherein the temperature T1 is from 150 °C to 260 °C.
+
+5. The method according to any one of the preceding claims, wherein the pressure p1 is from 5 bar to 50 bar absolute.
+
+6. The method according to any one of the preceding claims, wherein the pressure p2 is from 2 bar to 25 bar absolute and is at least 1 bar lower than the pressure p1.
+
+7. The method according to any one of the preceding claims, wherein the time span t1 is from 1 minute to 120 minutes and the pressure p2 and/or the temperature T2 is maintained for a time span t2 of from 1 minute to 90 minutes.
+
+8. The method according to any one of the preceding claims, wherein the pressure and temperature in the reaction vessel are adjusted by introducing steam into the reaction vessel.
+
+9. The method according to any one of the preceding claims, wherein the sequence of adjusting to a higher pressure, maintaining it and lowering the pressure is carried out two or more times before the reaction vessel is opened.
+
+10. The method according to any one of the preceding claims, wherein no external acid is added to the biomass material.
+
+11. The method according to any one of the preceding claims, further comprising recovering from the condensates one or more of acetic acid, formic acid, methanol and 5-hydroxymethylfurfural.
+
+12. Condensates obtainable by the method according to any one of claims 1 to 11.
+
+13. A solid product obtainable by the method according to any one of claims 1 to 11, wherein the solid product is separated in step (vii).
+
+14. Use of the condensates according to claim 12 as a source of furfural or further basic chemicals.
+
+15. Use of the solid product according to claim 13 as a fuel, as a feedstock for saccharification, as a material in composites, as a soil conditioner or as a precursor of activated carbon.

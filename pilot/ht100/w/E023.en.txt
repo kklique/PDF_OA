@@ -1,0 +1,87 @@
+PRODUCT INSPECTION AND CHARACTERIZATION DEVICE
+
+TECHNICAL FIELD
+
+The present invention relates to the automated inspection of products. More particularly, it relates to a device and a method in which products conveyed through a two-dimensional inspection region are illuminated by a spot light beam, and in which light scattered and/or reflected by the products is analyzed in order to characterize them.
+
+BACKGROUND ART
+
+Optical sorting and inspection machines are widely used to examine products that move on a belt, fall from a chute or are otherwise transported past a measuring station. A common arrangement floods the whole inspection width with light from lamps or extended light sources and images the illuminated zone with a camera. Because the radiant power is spread over a large area, only a small fraction of it falls on the portion of the product that a given detector element is observing at a given instant.
+
+Other machines use a laser or another collimated source whose beam is swept along a single line across the direction of travel, typically by means of a rotating polygon mirror. Such a line scanner concentrates the light on a small spot, but the path followed by the spot is fixed by the mechanics of the scanner. The spot visits every position along the line, including positions where no product is present, and it cannot dwell on, or return to, a region of particular interest. The second dimension of the surface is obtained only through the movement of the product, so that the sampling density in the direction of travel is tied to the conveying speed and the rotation frequency.
+
+There is accordingly a need for an inspection device that makes efficient use of the emitted radiation and that can direct this radiation, with flexibility, to the places in an inspection area where information about the products is actually required.
+
+SUMMARY OF THE INVENTION
+
+An object of the invention is to provide a product inspection and characterization device in which a spot light beam is pointed at the products by optical means that direct the beam within a two-dimensional inspection region.
+
+The device comprises product conveyance means, a two-dimensional inspection region through which the products are moved by the conveyance means, a radiation source generating a spot light beam to at least partially illuminate the surface of a product, optical means for directing the light beam, provided with at least one mirror to aim the spot light beam in the inspection region, optical means for directing reflected and/or scattered light to detection means, the detection means for analyzing that light, and a processing unit for characterizing the product. The radiation source emits a spot light beam that is pointed at the product by the optical means, which allow the beam to be directed to any chosen position of the two-dimensional inspection region.
+
+Because the beam can be steered in two dimensions, the spot may follow a predetermined pattern, such as a raster or a zigzag, or may be pointed selectively at positions where products have been detected. The radiant power is concentrated on the area being measured, so that a source of modest power can provide a useful signal level. The measurement density can also be increased locally where a product requires closer examination.
+
+Another object of the invention is a method for product inspection and characterization, comprising moving products through a two-dimensional inspection region, generating a spot light beam, aiming the beam at a product in the inspection region by means of at least one mirror, directing light reflected and/or scattered by the product to detection means, and characterizing the product from the detected light.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+FIG. 1 is a schematic perspective view of an inspection and characterization device according to one embodiment of the invention.
+
+FIG. 2 is a schematic view of the optical path, showing a two-axis beam steering arrangement and the collection of light returned by a product.
+
+FIG. 3 is a plan view of the inspection region, showing an exemplary selective pointing pattern.
+
+DETAILED DESCRIPTION
+
+Referring to FIG. 1, a device according to one embodiment comprises a conveyor belt that carries products in a conveying direction through an inspection region. The inspection region is a two-dimensional area having a width transverse to the conveying direction and a length along that direction. By way of illustration, the region may be 1000 mm wide and 200 mm long. The conveyance means is not limited to a belt. A vibrating tray, an inclined chute, a roller conveyor or a free-fall path may be used instead, in which case the inspection region is a surface crossed by the trajectory of the products.
+
+The radiation source may be a laser, such as a laser diode or a fiber-coupled laser, or a supercontinuum source or a light-emitting diode with collimating optics. The source may emit at one wavelength or at several wavelengths selected in the ultraviolet, visible or infrared ranges. Where several sources are used, their beams may be combined by dichroic mirrors into a single coaxial spot, so that all wavelengths probe the same point of the product at the same time. The spot diameter in the inspection region is chosen according to the size of the smallest feature to be detected and may, for example, lie between 0.5 mm and 10 mm.
+
+Referring to FIG. 2, the optical means for directing the light beam comprise at least one movable mirror. In a preferred embodiment, two galvanometer mirrors with mutually non-parallel rotation axes are arranged one after the other, the first deflecting the beam mainly across the conveying direction and the second mainly along it. Alternatively, a single mirror tiltable about two axes, such as a gimbal-mounted mirror or a micro-electro-mechanical mirror, may be used. A rotating polygon mirror providing the transverse deflection may also be combined with a tilting mirror providing the longitudinal deflection. A focusing element of adjustable focal length may keep the spot size substantially constant over the region. Fixed folding mirrors may be added to lengthen the optical path and thereby reduce the deflection angle needed to cover the region.
+
+Light reflected and/or scattered by the product is gathered by the optical means for directing returned light. In one embodiment, the returned light travels back along the path of the incident beam, strikes the same steering mirrors and is separated from the outgoing beam by a beam splitter or a pierced mirror. The field of view of the detection means then follows the spot automatically, and a small detector can be used while ambient light from the rest of the region is largely rejected. In another embodiment, one or more stationary collectors, such as concave mirrors, lenses or light guides, view the whole inspection region and convey the light to the detectors.
+
+The detection means may comprise photodiodes, avalanche photodiodes, photomultiplier tubes, a spectrometer, or a combination of these. Dichroic mirrors and band-pass filters may divide the returned light into several channels, each associated with a wavelength band. The detection means may measure direct reflection, diffuse scattering at a distance from the point of impact, fluorescence, or changes in polarization.
+
+The processing unit is connected to the source, the steering optics and the detection means. It associates each detected signal with the commanded position of the spot and with the position of the conveyance means, obtained for example from an encoder. It can thus compensate for the movement of the products and reconstruct a map of each product. Characterization may include determining material, color, ripeness, moisture, size or shape, or the presence of defects and foreign bodies, by comparing measured values with thresholds or reference spectra or by applying a trained classification model. The result may be used to control a downstream ejector, such as a bank of compressed-air nozzles.
+
+Referring to FIG. 3, the spot need not cover the region uniformly. In one mode of operation, a position sensor, such as a low-cost camera upstream of the inspection region, supplies the outlines of arriving products. The processing unit computes where each product will be and drives the mirrors so that the spot traces a path only over those outlines. In another mode, the spot first performs a coarse scan of the whole region and then returns, at a finer pitch, to places where the signal departs from that expected of an acceptable product.
+
+The method of the invention may be carried out with the device described above, the products being characterized and, where appropriate, sorted.
+
+EXAMPLE
+
+In one example, shelled nuts are carried on a matte black belt moving at 1.5 m/s. Two laser diodes emitting at different red and near-infrared wavelengths are combined coaxially and steered by a pair of galvanometer mirrors located about 1 m above the belt. The returned light is collected back through the mirrors and separated onto two photodiodes. An upstream camera locates the nuts, and the spot is directed along several closely spaced passes over each nut only. The processing unit computes, for every sampled point, the ratio of the two signals and classifies the point as kernel or shell. A product in which the proportion of shell points exceeds a set limit is removed by an air jet. Since the empty belt is not scanned, more of the measurement time is available for the products themselves.
+
+The embodiments and the example above are illustrative. Features described in connection with one embodiment may be combined with those of another, and modifications apparent to a person skilled in the art may be made without departing from the scope defined by the claims.
+
+CLAIMS
+
+1. A product inspection and characterization device, comprising product conveyance means, a two-dimensional inspection region through which products are moved by the conveyance means, a radiation source generating a spot light beam to at least partially illuminate the surface of a product, optical means for directing the light beam, provided with at least one mirror to aim the spot light beam in the inspection region, optical means for directing reflected and/or scattered light to detection means, the detection means for analyzing the light scattered and/or reflected by the product, and a processing unit for characterizing the product, characterized in that the radiation source emits a spot light beam that is pointed at the product by optical means which allow directing the light beam to the two-dimensional inspection region.
+
+2. The device according to claim 1, wherein the optical means for directing the light beam comprise two movable mirrors having non-parallel rotation axes.
+
+3. The device according to claim 1, wherein the at least one mirror is tiltable about two axes.
+
+4. The device according to any one of claims 1 to 3, wherein the radiation source comprises at least one laser.
+
+5. The device according to any one of claims 1 to 4, wherein the radiation source comprises a plurality of emitters of different wavelengths whose beams are combined into a coaxial spot light beam.
+
+6. The device according to any one of claims 1 to 5, wherein the reflected and/or scattered light is directed to the detection means by way of the at least one mirror that aims the spot light beam.
+
+7. The device according to claim 6, further comprising a beam splitter or a pierced mirror separating the returned light from the emitted beam.
+
+8. The device according to any one of claims 1 to 7, wherein the detection means comprise a plurality of detection channels each associated with a distinct wavelength band.
+
+9. The device according to any one of claims 1 to 8, further comprising a position sensor for determining positions of the products, the processing unit being configured to control the at least one mirror so as to point the spot light beam at the determined positions.
+
+10. The device according to any one of claims 1 to 9, further comprising a focusing element of adjustable focal length in the path of the spot light beam.
+
+11. The device according to any one of claims 1 to 10, further comprising an ejector controlled by the processing unit to separate products according to their characterization.
+
+12. A method for product inspection and characterization, comprising moving products through a two-dimensional inspection region by conveyance means, generating a spot light beam with a radiation source, pointing the spot light beam at a product by optical means provided with at least one mirror which direct the beam to the two-dimensional inspection region, directing light reflected and/or scattered by the product to detection means, analyzing the light with the detection means, and characterizing the product with a processing unit.
+
+13. The method according to claim 12, wherein positions of the products are determined before they are illuminated and the spot light beam is pointed selectively at those positions.
+
+14. The method according to claim 12 or 13, wherein a first scan is performed at a first pitch and a region identified from the first scan is scanned again at a finer pitch.
+
+15. The method according to any one of claims 12 to 14, further comprising sorting the products according to their characterization.

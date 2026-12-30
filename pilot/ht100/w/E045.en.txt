@@ -1,0 +1,127 @@
+DIAPER FOR LOW-WEIGHT INFANTS
+
+TECHNICAL FIELD
+
+The present disclosure relates to a diaper for a low-weight infant, and more particularly to a diaper that is fastened on the wearer by belt members and that guides a caregiver in locking those belt members at a suitable position.
+
+BACKGROUND ART
+
+Infants born prematurely or with a low birth weight, for example infants weighing less than 2500 g, and in particular very low birth weight infants weighing less than 1500 g or extremely low birth weight infants weighing less than 1000 g, are usually cared for in an incubator in a neonatal intensive care unit. Such infants have thin and fragile skin, soft bones, and weak muscle tone. They often have lines and sensors attached to the abdomen, the umbilicus, or the limbs. A diaper worn by such an infant therefore has to absorb and retain excreta while applying as little pressure and friction to the body as possible.
+
+A diaper for an infant of ordinary size is commonly of an open type having fastening tapes that extend from a back waist portion and are locked to an outer surface of a front waist portion. When such a construction is merely reduced in size and applied to a low-weight infant, a caregiver must judge by eye where the fastening elements should be locked. The waist circumference of a low-weight infant is very small, so that a deviation of only several millimeters in the lock position can change the tightness of the diaper considerably. Excessive tightening can press on the abdomen, interfere with abdominal breathing, disturb blood circulation, or leave marks on the skin. Insufficient tightening can open a gap at the waist or around the legs, through which urine or loose stool leaks and soils the bedding of the incubator.
+
+Diaper changes for low-weight infants are frequently carried out through the access ports of an incubator, with limited visibility and limited room for the hands, and the change is desirably completed quickly in order to limit stress on the infant and loss of body heat. Moreover, several caregivers attend to the same infant over the course of a day, and the tightness applied to the diaper tends to vary from one caregiver to another. There is therefore a demand for a diaper for a low-weight infant that allows a caregiver to recognize an appropriate lock position readily and to reproduce it reliably.
+
+SUMMARY OF INVENTION
+
+Technical Problem
+
+An object of the present disclosure is to provide a low-weight infant diaper in which a position at which a belt member is to be locked can be recognized from the outside of the diaper, so that the diaper can be fitted with appropriate and reproducible tightness.
+
+Solution to Problem
+
+A low-weight infant diaper according to one aspect includes an absorbent body and an exterior sheet arranged on a non-skin side with respect to the absorbent body. The diaper further includes a pair of belt members, each of which includes a locking member on one side in a longitudinal direction of the belt member and a locking member on the other side in the longitudinal direction. The pair of belt members are capable of being locked to a non-skin-side surface of the exterior sheet with use of the locking members. The diaper further includes a marker that indicates a lock position for one or more of the belt members on the non-skin-side surface of the exterior sheet, the marker being visible from a non-skin-side surface side of the exterior sheet.
+
+Advantageous Effects of Invention
+
+According to the above aspect, a caregiver can confirm the lock position by looking at the outer surface of the diaper. Positioning the locking members with reference to the marker reduces over-tightening and loosening, reduces variation between caregivers, and shortens the time required for a diaper change. Because the belt members have locking members at both longitudinal ends, each end can be adjusted independently while the other remains locked.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is a plan view of a low-weight infant diaper according to an embodiment, in an unfolded state, as seen from the non-skin side.
+
+FIG. 2 is a schematic cross-sectional view of the diaper taken along a line A-A in FIG. 1.
+
+FIG. 3 is a plan view of a belt member as seen from the side on which locking members are provided.
+
+FIG. 4 is a perspective view showing the diaper in a worn state.
+
+FIG. 5 is a partial plan view showing a modification of a marker.
+
+DESCRIPTION OF EMBODIMENTS
+
+Embodiments are described below with reference to the drawings. In the following description, a longitudinal direction of the diaper is a direction extending from a front side to a back side of a wearer through the crotch, and a width direction is a direction orthogonal to the longitudinal direction in the unfolded state. A skin side is the side facing the body of the wearer in the worn state, and a non-skin side is the opposite side. The drawings are schematic, and dimensional ratios in the drawings do not necessarily agree with actual ratios.
+
+Overall Construction
+
+As shown in FIG. 1 and FIG. 2, a low-weight infant diaper 1 includes an absorbent body 2, a top sheet 3, a back sheet 4, an exterior sheet 5, a pair of belt members 20, and a marker 30. The diaper 1 has a front waist region to be applied to the abdomen, a back waist region to be applied to the back and buttocks, and a crotch region located between them.
+
+The absorbent body 2 absorbs and retains liquid such as urine. It may be formed of a mixture of pulp fibers and particles of a superabsorbent polymer, optionally wrapped in a liquid-permeable core wrap sheet such as tissue paper. A central portion of the absorbent body 2 in the longitudinal direction may be narrower than its end portions so that the legs of the infant are not forced apart. The absorbent body 2 may have one or more compressed grooves that promote diffusion of liquid and allow the absorbent body to bend along the body.
+
+The top sheet 3 is a liquid-permeable sheet arranged on the skin side of the absorbent body 2, for example a soft air-through nonwoven fabric. The back sheet 4 is a liquid-impermeable sheet arranged on the non-skin side of the absorbent body 2, for example a moisture-permeable polyethylene film. Leak-preventing gathers having elastic members may be provided along both side portions of the top sheet 3. The stretching stress of these elastic members is preferably set lower than that used in diapers for infants of ordinary size.
+
+The exterior sheet 5 is arranged on the non-skin side with respect to the absorbent body 2, and in this embodiment on the non-skin side of the back sheet 4. The exterior sheet 5 forms the outer surface of the diaper 1. It is preferably a nonwoven fabric, such as a spunbond or air-through nonwoven fabric, having fibers or loops with which a hook-type locking member can engage over substantially the whole of the region where locking is expected. Because no separate target tape needs to be attached in that case, the outer surface remains soft and flexible, and the range of positions available for locking is wide.
+
+Belt Members
+
+As shown in FIG. 1 and FIG. 3, the pair of belt members 20 are separate strip-shaped members, each having a longitudinal direction. Each belt member 20 includes a belt base 21, a locking member 22 on one side in the longitudinal direction, and another locking member 22 on the other side in the longitudinal direction. The belt base 21 is formed of, for example, a soft nonwoven fabric or a laminate of nonwoven fabrics. The belt base 21 may have stretchability in its longitudinal direction, at least in a portion between the two locking members 22, so that it follows the movement of the abdomen during breathing. The locking member 22 may be a male member of a mechanical fastener having a large number of small hooks, or may be a pressure-sensitive adhesive portion. A hook member with low-profile, mushroom-shaped engaging elements is suitable because it is unlikely to irritate the skin if it touches the infant.
+
+The belt members 20 are used to connect the front waist region and the back waist region. In one manner of use, one belt member 20 is arranged at each lateral side of the diaper 1. The locking member 22 on the one side of the belt member 20 is locked to the non-skin-side surface of the exterior sheet 5 in the back waist region, the belt member 20 is passed along the side of the trunk, and the locking member 22 on the other side is locked to the non-skin-side surface in the front waist region. Because the belt members 20 are separate from the main body, they can be locked at various angles. For example, a belt member 20 can be inclined so that an umbilical catheter or a sensor is avoided, or can be placed low on the abdomen. A belt member 20 that has become soiled can be replaced by itself.
+
+In another manner of use, one end of each belt member 20 may be joined in advance to a side portion of the back waist region, provided that each longitudinal side of the belt member 20 still has a locking member 22. In that case the locking member on the joined side is used, for example, to hold the used diaper in a rolled state for disposal.
+
+Marker
+
+The marker 30 indicates a lock position for one or more of the belt members 20 on the non-skin-side surface of the exterior sheet 5. The marker 30 is visible from the non-skin-side surface side of the exterior sheet 5. The marker 30 may be printed directly on the outer surface of the exterior sheet 5. Alternatively, it may be printed on the back sheet 4, or on a surface of the exterior sheet 5 facing the back sheet 4, and be seen through the exterior sheet 5. In the latter cases the ink does not come into contact with the infant, the incubator, or the hands of the caregiver, and is unlikely to be rubbed off. The marker 30 may also be formed by embossing, by a colored adhesive, or by a separate colored sheet.
+
+In the embodiment of FIG. 1, the marker 30 is provided in the front waist region and includes a pair of reference portions 31 arranged symmetrically with respect to a center line of the diaper 1 in the width direction. Each reference portion 31 is a figure, such as a rectangular frame having a size corresponding to that of the locking member 22, within which the locking member 22 is to be placed. Since the two frames are symmetric, the caregiver can lock the two belt members 20 evenly and prevent the diaper from being skewed to one side.
+
+The marker 30 may include a plurality of graduations 32 arranged side by side in the width direction. The graduations 32 may be distinguished by numerals, letters, colors, or shapes. A caregiver selects the graduation that suits the waist circumference of the infant, records it, for example on a care chart, and another caregiver can then reproduce the same tightness at the next change. A pitch between adjacent graduations 32 may be from 3 mm to 10 mm. A pitch below 3 mm makes adjacent graduations difficult to distinguish in an incubator, whereas a pitch above 10 mm makes the adjustment too coarse for the waist of a low-weight infant.
+
+The marker 30 may also be provided in the back waist region, indicating where the locking member 22 on the one side is to be locked. In that case the belt members 20 can be attached in advance to the back waist region at the marked positions before the diaper 1 is placed under the infant.
+
+The marker 30 is preferably formed in a color having a clear contrast with the color of the exterior sheet 5, so that it can be recognized under subdued lighting. Very intense colors are not necessary, and soft colors such as blue or green of medium density may be used.
+
+Modifications
+
+As shown in FIG. 5, the marker 30 may be a band-shaped figure extending in the width direction and divided into a recommended zone 33 and caution zones 34. The recommended zone 33 indicates a range in which the lock position gives an appropriate tightness for an infant of the intended body weight, and the caution zones 34 indicate ranges in which the diaper would be too tight or too loose. The marker 30 may further include a height reference line 35 extending in the width direction, which indicates where the upper edge of the belt member 20 should lie, so that the belt member is kept away from the ribs and the umbilicus.
+
+A picture or pattern may serve as the marker 30. For example, animal figures may be arranged at the respective lock positions. Indicia on the belt member 20, such as a figure that completes a corresponding figure of the marker 30 when the belt member 20 is correctly placed, may also be provided.
+
+Each belt member 20 may have a tab at a longitudinal end where the locking member 22 is absent, so that the caregiver can pinch and peel the end without pulling on the diaper body. The tab may be colored in correspondence with the reference portion 31 to which it is to be locked, for example one color for the left side and another for the right side.
+
+Wearing Procedure
+
+The diaper 1 is spread under the buttocks of the infant so that the back waist region lies against the back. The locking members 22 on the one side of the respective belt members 20 are locked to the back waist region. The front waist region is then brought over the crotch to the abdomen. Each belt member 20 is drawn lightly toward the front, and its other locking member 22 is placed on the reference portion 31 or on the selected graduation 32 of the marker 30. As shown in FIG. 4, the marker 30 faces outward and can be seen by the caregiver from above throughout this operation. After locking, the caregiver may check that a gap of about one finger remains between the diaper and the abdomen, and may shift the lock position by one graduation if necessary.
+
+Sizes
+
+The diaper 1 may be prepared in several sizes, for example for body weights of less than 750 g, 750 g to less than 1500 g, and 1500 g to less than 2500 g. The position and spacing of the marker 30 are set for each size according to the typical waist circumference of infants in the corresponding range. An overall length of the diaper 1 in the unfolded state may be, for example, from 150 mm to 300 mm, and a length of each belt member 20 may be, for example, from 50 mm to 120 mm. These values are examples and are not limiting.
+
+EXAMPLES
+
+A diaper of Example 1 was assumed to have a pair of separate belt members with hook-type locking members at both ends, an exterior sheet of spunbond nonwoven fabric, and a marker having graduations at a pitch of 5 mm in the front waist region. A diaper of Comparative Example 1 had the same construction without the marker. In an evaluation procedure suitable for confirming the effect, a plurality of caregivers each fit both diapers repeatedly on an infant model having a waist circumference corresponding to a body weight of about 1000 g, and the lock position and the time required are recorded. With the diaper of Example 1, the caregivers are expected to lock the belt members within a narrower range of positions and with less left-right difference than with the diaper of Comparative Example 1, because each caregiver has a common visual reference.
+
+The embodiments and modifications described above may be combined with one another. The present disclosure is not limited to these embodiments, and various changes may be made without departing from the scope of the claims.
+
+CLAIMS
+
+1. A low-weight infant diaper comprising: an absorbent body; an exterior sheet arranged on a non-skin side with respect to the absorbent body; a pair of belt members, the pair of belt members each including: a locking member on a one side in a longitudinal direction of the belt member and a locking member on an other side in the longitudinal direction of the belt member, the pair of belt members being capable of being locked to a non-skin-side surface of the exterior sheet with use of the locking members; and a marker that indicates a lock position for one or more of the belt members on the non-skin-side surface of the exterior sheet, the marker being visible from a non-skin-side surface side of the exterior sheet.
+
+2. The low-weight infant diaper according to claim 1, wherein the marker is provided in at least a front waist region of the diaper.
+
+3. The low-weight infant diaper according to claim 1 or 2, wherein the marker includes a pair of reference portions arranged symmetrically with respect to a center line of the diaper in a width direction.
+
+4. The low-weight infant diaper according to claim 3, wherein each of the reference portions is a frame-shaped figure corresponding in size to the locking member.
+
+5. The low-weight infant diaper according to any one of claims 1 to 4, wherein the marker includes a plurality of graduations arranged in a width direction of the diaper.
+
+6. The low-weight infant diaper according to claim 5, wherein the graduations are distinguished from one another by at least one of a numeral, a letter, a color, and a shape.
+
+7. The low-weight infant diaper according to claim 5 or 6, wherein a pitch between adjacent graduations is from 3 mm to 10 mm.
+
+8. The low-weight infant diaper according to any one of claims 1 to 7, wherein the marker includes a recommended zone indicating a range of lock positions suited to an intended body weight.
+
+9. The low-weight infant diaper according to any one of claims 1 to 8, wherein the marker includes a line indicating a position of an edge of the belt member in a longitudinal direction of the diaper.
+
+10. The low-weight infant diaper according to any one of claims 1 to 9, wherein the marker is arranged between the exterior sheet and the absorbent body and is visible through the exterior sheet.
+
+11. The low-weight infant diaper according to any one of claims 1 to 10, wherein each locking member is a hook member of a mechanical fastener, and the non-skin-side surface of the exterior sheet is formed of a nonwoven fabric with which the hook member is engageable.
+
+12. The low-weight infant diaper according to any one of claims 1 to 11, wherein the pair of belt members are members separate from the exterior sheet.
+
+13. The low-weight infant diaper according to any one of claims 1 to 12, wherein each of the belt members is stretchable in the longitudinal direction of the belt member between the locking members.
+
+14. The low-weight infant diaper according to any one of claims 1 to 13, wherein the marker is provided in each of a front waist region and a back waist region of the diaper.
+
+15. The low-weight infant diaper according to any one of claims 1 to 14, wherein each of the belt members includes an indicium corresponding to the marker.

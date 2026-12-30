@@ -1,0 +1,124 @@
+METHOD FOR MANUFACTURING FLOW PATH DEVICE
+
+TECHNICAL FIELD
+
+The present invention relates to a method for manufacturing a flow path device that is internally provided with a flow path through which a liquid is allowed to flow, and more particularly to a method in which two or more members are compression bonded to each other while the hydrophilicity of the surface of the flow path is maintained over a long period of time.
+
+BACKGROUND ART
+
+Flow path devices, often referred to as microfluidic devices, are widely used in biochemical analysis, clinical diagnosis and chemical synthesis. Such a device typically has, inside a plate-like body, a fine groove that serves as a flow path, together with ports through which a sample or a reagent is introduced and discharged. Because the quantity of liquid handled is very small, the surface properties of the flow path have a pronounced influence on the behavior of the liquid. When the wall of the flow path is hydrophobic, an aqueous liquid is difficult to introduce by capillary action, air bubbles tend to remain in the channel, and proteins or other biological components are liable to adsorb onto the wall.
+
+Flow path devices are commonly produced by preparing a substrate in which a groove has been formed and a cover member that closes the groove, and joining the two. Resin materials such as cycloolefin polymers, polymethyl methacrylate, polycarbonate and polystyrene, and elastomers such as polydimethylsiloxane, are frequently used because they are inexpensive and can be molded with high accuracy. Many of these materials are inherently hydrophobic, and a hydrophilizing treatment is therefore carried out on the surface that will form the flow path.
+
+One known treatment is to irradiate the surface with plasma or ultraviolet rays so as to introduce polar groups. The hydrophilicity obtained in this way, however, tends to decline with the passage of time, because the polar groups reorient toward the interior of the material and low molecular weight components migrate to the surface. Another known treatment is to apply a liquid containing a hydrophilizing agent to form a hydrophilic coating film. A coating film can keep the surface hydrophilic for a long time, but when the film is present on the portion to be joined, it may prevent sufficient adhesion between the members. Adhesives can be used to secure the joint, but an adhesive may protrude into the fine flow path, narrow it, or elute into the liquid. Heat bonding at a temperature close to the glass transition point can deform the groove and can also damage the coating film.
+
+SUMMARY OF THE INVENTION
+
+Problems to be Solved by the Invention
+
+An object of the present invention is to provide a method for manufacturing a flow path device internally provided with a flow path for allowing a liquid to flow by compression bonding two or more members to each other, in which the hydrophilic property of the surface of the flow path can be maintained for a long period of time while the members are firmly joined.
+
+Means for Solving the Problems
+
+The inventors found that the above object can be achieved by forming a hydrophilic coating film over the surface of a member on the side to be joined, subsequently irradiating only the joining surface of that film with ultraviolet rays or plasma derived from an oxygen-containing gas, irradiating the joining surface of the mating member in a similar manner, and compression bonding the members.
+
+Accordingly, a method for manufacturing a flow path device according to the present invention includes a coating film formation step of preparing two or more members as members constituting the flow path device and forming, in at least one of the members, a hydrophilic coating film using a treatment liquid including a hydrophilizing agent, the film covering a surface of the member at a side to be joined to another member. The method further includes an irradiation step of selectively irradiating only a joining surface of the hydrophilic coating film with ultraviolet rays or plasma derived from an oxygen-containing gas in the member having the film, and irradiating at least the joining surface with ultraviolet rays or such plasma in the member having no hydrophilic coating film. The method further includes a compression bonding step of applying an external force to the members disposed in predetermined positions such that the treated joining surfaces face each other.
+
+Effects of the Invention
+
+According to the present invention, the portion of the hydrophilic coating film facing the flow path is not exposed to the ultraviolet rays or plasma, so that the hydrophilizing agent there is not decomposed or altered and the initial hydrophilicity is preserved. At the joining surface, on the other hand, the irradiation activates the surface, whereby the members can be joined by the application of external force without using an adhesive. A flow path device that exhibits stable liquid-conveying performance even after long storage can therefore be obtained.
+
+BRIEF DESCRIPTION OF DRAWINGS
+
+FIG. 1 is an exploded perspective view showing an example of a flow path device obtained by the manufacturing method of an embodiment.
+
+FIG. 2 is a set of schematic cross-sectional views illustrating the coating film formation step.
+
+FIG. 3 is a schematic cross-sectional view illustrating the irradiation step for the member having the hydrophilic coating film.
+
+FIG. 4 is a schematic cross-sectional view illustrating the irradiation step for the member having no hydrophilic coating film.
+
+FIG. 5 is a schematic cross-sectional view illustrating the compression bonding step.
+
+DESCRIPTION OF EMBODIMENTS
+
+Embodiments of the present invention are described below with reference to the drawings. The invention is not limited to these embodiments, and various modifications may be made without departing from its gist.
+
+Flow Path Device
+
+As shown in FIG. 1, a flow path device 1 of the present embodiment includes a first member 10 and a second member 20. The first member 10 is a substrate in one principal surface of which a groove 11 is formed. The second member 20 is a flat cover that closes the opening of the groove 11. When the two are joined, the space surrounded by the groove 11 and the second member 20 constitutes a flow path 2. An inlet 21 and an outlet 22 communicating with both ends of the flow path are provided as through holes in the second member 20.
+
+The width of the flow path is, for example, from 10 micrometers to 2 millimeters, and the depth is, for example, from 5 micrometers to 1 millimeter. The cross section of the groove may be rectangular, trapezoidal or semicircular. The flow path may be straight, meandering or branched, and may include a chamber for reaction or detection.
+
+The members may be made of resins such as cycloolefin polymers, acrylic resins and polycarbonate, of silicone elastomers, or of inorganic materials such as glass. Where optical detection is performed, at least one member is preferably transparent at the measurement wavelength.
+
+Coating Film Formation Step
+
+In the coating film formation step, a hydrophilic coating film 30 is formed on at least one of the members, using a treatment liquid including a hydrophilizing agent. The film covers the surface of the member on the side to be joined to another member. In the example of FIG. 2, the film is formed on the whole of the surface of the first member 10 in which the groove 11 is formed, so that the bottom surface and side surfaces of the groove and the top surface surrounding the groove are continuously covered. Because no masking is required, the step is simple, and no uncoated gap arises at the edge of the flow path.
+
+The hydrophilizing agent is not particularly limited as long as it can impart hydrophilicity to the surface of the member. Examples include nonionic surfactants such as polyoxyethylene alkyl ethers and polyoxyethylene sorbitan fatty acid esters; water-soluble or hydrophilic polymers such as polyvinyl alcohol, polyvinylpyrrolidone, polyethylene glycol, polymers of hydroxyethyl methacrylate, and copolymers containing units derived from 2-methacryloyloxyethyl phosphorylcholine; polymers having a betaine structure; and silane compounds having a hydrophilic group. Among these, a polymer having a hydrophilic unit and a hydrophobic unit is preferable, because the hydrophobic unit adheres to the resin surface while the hydrophilic unit is oriented toward the liquid, so that the film is resistant to being washed away. A phosphorylcholine-containing copolymer is particularly suitable for handling biological samples, as it also suppresses the adsorption of proteins.
+
+The solvent of the treatment liquid may be water, an alcohol such as ethanol or 2-propanol, or a mixture thereof. A solvent that neither dissolves nor swells the member is preferably selected. The concentration of the hydrophilizing agent is, for example, from 0.01 to 10 percent by mass, and preferably from 0.05 to 2 percent by mass. When the concentration is too low, the surface may not be covered uniformly. When it is too high, the film becomes thick and may narrow the flow path or peel off.
+
+The treatment liquid can be applied by immersion, spin coating, spray coating, bar coating, or filling and discharging. After application, the liquid is dried at a temperature lower than the temperature at which the member deforms, for example from room temperature to 80 degrees Celsius. The thickness of the dried film is, for example, from 5 nanometers to 1 micrometer. Before coating, the surface of the member may be cleaned, or subjected to a preliminary activation treatment to improve wetting by the treatment liquid.
+
+Irradiation Step
+
+In the irradiation step, only the joining surface of the hydrophilic coating film is selectively irradiated with ultraviolet rays or plasma derived from an oxygen-containing gas. The joining surface means the region that comes into contact with the other member in the compression bonding step. In the first member 10, this is the region of the top surface surrounding the groove 11. The portions of the film on the bottom and side surfaces of the groove are not irradiated.
+
+Selective irradiation can be performed, as shown in FIG. 3, by placing a mask 40 having a shielding portion 41 that corresponds to the flow path pattern over the member. When ultraviolet rays are used, a photomask in which a light-shielding pattern is formed on quartz glass may be employed. When plasma is used, a mask made of a metal or resin sheet is preferably brought into close contact with the surface so that active species do not enter the groove from a gap. Alternatively, a protective material may be filled into the groove and removed after irradiation, or the irradiation position may be controlled by scanning a narrow plasma jet or light beam.
+
+When ultraviolet rays are used, vacuum ultraviolet light having a wavelength of 200 nanometers or less, such as the 172 nanometer light of a xenon excimer lamp, or light from a low-pressure mercury lamp including wavelengths of 185 and 254 nanometers, is preferably used in an atmosphere containing oxygen. The integrated amount of light is, for example, from 0.1 to 20 joules per square centimeter.
+
+When plasma is used, it is generated from an oxygen-containing gas such as oxygen, air, or a mixture of oxygen with argon or nitrogen. The plasma may be generated under reduced pressure or at atmospheric pressure. The processing time is, for example, from 1 second to 300 seconds, adjusted according to the output and the material.
+
+The irradiation oxidizes the joining surface and generates polar groups such as hydroxyl groups and carboxyl groups. In the coated member, part of the coating film at the joining surface may be removed, exposing the underlying material, or the film may remain in an activated state. In either case, the joining surface becomes capable of bonding with the mating surface.
+
+In the member having no hydrophilic coating film, at least the joining surface is irradiated, as shown in FIG. 4. The whole surface may be irradiated without a mask, in which case the region facing the flow path is also made hydrophilic. When both members have coating films, each of them is irradiated selectively at its joining surface only.
+
+Compression Bonding Step
+
+In the compression bonding step, as shown in FIG. 5, the first member 10 and the second member 20 are positioned so that their treated joining surfaces face each other, and an external force is applied. The force may be applied with a flat press, a pair of rollers, or a pressure vessel. The pressure is, for example, from 0.05 to 10 megapascals, selected so that the groove is not crushed.
+
+The compression bonding may be performed at room temperature or with heating. When heating is used, the temperature is preferably at least 20 degrees Celsius lower than the glass transition temperature of the member, so that deformation of the flow path and degradation of the coating film are suppressed. The pressing time is, for example, from 10 seconds to 60 minutes. After pressing, the joined body may be left to stand or annealed to increase the bonding strength. The compression bonding is preferably performed soon after irradiation, for example within 30 minutes, because the activity of the surface gradually decreases.
+
+EXAMPLES
+
+Example
+
+A substrate of a cycloolefin polymer, 30 millimeters by 70 millimeters and 1.5 millimeters thick, having a groove 200 micrometers wide and 100 micrometers deep, was prepared as the first member. A film of the same resin having a thickness of 100 micrometers and provided with an inlet and an outlet was prepared as the second member. The first member was immersed in an ethanol solution containing 0.5 percent by mass of a phosphorylcholine-containing copolymer and then dried at 60 degrees Celsius for 30 minutes. The joining surface was irradiated with light from a xenon excimer lamp through a photomask shielding the groove. The whole of the joining side of the second member was irradiated under the same conditions. The two members were then superposed and pressed at 1 megapascal and 70 degrees Celsius for 5 minutes.
+
+Comparative Examples
+
+In Comparative Example 1, a device was produced in the same manner as in the Example except that the photomask was not used, so that the coating film inside the groove was also irradiated. In Comparative Example 2, no coating film was formed, and the whole surfaces of both members were irradiated and compression bonded. In Comparative Example 3, the coating film was formed but no irradiation was performed.
+
+Evaluation
+
+Each device was stored at 25 degrees Celsius and 50 percent relative humidity. Immediately after production and after 90 days, purified water was dropped into the inlet and it was observed whether the water advanced to the outlet by capillary action alone. Leakage was examined by feeding colored water at 100 kilopascals.
+
+In the Example, the water filled the flow path without bubbles both immediately after production and after 90 days, and no leakage was observed. In Comparative Example 1, filling was good immediately after production but became slower after 90 days, with bubbles remaining in part of the channel. In Comparative Example 2, the water flowed immediately after production but did not reach the outlet after 90 days. In Comparative Example 3, the members separated during the leakage test. These results show that selective irradiation of only the joining surface allows long-term hydrophilicity and reliable joining to be obtained together.
+
+CLAIMS
+
+1. A method for manufacturing a flow path device internally provided with a flow path for allowing a liquid to flow, the method comprising:
+a coating film formation step of preparing two or more members as members constituting the flow path device, and forming a hydrophilic coating film in at least one member of the members, using a treatment liquid including a hydrophilizing agent, the hydrophilic coating film covering a surface of the member at a side to be joined to another member;
+an irradiation step of selectively irradiating only a joining surface of the hydrophilic coating film with ultraviolet rays or plasma derived from an oxygen-containing gas in the member having the hydrophilic coating film, and irradiating at least the joining surface with ultraviolet rays or plasma derived from an oxygen-containing gas in the member having no hydrophilic coating film; and
+a compression bonding step of applying an external force to the two or more members disposed in predetermined positions such that the joining surfaces of the two or more members having been treated with the ultraviolet rays or the plasma face each other.
+
+2. The method according to claim 1, wherein at least one of the two or more members has a groove that forms the flow path, and the hydrophilic coating film is formed continuously on an inner surface of the groove and on the joining surface around the groove.
+
+3. The method according to claim 1 or 2, wherein in the irradiation step, the joining surface of the hydrophilic coating film is selectively irradiated through a mask that shields a portion of the hydrophilic coating film facing the flow path.
+
+4. The method according to any one of claims 1 to 3, wherein the hydrophilizing agent comprises a polymer having a hydrophilic unit and a hydrophobic unit.
+
+5. The method according to claim 4, wherein the polymer is a copolymer containing a unit derived from 2-methacryloyloxyethyl phosphorylcholine.
+
+6. The method according to any one of claims 1 to 5, wherein the two or more members are made of a resin material.
+
+7. The method according to claim 6, wherein the resin material comprises a cycloolefin polymer or a cycloolefin copolymer.
+
+8. The method according to claim 6 or 7, wherein the compression bonding step is performed at a temperature lower than a glass transition temperature of the resin material.
+
+9. The method according to any one of claims 1 to 8, wherein the ultraviolet rays include light having a wavelength of 200 nanometers or less.
+
+10. The method according to any one of claims 1 to 9, wherein the hydrophilic coating film is formed on each of the members to be joined to each other, and only the joining surface of each hydrophilic coating film is irradiated in the irradiation step.

@@ -1,0 +1,119 @@
+OIL-IN-WATER TYPE EMULSION COSMETIC
+
+TECHNICAL FIELD
+
+The present invention relates to an oil-in-water type emulsion cosmetic in which relatively large oil-based particles are dispersed in a water phase. More particularly, the invention relates to such a cosmetic in which oil-based particles containing a solid oil and a liquid oil remain well dispersed, or are readily returned to a well-dispersed state by light shaking, through control of the relationship between the specific gravity of the oil phase and that of the water phase.
+
+BACKGROUND ART
+
+Cosmetics in which visible oil-based particles are dispersed in a transparent or translucent aqueous base are attractive to consumers. The particles give a distinctive appearance and are crushed under the fingers on application, changing the texture from fresh and watery to rich and emollient. They can also carry oil-soluble ingredients, such as ultraviolet absorbers, vitamins, fragrances and colorants, apart from the water phase until use.
+
+It is difficult, however, to keep large oil-based particles uniformly dispersed. Because most cosmetic oils are lighter than water, the particles tend to rise and collect at the top of the container. According to Stokes' law, the velocity at which a dispersed particle rises or settles is proportional to the square of its diameter, proportional to the difference in density between the particle and the surrounding medium, and inversely proportional to the viscosity of the medium. A particle having a diameter exceeding 50 µm therefore moves far more quickly than the droplets of an ordinary fine emulsion, and particles of millimeter size may separate within minutes in a medium of low viscosity.
+
+The usual countermeasure is to raise the viscosity of the water phase, or to give it a yield value, by adding a water-soluble thickener such as a carboxyvinyl polymer, a crosslinked acrylate copolymer, xanthan gum or a cellulose derivative. Although such thickeners can suspend the particles, they restrict the freedom of formulation. A thickened base may feel heavy or sticky, may leave a film or flaking residue on the skin, and may make it impossible to obtain a light lotion-like product. The viscosity imparted by an anionic polymer such as a neutralized carboxyvinyl polymer is also sensitive to salts and to changes in pH, so that the addition of electrolytes, organic acid salts or certain active ingredients can destroy the suspending ability. In addition, once particles in a structured base have become unevenly distributed, or once particles have adhered to one another, shaking the container does not readily restore the original state.
+
+Incorporating a high-specific-gravity oil or powder into the oil phase without regard to the specific gravity of the water phase may instead cause the particles to settle into a sediment that is difficult to redisperse.
+
+Accordingly, there remains a need for an oil-in-water type emulsion cosmetic in which large oil-based particles can be kept in a good dispersion state, or can be placed in a good dispersion state by a simple operation, without depending on a water-soluble thickener.
+
+SUMMARY OF THE INVENTION
+
+An object of the present invention is to provide an oil-in-water type emulsion cosmetic that is able to stably maintain a good dispersion state of large oil-based particles exceeding 50 µm, or that can be put in a good dispersion state simply by being lightly shaken, without necessarily adding a water-soluble thickener, such as a carboxyvinyl polymer, to the water phase.
+
+The present inventors have found that the above object can be achieved by adjusting the difference between the specific gravity of the oil phase constituting the oil-based particles and the specific gravity of the water phase to within a specific narrow range that is centered slightly on the side of the oil phase being heavier than the water phase. The present invention has been completed on the basis of this finding.
+
+That is, the present invention provides an oil-in-water type emulsion cosmetic in which oil-based particles containing a solid oil and a liquid oil are dispersed in a water phase, wherein the oil-based particles have an average particle size of 50 µm to 10 mm, and the difference between the specific gravity of the oil phase constituting the oil-based particles and the specific gravity of the water phase [(specific gravity of oil phase) - (specific gravity of water phase)] is within a range from -0.010 to +0.100.
+
+According to the present invention, the driving force that causes the particles to rise or settle is kept small, so that the dispersion state is maintained even in a water phase of low viscosity. Even where the particles gradually gather in one part of the container during long storage, they do not form a firmly compacted layer and are uniformly redispersed by inverting or lightly shaking the container. Because a thickener is not essential, the texture of the water phase can be designed freely, from a watery lotion to a gel, and ingredients that would lower the viscosity of a polymer-thickened base can be used.
+
+DESCRIPTION OF EMBODIMENTS
+
+Embodiments of the present invention are described in detail below. In this specification, a numerical range expressed with "to" includes both end values.
+
+In the oil-in-water type emulsion cosmetic of the present invention, the water phase forms the continuous phase and the oil-based particles form the dispersed phase. Besides the oil-based particles having an average particle size of 50 µm to 10 mm, the water phase may contain fine emulsified droplets, vesicles, solubilized micelles or powders, so long as the effects of the invention are not impaired.
+
+Oil-based particles
+
+Each oil-based particle contains a solid oil and a liquid oil. The solid oil gives the particle shape retention, which suppresses coalescence and deformation during storage and shaking, while the liquid oil gives softness, so that the particle is easily broken and spread when applied to the skin.
+
+The average particle size of the oil-based particles is 50 µm to 10 mm, preferably 100 µm to 7 mm, more preferably 300 µm to 5 mm, and still more preferably 500 µm to 3 mm. If the average particle size is smaller than 50 µm, the particles are difficult to recognize individually and the characteristic change in feel during application is hardly obtained. If the average particle size exceeds 10 mm, the particles are difficult to dispense from a container and to break on the skin, and they tend to be deformed or fractured by impact.
+
+The average particle size may be measured by laser diffraction or by image analysis, a method suited to the size of the particles being chosen. For larger particles, the diameters of at least 50 particles may be measured on a photographed image and arithmetically averaged. The particles may have any shape, although a substantially spherical shape is preferred.
+
+The solid oil is an oil that is solid at 25°C and preferably has a melting point of 40°C to 110°C. Examples include paraffin wax, microcrystalline wax, ceresin, polyethylene wax, candelilla wax, carnauba wax, beeswax, behenyl alcohol, behenic acid, glyceryl tribehenate and hydrogenated vegetable oils. One solid oil may be used alone, or two or more may be combined.
+
+The content of the solid oil is preferably 3 to 50% by mass, more preferably 5 to 30% by mass, based on the total mass of the oil phase constituting the particles. Within this range, the particles retain their shape during distribution and use and still collapse smoothly on the skin.
+
+The liquid oil is an oil that is fluid at 25°C. Examples include liquid paraffin, squalane, cetyl ethylhexanoate, isononyl isononanoate, diisostearyl malate, caprylic/capric triglyceride, jojoba oil, dimethylpolysiloxane, methylphenylpolysiloxane, perfluoropolyethers and liquid oil-soluble ultraviolet absorbers such as ethylhexyl methoxycinnamate.
+
+The liquid oils are conveniently selected so as to adjust the specific gravity of the oil phase. Many hydrocarbon oils have a specific gravity of about 0.80 to 0.90, and many ester oils and plant oils about 0.85 to 0.96. Oils having a specific gravity of 1.00 or more, for example methylphenylpolysiloxanes having a high phenyl content, diphenylsiloxy phenyl trimethicone, certain aromatic esters and fluorine-containing oils, may be combined with the lighter oils in an appropriate ratio to bring the specific gravity of the oil phase close to or slightly above that of the water phase. The content of the liquid oil is preferably 40 to 97% by mass based on the total mass of the oil phase.
+
+The oil phase may further contain oil-soluble ingredients and powders such as titanium oxide, iron oxides, mica or barium sulfate. Where powders are contained, the specific gravity of the oil phase is determined on the whole composition of the particles, including the powders.
+
+Specific gravity difference
+
+In the present invention, the value obtained by subtracting the specific gravity of the water phase from the specific gravity of the oil phase constituting the oil-based particles is -0.010 to +0.100. The value is preferably -0.005 to +0.070, more preferably 0 to +0.050, and still more preferably +0.002 to +0.030.
+
+If the value is less than -0.010, the buoyancy acting on the large particles is excessive, and the particles rise quickly and crowd at the surface, where they may adhere to one another or to the container wall. If the value exceeds +0.100, the particles settle quickly and are compacted under their own weight at the bottom of the container, so that light shaking no longer disperses them. A value that is zero or slightly positive is advantageous because particles that settle slowly are easily lifted by the flow generated when the container is inverted, and because the particles do not remain exposed to air at the liquid surface.
+
+The specific gravity is the ratio of the density of a sample to the density of water, and both the oil phase and the water phase are measured at the same temperature, preferably 25°C. The specific gravity of the water phase can be measured with an oscillating density meter or a pycnometer. The specific gravity of the oil phase can be measured by preparing an oil composition having the same formulation as the particles, solidifying it without entraining air, and applying an immersion method or a gas pycnometer method. Where the water phase of a finished product cannot be separated cleanly, it may be recovered by filtering off the particles.
+
+Water phase
+
+The water phase contains water as its main solvent. It may contain polyhydric alcohols such as glycerin, diglycerin, 1,3-butylene glycol, propylene glycol, dipropylene glycol, pentylene glycol and polyethylene glycol; lower alcohols such as ethanol; water-soluble moisturizing agents such as sodium hyaluronate, trehalose and amino acids; inorganic or organic salts; pH adjusters; preservatives; water-soluble ultraviolet absorbers; and water-soluble colorants.
+
+These components are also used to adjust the specific gravity of the water phase. Ethanol lowers the specific gravity, whereas glycerin, sugars and salts raise it. The specific gravity of the water phase is preferably 0.950 to 1.150, more preferably 0.980 to 1.080.
+
+A water-soluble thickener is not necessary in the present invention. The water phase may be substantially free of a water-soluble thickener, meaning that the content of water-soluble polymers added for the purpose of thickening is less than 0.01% by mass of the water phase. A water-soluble thickener may nevertheless be added in a small amount to adjust the feel in use, for example in an amount of 0.5% by mass or less. The viscosity of the water phase at 25°C may be as low as 1 to 100 mPa·s, and a water phase of higher viscosity may also be used.
+
+The mass ratio of the oil-based particles to the water phase may be selected according to the intended appearance and feel. The content of the oil-based particles is preferably 0.1 to 50% by mass, more preferably 1 to 30% by mass, based on the total mass of the cosmetic.
+
+Surfactants, such as polyoxyethylene hydrogenated castor oil, polyglycerin fatty acid esters or hydrogenated lecithin, may be used to the extent needed to assist particle formation or to solubilize fragrance. An excessive amount of surfactant may soften the particle surfaces or emulsify the particles during storage, and therefore the content is preferably 2% by mass or less based on the whole cosmetic.
+
+Production method
+
+The cosmetic of the present invention can be produced by a known method. In one method, the components of the oil phase are heated to a temperature at or above the melting point of the solid oil and mixed until uniform, the water phase is heated to a comparable temperature, and the oil phase is added to the water phase under gentle stirring to form droplets. The mixture is then cooled while stirring, whereby the droplets solidify into particles. The particle size is controlled by the stirring speed, the shape of the stirring blade, the temperature, the viscosity of the oil phase and the cooling rate. In another method, the molten oil phase is discharged dropwise through a nozzle into a cooled water phase or into another cooling liquid, the diameter of the nozzle and the discharge rate determining the particle size. Particles prepared separately may be collected, optionally classified with a sieve, and then added to the water phase. Care is taken not to entrain air bubbles in the particles, since entrained air lowers the apparent specific gravity.
+
+The cosmetic may be used as a skin lotion, milky lotion, beauty essence, sunscreen, makeup base, cleansing product, body care product or hair care product.
+
+EXAMPLES
+
+The following examples illustrate formulations and evaluation procedures according to the invention. They are presented as prophetic examples, and the outcomes described are those expected from the principles set out above. All amounts are in percent by mass.
+
+Example A
+
+An oil phase is prepared from 12% of microcrystalline wax and candelilla wax in equal parts, 38% of cetyl ethylhexanoate and 50% of diphenylsiloxy phenyl trimethicone. The ratio of the two liquid oils is finely adjusted so that the measured specific gravity of the solidified oil phase at 25°C is about 1.015. A water phase is prepared from 8% of 1,3-butylene glycol, 3% of glycerin, 0.3% of phenoxyethanol and purified water as the balance, giving a specific gravity of about 1.012 and containing no thickener. The oil phase, melted at 90°C, is dropped through a nozzle into the cooled water phase to give particles having an average particle size of about 1 mm. The cosmetic contains 10% of the particles. The specific gravity difference is about +0.003.
+
+Example B
+
+The procedure of Example A is repeated except that the proportion of diphenylsiloxy phenyl trimethicone in the liquid oil is increased so that the specific gravity difference is about +0.040.
+
+Example C
+
+An oil phase containing 10% of ceresin, 5% of ethylhexyl methoxycinnamate, liquid oils and a small amount of an oil-soluble colorant is adjusted to a specific gravity of about 0.985. A water phase containing 10% of ethanol and 5% of dipropylene glycol is adjusted to a specific gravity of about 0.990. Particles having an average particle size of about 300 µm are formed by stirring emulsification followed by cooling. The specific gravity difference is about -0.005.
+
+Comparative Examples
+
+In one comparative cosmetic, the liquid oil of Example A is replaced with squalane, giving a specific gravity difference of about -0.15. In another, a heavy fluorine-containing oil is incorporated so that the specific gravity difference is about +0.20.
+
+Evaluation
+
+Each cosmetic is filled into a transparent cylindrical bottle and allowed to stand at 25°C. The distribution of the particles is observed visually after one day and after one month. The bottle is then gently inverted five times, and the uniformity of redispersion and the presence of aggregated or coalesced particles are examined. In Examples A and C, the particles are expected to remain widely distributed, or to move only slowly, and to become uniform on inversion. In Example B, the particles are expected to settle gradually into a loose layer that is readily redispersed by inversion. In the comparative cosmetic containing squalane, the particles are expected to rise rapidly and form a crowded layer at the surface, and in the comparative cosmetic containing the fluorine-containing oil, to form a compact sediment that resists redispersion.
+
+INDUSTRIAL APPLICABILITY
+
+The present invention provides an oil-in-water type emulsion cosmetic in which large oil-based particles are maintained in, or easily returned to, a good dispersion state without reliance on a water-soluble thickener. The cosmetic combines an attractive appearance with wide freedom in the design of its texture and ingredients, and is useful in skin care, sun care, makeup and hair care products.
+
+CLAIMS
+
+1. An oil-in-water emulsion cosmetic in which oil-based particles containing a solid oil and a liquid oil are dispersed in a water phase, the oil-in-water emulsion cosmetic being characterized in that the oil-based particles have an average particle size of 50 µm to 10 mm, and the difference between the specific gravity of the oil phase constituting the oil-based particles and the specific gravity of the water phase [(specific gravity of oil phase) - (specific gravity of water phase)] is within a range from -0.010 to +0.100.
+
+2. The oil-in-water emulsion cosmetic according to claim 1, wherein the difference in specific gravity is within a range from 0 to +0.050.
+
+3. The oil-in-water emulsion cosmetic according to claim 1 or 2, wherein the oil-based particles have an average particle size of 300 µm to 5 mm.
+
+4. The oil-in-water emulsion cosmetic according to any one of claims 1 to 3, wherein the content of the solid oil is 3 to 50% by mass based on the total mass of the oil phase constituting the oil-based particles.
+
+5. The oil-in-water emulsion cosmetic according to any one of claims 1 to 4, wherein the water phase is substantially free of a water-soluble thickener.
+
+6. The oil-in-water emulsion cosmetic according to any one of claims 1 to 5, wherein the content of the oil-based particles is 0.1 to 50% by mass based on the total mass of the cosmetic.

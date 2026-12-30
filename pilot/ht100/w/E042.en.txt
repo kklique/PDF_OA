@@ -1,0 +1,127 @@
+METHOD FOR PRODUCING SUPER ABSORBENT POLYMER SHEET AND SUPER ABSORBENT POLYMER SHEET PRODUCED THEREBY
+
+TECHNICAL FIELD
+
+The present disclosure relates to a preparation method for a super absorbent polymer sheet and to a super absorbent polymer sheet prepared by the method. More particularly, the disclosure relates to a method in which a foam stabilizer, an ionic polymeric binder and an inorganic filler are incorporated into a monomer composition before polymerization, so that a porous super absorbent polymer sheet can be obtained through a simplified process.
+
+BACKGROUND ART
+
+A super absorbent polymer (SAP) is a synthetic polymeric material capable of absorbing from several hundred to about a thousand times its own weight of water. Super absorbent polymers are used in hygiene products such as infant diapers, adult incontinence articles and sanitary napkins, and also in soil water-retention agents, water-blocking materials for civil engineering and cables, freshness-keeping materials for food distribution, and poultice materials.
+
+Super absorbent polymers are commonly produced by reverse-phase suspension polymerization or aqueous solution polymerization. In aqueous solution polymerization, a monomer solution is polymerized by heat or light to give a water-containing gel, which is then dried, pulverized, classified and, in many cases, surface cross-linked. The product is a particulate powder.
+
+When such a powder is used in an absorbent article, it is usually mixed with fluff pulp or placed between nonwoven fabrics and fixed with an adhesive. The particles may migrate or agglomerate during transport and wear, which leaves some regions of the article with too little absorbent and other regions with hard lumps. Swollen particles that press against one another can also close the voids through which liquid must travel, a phenomenon known as gel blocking.
+
+Forming the absorbent itself as a sheet has been proposed as a way to address these problems. Known approaches include bonding SAP particles onto a substrate with a hot-melt adhesive, forming composite webs of superabsorbent fibers and other fibers, and coating a monomer solution onto a fabric and polymerizing it in place. Bonding with adhesive reduces the surface area available for swelling. Fiber-based webs require a separate and costly fiber-spinning or web-forming operation. A dense polymerized film, in turn, absorbs slowly because liquid can enter it only by diffusion from the outer surfaces.
+
+Porosity may be introduced by adding a chemical blowing agent, by injecting gas, or by freeze drying. Bubbles generated in a low-viscosity monomer solution, however, tend to coalesce and escape before the polymer network has set, so that the pore structure is difficult to control. There is accordingly a need for a method that yields a porous and flexible absorbent sheet with a small number of steps.
+
+SUMMARY OF THE INVENTION
+
+Technical Problem
+
+An object of the present disclosure is to provide a preparation method for a super absorbent polymer sheet in which a porous structure is formed and retained during polymerization, without a complicated post-treatment.
+
+Technical Solution
+
+According to one aspect, there is provided a preparation method for a super absorbent polymer sheet, comprising: preparing a monomer composition comprising a water-soluble ethylene-based unsaturated monomer having at least partially neutralized acidic groups, a polymerization initiator, an internal cross-linking agent, a foam stabilizer, an ionic polymeric binder, and an inorganic filler; preparing a hydrogel polymer by thermal polymerization or photopolymerization of the monomer composition; drying the hydrogel polymer to form a super absorbent polymer; and forming the super absorbent polymer into a sheet form.
+
+According to another aspect, there is provided a super absorbent polymer sheet prepared by the above method.
+
+Advantageous Effects
+
+In the method of the present disclosure, the foam stabilizer helps bubbles in the monomer composition survive until the polymer network is fixed. The ionic polymeric binder raises the cohesion of the polymer matrix and assists in holding the inorganic filler, and the inorganic filler reinforces the pore walls and helps to keep liquid passages open. Because these components are present from the start, a porous sheet can be prepared without a separate particle-bonding or web-forming process.
+
+BRIEF DESCRIPTION OF THE DRAWINGS
+
+The accompanying drawing is a flow chart schematically illustrating a preparation method according to an embodiment of the present disclosure, in which a monomer composition is prepared, the composition is polymerized to a hydrogel polymer, the hydrogel polymer is dried, and the resulting super absorbent polymer is formed into a sheet.
+
+DETAILED DESCRIPTION OF THE EMBODIMENTS
+
+Monomer Composition
+
+The water-soluble ethylene-based unsaturated monomer may be any monomer conventionally used in the production of super absorbent polymers. Examples include anionic monomers such as acrylic acid, methacrylic acid, maleic anhydride, fumaric acid, crotonic acid, itaconic acid and 2-acrylamido-2-methylpropane sulfonic acid, and salts thereof; nonionic hydrophilic monomers such as (meth)acrylamide, N-substituted (meth)acrylamide and 2-hydroxyethyl (meth)acrylate; and amino group-containing unsaturated monomers and quaternized products thereof. Acrylic acid or an alkali metal salt thereof is preferred in view of reactivity and availability.
+
+The acidic groups of the monomer are at least partially neutralized with a basic substance such as sodium hydroxide, potassium hydroxide or ammonium hydroxide. The degree of neutralization may be about 40 to about 95 mol%, or about 50 to about 80 mol%. If the degree of neutralization is excessively high, the neutralized monomer may precipitate and polymerization may be hindered. If it is excessively low, the absorption capacity decreases and the polymer may feel like an elastic rubber that is hard to handle.
+
+The concentration of the monomer may be about 20 to about 60 wt% based on the monomer composition including the solvent. Water is preferably used as the solvent, optionally together with a small amount of a water-miscible organic solvent.
+
+The polymerization initiator is selected according to the polymerization method. A thermal initiator may be a persulfate such as sodium persulfate, potassium persulfate or ammonium persulfate, an azo compound such as 2,2-azobis(2-amidinopropane) dihydrochloride, hydrogen peroxide or ascorbic acid. A photopolymerization initiator may be an acylphosphine oxide, a benzoin ether, a dialkyl acetophenone, a hydroxyl alkylketone or an alpha-aminoketone. The initiator may be contained in an amount of about 0.001 to about 1 part by weight based on 100 parts by weight of the monomer. A thermal initiator may be used together with a photoinitiator, so that the heat of polymerization and subsequent heating complete the conversion in thick portions of the sheet.
+
+The internal cross-linking agent forms a three-dimensional network in the polymer. It may be, for example, N,N'-methylenebisacrylamide, ethylene glycol di(meth)acrylate, polyethylene glycol diacrylate, trimethylolpropane triacrylate, triallylamine, glycerin or ethylene carbonate. The amount may be about 0.01 to about 2 parts by weight based on 100 parts by weight of the monomer. Too little cross-linking agent gives a gel with insufficient strength, whereas too much lowers the absorption capacity.
+
+The foam stabilizer is adsorbed at the interface between gas and liquid and suppresses the coalescence and collapse of bubbles. Anionic surfactants such as sodium dodecyl sulfate or an alkyl ether sulfate, nonionic surfactants such as a polyoxyethylene sorbitan fatty acid ester, an alkyl polyglucoside or a sucrose fatty acid ester, and mixtures of these may be used. The foam stabilizer may be contained in an amount of about 0.001 to about 2 parts by weight, preferably about 0.01 to about 0.5 parts by weight, based on 100 parts by weight of the monomer. Below this range the foam may break before gelation, and above it the surface tension of liquid absorbed by the sheet may be lowered more than is desirable.
+
+The ionic polymeric binder is a polymer carrying ionic or ionizable groups. Anionic polymers such as sodium carboxymethyl cellulose, sodium alginate, sodium polyacrylate and polystyrene sulfonate, and cationic polymers such as chitosan salts, polyethyleneimine and poly(diallyldimethylammonium chloride), are examples. An anionic binder, in particular carboxymethyl cellulose or a salt thereof, is preferred because it is compatible with a partially neutralized acrylate solution and increases its viscosity, which slows drainage of the liquid films around the bubbles. After drying, the binder also contributes to the flexibility and cohesion of the sheet. The binder may be contained in an amount of about 0.1 to about 20 parts by weight, or about 1 to about 10 parts by weight, based on 100 parts by weight of the monomer. It may be dissolved in water beforehand and then mixed with the monomer solution to avoid undissolved lumps.
+
+The inorganic filler may be silica, clay, bentonite, kaolin, talc, zeolite, alumina, calcium carbonate, titanium oxide or a combination thereof. The filler may have an average particle diameter of about 10 nm to about 100 micrometers. It may be contained in an amount of about 0.1 to about 30 parts by weight, or about 1 to about 15 parts by weight, based on 100 parts by weight of the monomer. The filler reinforces the walls between pores and reduces the tendency of swollen portions to adhere to one another.
+
+The monomer composition may further comprise a blowing agent such as sodium bicarbonate, sodium carbonate, potassium bicarbonate or calcium carbonate, as well as a thickener, a plasticizer such as glycerin or polyethylene glycol, or an antioxidant. Bubbles may be produced by the blowing agent, by high-speed stirring, by bubbling an inert gas such as nitrogen or carbon dioxide, or by a combination of these. When a blowing agent is used, it is preferably added shortly before polymerization so that the generated gas is not lost.
+
+Preparation of the Hydrogel Polymer
+
+The monomer composition is thermally polymerized or photopolymerized to prepare a hydrogel polymer. The composition may be poured into a mold or spread on a moving belt to a predetermined thickness, for example about 0.5 to about 20 mm, before polymerization. Coating in this manner allows the shape of the gel to approximate that of the final sheet.
+
+Thermal polymerization may be carried out at about 40 to about 110 degrees Celsius. Photopolymerization may be carried out by irradiating ultraviolet light at an intensity of about 0.1 to about 50 mW/cm2 for about 10 seconds to about 10 minutes. Photopolymerization is advantageous in that the network sets quickly at a low temperature, which preserves the foam. An inert atmosphere may be used to reduce oxygen inhibition. The water content of the hydrogel polymer obtained may be about 30 to about 80 wt%.
+
+Drying
+
+The hydrogel polymer is dried to form a super absorbent polymer. Hot-air drying, infrared drying, microwave drying, vacuum drying or drying on a heated roll may be used. The drying temperature may be about 80 to about 200 degrees Celsius, and the drying time may be about 10 minutes to about 3 hours. A temperature that is too low prolongs drying, and a temperature that is too high may degrade the polymer or cause excessive cross-linking. The gel may be cut into pieces or perforated before drying to shorten the time. The dried polymer may have a water content of about 1 to about 15 wt%.
+
+Sheet Forming
+
+The super absorbent polymer is then formed into a sheet. When polymerization and drying are carried out on a layer of predetermined thickness, the dried body may be pressed with rolls or a plate press, sliced, and cut to size. A small amount of water or plasticizer may be applied before pressing to soften the body and prevent cracking. Alternatively, the dried polymer may be coarsely crushed and then consolidated by moistening and compression, the ionic polymeric binder serving to bond the pieces together.
+
+The thickness of the sheet may be about 0.1 to about 10 mm, or about 0.5 to about 5 mm. Compression lowers the thickness and increases the density, while the pores that remain provide paths along which liquid is drawn by capillary action and from which the sheet can re-expand upon wetting. The pressing pressure and gap are therefore selected so that the pores are not completely closed.
+
+Super Absorbent Polymer Sheet
+
+The sheet prepared as described has an open or partially open porous structure in which the inorganic filler and the ionic polymeric binder are distributed in a cross-linked polymer matrix. It may be used alone or laminated with one or more nonwoven fabrics, tissues or films. It may be used as an absorbent core of a diaper or sanitary article, as an absorbent pad for food packaging or medical use, or as a water-blocking tape. Surface cross-linking may optionally be carried out to improve absorption under pressure.
+
+EXAMPLES
+
+The following examples are illustrative procedures that show how the disclosure may be carried out. They are not intended to limit its scope.
+
+Illustrative Example of a Photopolymerized Sheet
+
+Acrylic acid in an amount of 100 g is mixed with an aqueous sodium hydroxide solution and water so that about 70 mol% of the acrylic acid is neutralized and the total monomer concentration is about 40 wt%, the mixture being cooled during neutralization. To this are added 0.3 g of polyethylene glycol diacrylate, 0.02 g of an acylphosphine oxide photoinitiator, 0.2 g of sodium persulfate, 0.1 g of sodium dodecyl sulfate, an aqueous solution containing 3 g of sodium carboxymethyl cellulose, and 5 g of silica. The mixture is stirred at high speed to entrain fine bubbles, and 0.5 g of sodium bicarbonate is added. The foamed composition is spread to a thickness of about 5 mm and irradiated with ultraviolet light for about 1 minute. The resulting hydrogel is dried in a hot-air oven at about 150 degrees Celsius for about 1 hour and then passed between pressing rolls to give a sheet.
+
+Illustrative Example of a Thermally Polymerized Sheet
+
+A monomer composition is prepared as in the preceding example, except that the photoinitiator is omitted, bentonite is used as the inorganic filler and sodium alginate is used as the ionic polymeric binder. The composition is foamed by introducing nitrogen gas during stirring, placed in a shallow mold, and thermally polymerized at about 80 degrees Celsius. The hydrogel is then dried and pressed in the manner described above.
+
+Evaluation
+
+The sheets may be evaluated by the following methods. Centrifuge retention capacity is measured with a specimen enclosed in a nonwoven bag, immersed in 0.9 wt% saline for 30 minutes and then centrifuged to remove free liquid. Absorption rate is measured as the time required for a vortex in stirred saline to disappear after the specimen is added, or as the time for a fixed volume of saline dropped onto the sheet to be taken up. Pore structure is observed by scanning electron microscopy, and flexibility is assessed by bending the sheet around a cylindrical rod and checking for cracks.
+
+For comparison, a sheet may be prepared without the foam stabilizer, the ionic polymeric binder or the inorganic filler. It is expected that omitting the foam stabilizer leads to coarser and less uniform pores and a slower uptake, that omitting the binder leads to a more brittle sheet, and that omitting the filler leads to pore walls that collapse more readily during drying and pressing.
+
+Although embodiments of the present disclosure have been described in detail, those skilled in the art will understand that various modifications and equivalents are possible without departing from the spirit and scope of the disclosure as defined by the appended claims.
+
+CLAIMS
+
+1. A preparation method for a super absorbent polymer sheet, comprising the steps of: preparing a monomer composition comprising a water-soluble ethylene-based unsaturated monomer having at least partially neutralized acidic groups, a polymerization initiator, an internal cross-linking agent, a foam stabilizer, an ionic polymeric binder, and an inorganic filler; preparing a hydrogel polymer by thermal polymerization or photopolymerization of the monomer composition; drying the hydrogel polymer to form a super absorbent polymer; and forming the super absorbent polymer into a sheet form.
+
+2. The preparation method of claim 1, wherein the water-soluble ethylene-based unsaturated monomer comprises acrylic acid or a salt thereof, and about 40 to about 95 mol% of the acidic groups are neutralized.
+
+3. The preparation method of claim 1, wherein the foam stabilizer comprises at least one selected from the group consisting of an anionic surfactant and a nonionic surfactant.
+
+4. The preparation method of claim 1, wherein the foam stabilizer is contained in an amount of about 0.001 to about 2 parts by weight based on 100 parts by weight of the monomer.
+
+5. The preparation method of claim 1, wherein the ionic polymeric binder comprises at least one selected from the group consisting of carboxymethyl cellulose or a salt thereof, sodium alginate, sodium polyacrylate, polystyrene sulfonate, a chitosan salt, polyethyleneimine and poly(diallyldimethylammonium chloride).
+
+6. The preparation method of claim 1, wherein the ionic polymeric binder is contained in an amount of about 0.1 to about 20 parts by weight based on 100 parts by weight of the monomer.
+
+7. The preparation method of claim 1, wherein the inorganic filler comprises at least one selected from the group consisting of silica, clay, bentonite, kaolin, talc, zeolite, alumina, calcium carbonate and titanium oxide.
+
+8. The preparation method of claim 1, wherein the inorganic filler is contained in an amount of about 0.1 to about 30 parts by weight based on 100 parts by weight of the monomer.
+
+9. The preparation method of claim 1, wherein the monomer composition further comprises a blowing agent.
+
+10. The preparation method of claim 1, wherein bubbles are introduced into the monomer composition by stirring or gas injection before the thermal polymerization or photopolymerization.
+
+11. The preparation method of claim 1, wherein the drying is performed at a temperature of about 80 to about 200 degrees Celsius.
+
+12. The preparation method of claim 1, wherein the forming into the sheet form comprises pressing the super absorbent polymer.
+
+13. A super absorbent polymer sheet prepared by the preparation method of any one of claims 1 to 12.

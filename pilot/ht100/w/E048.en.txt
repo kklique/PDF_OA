@@ -1,0 +1,136 @@
+BINDER COMPOSITION FOR SECONDARY BATTERY POSITIVE ELECTRODES, SLURRY COMPOSITION FOR SECONDARY BATTERY POSITIVE ELECTRODES AND METHOD FOR PRODUCING SAME, POSITIVE ELECTRODE FOR SECONDARY BATTERIES, AND SECONDARY BATTERY
+
+TECHNICAL FIELD
+
+The present disclosure relates to a binder composition for a secondary battery positive electrode, a slurry composition for a secondary battery positive electrode and a method of producing the same, a positive electrode for a secondary battery, and a secondary battery.
+
+BACKGROUND ART
+
+Secondary batteries such as lithium ion secondary batteries are small and light, have a high energy density, and can be repeatedly charged and discharged. They are therefore used in portable electronic devices, electric vehicles and stationary power storage systems. A secondary battery generally includes a positive electrode, a negative electrode, an electrolyte solution and, where necessary, a separator that isolates the two electrodes from each other.
+
+A positive electrode typically includes a current collector and a positive electrode mixed material layer formed on the current collector. The mixed material layer is usually formed by applying a slurry composition onto the current collector and drying it. The slurry composition is obtained by dispersing or dissolving a positive electrode active material, a conductive material and a binder composition containing a polymer in a dispersion medium such as an organic solvent. The polymer holds the particles of the active material and conductive material together and bonds the mixed material layer to the current collector.
+
+Polymers containing nitrile group-containing monomer units, including hydrogenated nitrile rubbers, have been used as such binders because they are flexible and have favorable resistance to electrolyte solutions. There is, however, a continuing demand for higher capacity and longer life. To increase capacity, the proportion of binder and conductive material in the mixed material layer is reduced and the electrode is pressed to a higher density. Under these conditions the conductive material, particularly a fibrous carbon material having a very large specific surface area, tends to aggregate in the slurry. Aggregation raises slurry viscosity, causes the viscosity to change during storage, and leads to an uneven conductive network in the dried electrode. In addition, a polymer that swells excessively in the electrolyte solution loses adhesive strength during repeated charging and discharging, while a polymer having many carbon-carbon double bonds can be degraded by oxidation at the positive electrode potential. Conventional binders have not fully satisfied dispersibility, slurry stability, adhesion and cycle characteristics at the same time.
+
+SUMMARY OF THE INVENTION
+
+Technical Problem
+
+An object of the present disclosure is to provide a binder composition capable of producing a slurry composition in which the conductive material and active material are well dispersed and which is stable over time. Another object is to provide a positive electrode having excellent peel strength and flexibility, and a secondary battery having excellent cycle characteristics and low internal resistance.
+
+Solution to Problem
+
+The inventors conducted studies and found that the above objects can be achieved with a polymer that combines particular monomer units, contains a comparatively large proportion of aromatic vinyl monomer units, and has an iodine value controlled within a particular range.
+
+Accordingly, the present disclosure provides a binder composition for a secondary battery positive electrode comprising a polymer, wherein the polymer includes a nitrile group-containing monomer unit, an aromatic vinyl monomer unit, a hydrophilic group-containing monomer unit, a conjugated diene monomer unit, and a linear alkylene structural unit having a carbon number of 4 or more, the aromatic vinyl monomer unit is included in the polymer in a proportion of not less than 30.0 mass% and not more than 60.0 mass%, and the polymer has an iodine value of not less than 60 mg/100 mg and not more than 150 mg/100 mg.
+
+The present disclosure also provides a slurry composition containing a positive electrode active material, a conductive material and the above binder composition, a method of producing the slurry composition, a positive electrode having a mixed material layer formed from the slurry composition, and a secondary battery including the positive electrode.
+
+Advantageous Effects
+
+The binder composition of the present disclosure gives a slurry composition having good dispersibility and viscosity stability. A positive electrode obtained from the slurry composition has a uniform conductive network and strong adhesion to the current collector, and a secondary battery including the positive electrode can maintain its capacity over many cycles.
+
+DETAILED DESCRIPTION
+
+Embodiments of the present disclosure are described in detail below. In the present disclosure, a polymer that "includes a monomer unit" means that the polymer obtained using a monomer contains a repeating unit derived from that monomer. The proportion of each unit can be measured by nuclear magnetic resonance (NMR) spectroscopy such as 1H-NMR or 13C-NMR.
+
+Binder composition
+
+The binder composition contains the polymer described below and may further contain a solvent and other components. The polymer functions as a binder and also as a dispersant for the conductive material.
+
+Nitrile group-containing monomer unit
+
+Examples of nitrile group-containing monomers include α,β-ethylenically unsaturated nitrile monomers such as acrylonitrile, methacrylonitrile and α-chloroacrylonitrile. Acrylonitrile is preferred. One type may be used alone, or two or more types may be used in combination. The nitrile group increases the polarity of the polymer and contributes to affinity with the dispersion medium and to adhesion. The proportion of nitrile group-containing monomer units is preferably not less than 10.0 mass%, more preferably not less than 15.0 mass%, and preferably not more than 40.0 mass%, more preferably not more than 30.0 mass%. Within this range, the polymer dissolves readily in polar solvents without swelling excessively in the electrolyte solution.
+
+Aromatic vinyl monomer unit
+
+Examples of aromatic vinyl monomers include styrene, α-methylstyrene, vinyltoluene, 4-tert-butylstyrene and vinylnaphthalene. Styrene is preferred. An aromatic vinyl monomer having a hydrophilic group, such as styrenesulfonic acid, is classified as a hydrophilic group-containing monomer. The proportion of aromatic vinyl monomer units is not less than 30.0 mass% and not more than 60.0 mass%, preferably not less than 35.0 mass% and not more than 55.0 mass%. The aromatic rings interact with the graphitic surfaces of carbon-based conductive materials and allow the polymer to adsorb onto them. When the proportion is less than 30.0 mass%, adsorption is insufficient and the conductive material is liable to aggregate. When the proportion exceeds 60.0 mass%, the polymer becomes rigid, the flexibility of the electrode decreases, and solubility in the dispersion medium may be impaired.
+
+Hydrophilic group-containing monomer unit
+
+Examples of hydrophilic groups include carboxylic acid groups, sulfonic acid groups, phosphoric acid groups and hydroxyl groups. Examples of carboxylic acid group-containing monomers include acrylic acid, methacrylic acid, itaconic acid, maleic acid, fumaric acid and monoesters such as monobutyl maleate. Examples of sulfonic acid group-containing monomers include vinylsulfonic acid, styrenesulfonic acid and 2-acrylamido-2-methylpropanesulfonic acid. Examples of hydroxyl group-containing monomers include 2-hydroxyethyl acrylate and 2-hydroxypropyl methacrylate. Methacrylic acid and itaconic acid are preferred. The hydrophilic groups interact with the surfaces of the active material and the current collector. The proportion of these units is preferably not less than 0.5 mass% and not more than 10.0 mass%, more preferably not less than 1.0 mass% and not more than 6.0 mass%. A proportion within this range improves peel strength while suppressing gelation of the slurry composition.
+
+Conjugated diene monomer unit and linear alkylene structural unit
+
+Examples of conjugated diene monomers include 1,3-butadiene, isoprene, 2,3-dimethyl-1,3-butadiene and 1,3-pentadiene, with 1,3-butadiene being preferred. The conjugated diene monomer unit imparts flexibility to the polymer. Its proportion is preferably not less than 10.0 mass% and not more than 40.0 mass%.
+
+The linear alkylene structural unit has a carbon number of 4 or more and may be represented by -CnH2n-, where n is an integer of 4 or more. It can be introduced by hydrogenating a polymer including conjugated diene monomer units, so that part of the units is converted to linear alkylene units. It can also be introduced by copolymerizing a 1-olefin monomer. Hydrogenation is preferred because the content of the unit can be adjusted easily. The linear alkylene structural unit improves oxidation resistance and suppresses swelling in the electrolyte solution. Its proportion is preferably not less than 5.0 mass% and not more than 35.0 mass%.
+
+The polymer may further include other units, for example units derived from (meth)acrylic acid esters such as n-butyl acrylate and 2-ethylhexyl acrylate, in a range that does not impair the effects of the present disclosure.
+
+Iodine value
+
+The iodine value of the polymer is not less than 60 mg/100 mg and not more than 150 mg/100 mg, preferably not less than 70 mg/100 mg and not more than 140 mg/100 mg, and more preferably not less than 80 mg/100 mg and not more than 130 mg/100 mg. The iodine value indicates the amount of carbon-carbon double bonds remaining in the polymer and can be measured in accordance with JIS K6235. When the iodine value is less than 60 mg/100 mg, the molecular chains are less able to conform to particle surfaces, and the dispersibility and adhesion of the slurry composition tend to decrease. When the iodine value exceeds 150 mg/100 mg, the polymer is susceptible to oxidative degradation in the battery, and cycle characteristics deteriorate. The iodine value can be adjusted through the charged amount of conjugated diene monomer and the conditions of hydrogenation.
+
+Production of the polymer
+
+The polymer can be produced by polymerizing a monomer composition and then hydrogenating the resulting polymer. Any of solution polymerization, suspension polymerization, bulk polymerization and emulsion polymerization may be used, and emulsion polymerization is preferred. Known emulsifiers such as sodium dodecylbenzenesulfonate, polymerization initiators such as potassium persulfate or redox initiators, and molecular weight modifiers such as tert-dodecyl mercaptan may be used. The hydrogenation may be performed by an oil-layer hydrogenation method or a water-layer hydrogenation method using a palladium or rhodium catalyst. Selective hydrogenation that leaves nitrile groups and aromatic rings unreacted is preferred. The weight-average molecular weight of the polymer, measured by gel permeation chromatography in terms of polystyrene, is preferably 20,000 to 300,000.
+
+Solvent and other components
+
+The solvent is preferably a polar organic solvent such as N-methyl-2-pyrrolidone (NMP), N,N-dimethylformamide or N,N-dimethylacetamide. When the polymer is obtained as an aqueous dispersion, the water can be replaced with the organic solvent by distillation under reduced pressure. The binder composition may also contain another polymer such as polyvinylidene fluoride, a leveling agent, a reinforcing material or an electrolyte solution additive.
+
+Slurry composition and production method
+
+The slurry composition contains a positive electrode active material, a conductive material and the binder composition. Examples of the active material include lithium cobalt oxide, lithium manganate, lithium nickel oxide, lithium nickel cobalt manganese composite oxides, lithium nickel cobalt aluminum composite oxides and lithium iron phosphate. Examples of the conductive material include carbon black such as acetylene black and Ketjen black, carbon nanotubes, carbon nanofibers and graphene. The conductive material preferably includes carbon nanotubes. The amount of the polymer is preferably 0.1 parts by mass to 5 parts by mass, and the amount of the conductive material preferably 0.1 parts by mass to 5 parts by mass, per 100 parts by mass of the active material.
+
+In a preferred production method, the conductive material and the binder composition are first mixed to obtain a conductive material paste, and the paste is then mixed with the positive electrode active material. Preparing the paste first allows the polymer to adsorb onto the conductive material before competing surfaces are present. The mixing may be performed with a disper, a planetary mixer, a bead mill or a high-pressure homogenizer. An additional solvent may be added to adjust the viscosity.
+
+Positive electrode
+
+The positive electrode is obtained by applying the slurry composition onto at least one surface of a current collector, such as aluminum foil, and drying it, for example at 60°C to 200°C. The dried layer may be pressed by roll pressing to increase its density. The density of the mixed material layer is preferably not less than 3.0 g/cm3. Because the polymer is flexible and well distributed, cracking and peeling during pressing and winding are suppressed.
+
+Secondary battery
+
+The secondary battery includes the positive electrode, a negative electrode, an electrolyte solution and a separator. The negative electrode may contain graphite, a silicon-based material or lithium metal as an active material. The electrolyte solution may be obtained by dissolving a supporting salt such as LiPF6 in a mixture of carbonates such as ethylene carbonate and ethyl methyl carbonate, and may contain additives such as vinylene carbonate. The separator may be a microporous polyolefin film. The battery may be of cylindrical, prismatic, coin or laminate type.
+
+EXAMPLES
+
+The following examples illustrate the disclosure without limiting it. Unless otherwise stated, "parts" and "%" are by mass.
+
+Example A
+
+A reactor was charged with 180 parts of deionized water, 2.5 parts of sodium dodecylbenzenesulfonate, 20 parts of acrylonitrile, 45 parts of styrene, 3 parts of methacrylic acid and 0.4 parts of tert-dodecyl mercaptan. After purging with nitrogen, 32 parts of 1,3-butadiene was added, and 0.3 parts of potassium persulfate was added to start polymerization at 40°C. The reaction was stopped at a conversion of about 90%, and unreacted monomers were removed. The resulting dispersion was subjected to water-layer hydrogenation with a palladium catalyst until the iodine value reached 105 mg/100 mg. NMP was added, and water was removed under reduced pressure to obtain a binder composition having a solid content of 8%.
+
+A conductive material paste was prepared by mixing 1.0 part of multi-walled carbon nanotubes with the binder composition containing 0.2 parts of polymer in a bead mill. The paste was mixed with 100 parts of lithium nickel cobalt manganese oxide and a further amount of binder composition and polyvinylidene fluoride, giving totals of 0.6 parts of the polymer and 1.2 parts of polyvinylidene fluoride. NMP was added to obtain a slurry composition. The slurry was applied to aluminum foil of 20 µm thickness, dried at 120°C and roll pressed to a density of 3.5 g/cm3. A laminate cell was assembled using this positive electrode, a graphite negative electrode, a polyethylene separator and 1.0 M LiPF6 in ethylene carbonate and ethyl methyl carbonate (3:7 by volume) containing 2% vinylene carbonate.
+
+Example B, Example C and Comparative Examples
+
+Example B was carried out as Example A except that the styrene and 1,3-butadiene amounts were changed to 33 parts and 44 parts. Example C used 55 parts of styrene and 22 parts of 1,3-butadiene. In each, hydrogenation was adjusted to give the iodine value shown below. Comparative Example P used 20 parts of styrene and 57 parts of 1,3-butadiene. Comparative Example Q was hydrogenated to an iodine value of 20 mg/100 mg, and Comparative Example R was hydrogenated only slightly to an iodine value of 190 mg/100 mg, both with the composition of Example A.
+
+Evaluation
+
+Slurry viscosity stability was evaluated as the ratio of viscosity after seven days of storage at 25°C to the initial viscosity, measured with a B-type viscometer at 60 rpm. Peel strength was measured by attaching tape to the surface of the mixed material layer and peeling the current collector at 180 degrees. Cycle characteristics were evaluated as capacity retention after 500 cycles of charging and discharging at 1C and 45°C between 3.0 V and 4.3 V.
+
+Example A (styrene 45 parts, iodine value 105): viscosity ratio 1.05, peel strength 28 N/m, capacity retention 89%.
+Example B (styrene 33 parts, iodine value 130): viscosity ratio 1.12, peel strength 26 N/m, capacity retention 86%.
+Example C (styrene 55 parts, iodine value 75): viscosity ratio 1.09, peel strength 23 N/m, capacity retention 87%.
+Comparative Example P (styrene 20 parts, iodine value 120): viscosity ratio 1.48, peel strength 17 N/m, capacity retention 74%.
+Comparative Example Q (iodine value 20): viscosity ratio 1.39, peel strength 15 N/m, capacity retention 76%.
+Comparative Example R (iodine value 190): viscosity ratio 1.14, peel strength 24 N/m, capacity retention 68%.
+
+These results show that when both the proportion of aromatic vinyl monomer units and the iodine value are within the specified ranges, slurry stability, adhesion and cycle characteristics are obtained together.
+
+INDUSTRIAL APPLICABILITY
+
+The present disclosure can be used in the manufacture of positive electrodes for secondary batteries, including lithium ion secondary batteries for vehicles, electronic devices and power storage.
+
+CLAIMS
+
+1. A binder composition for a secondary battery positive electrode comprising a polymer, wherein the polymer includes a nitrile group-containing monomer unit, an aromatic vinyl monomer unit, a hydrophilic group-containing monomer unit, a conjugated diene monomer unit, and a linear alkylene structural unit having a carbon number of 4 or more, the aromatic vinyl monomer unit is included in the polymer in a proportion of not less than 30.0 mass% and not more than 60.0 mass%, and the polymer has an iodine value of not less than 60 mg/100 mg and not more than 150 mg/100 mg.
+
+2. The binder composition according to claim 1, wherein the nitrile group-containing monomer unit is included in the polymer in a proportion of not less than 10.0 mass% and not more than 40.0 mass%.
+
+3. The binder composition according to claim 1 or 2, wherein the hydrophilic group-containing monomer unit is included in the polymer in a proportion of not less than 0.5 mass% and not more than 10.0 mass%.
+
+4. The binder composition according to any one of claims 1 to 3, further comprising an organic solvent.
+
+5. A slurry composition for a secondary battery positive electrode comprising a positive electrode active material, a conductive material, and the binder composition according to any one of claims 1 to 4.
+
+6. The slurry composition according to claim 5, wherein the conductive material includes carbon nanotubes.
+
+7. A method of producing the slurry composition according to claim 5 or 6, comprising mixing the conductive material and the binder composition to obtain a conductive material paste, and mixing the conductive material paste with the positive electrode active material.
+
+8. A positive electrode for a secondary battery comprising a current collector and a positive electrode mixed material layer formed on the current collector using the slurry composition according to claim 5 or 6.
+
+9. A secondary battery comprising the positive electrode according to claim 8, a negative electrode, and an electrolyte solution.
